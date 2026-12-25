@@ -75,7 +75,16 @@ before(async()=>{
  await pool.query('INSERT INTO admins(email,password_hash) VALUES($1,$2)',['tester@vastukala.local',await bcrypt.hash('test-password-1234',4)]);
  app=await(await import('../server/app.mjs')).createApp();
 });
-after(async()=>{app?.locals.sessionStore?.close();if(pool)await pool.end();if(control){if(testName)await control.query(`DROP DATABASE ${testName} WITH (FORCE)`);await control.end();}});
+after(async()=>{
+ await app?.locals.sessionStore?.close();
+ if(pool)await pool.end();
+ if(control){
+  try{
+   // Let PostgreSQL wait for the pool's closing sockets to disconnect.
+   if(testName)await control.query(`DROP DATABASE ${testName}`);
+  }finally{await control.end();}
+ }
+});
 test('original Karnataka records remain across seven locations with prepared photographs',async()=>{
  const res=await request(app).get('/api/buildings?limit=200&states=Karnataka').expect(200);assert.equal(res.body.total,32);const originals=res.body.items.filter(b=>!['mysore-palace','gol-gumbaz-vijayapura'].includes(b.slug));assert.equal(new Set(originals.map(x=>x.site)).size,7);assert.ok(originals.every(x=>x.images.some(i=>i.is_cover)&&x.citations.length&&x.elements.length));
  const counts=Object.fromEntries([...new Set(originals.map(x=>x.site))].map(site=>[site,originals.filter(x=>x.site===site).length]));
@@ -113,6 +122,54 @@ test('Detail Finder resolves ten distinct approved and cited markers with docume
  assert.ok(items.filter(item=>item.monument.site!=='Hampi').every(item=>item.related.some(example=>
   ['Belur','Halebidu'].includes(example.monument.site)&&example.monument.site!==item.monument.site
  )));
+});
+test('heritage claim checker separates location and chronology and includes the supporting references',async()=>{
+ const directory=(await request(app).get('/api/heritage-claims/monuments').expect(200)).body.items;
+ assert.equal(directory.length,150);
+ assert.ok(directory.find(b=>b.slug==='vitthala-temple-hampi').aliases.includes('Vittala Temple'));
+ const run=async input=>(await request(app).post('/api/heritage-claims').send(input).expect(200).expect('Cache-Control','no-store')).body;
+ const {checks,photos}=await run({monument:'vitthala-temple-hampi',location:'Belur, Karnataka',date:'around 1500 CE',photoKeys:['hampi-exterior','belur-exterior']});
+ assert.deepEqual(checks.map(check=>[check.kind,check.status]),[['location','differs'],['date','compatible']]);
+ assert.ok(checks[0].recorded.includes('Hampi'));
+ assert.ok(checks[1].sources.some(citation=>citation.url.startsWith('https://')));
+ assert.equal(photos[0].slug,'vitthala-temple-hampi');
+ assert.ok(photos[0].author&&photos[0].licence_url);
+ assert.deepEqual(photos.map(photo=>photo.storage_key),['hampi-exterior','belur-exterior']);
+ const overlap=await run({monument:'dholavira-harappan-city',date:'1600–1400 BCE'});
+ assert.equal(overlap.checks[0].status,'partial');
+ const unclear=await run({monument:'vitthala-temple-hampi',location:'Somewhere else',date:'very old'});
+ assert.deepEqual(unclear.checks.map(check=>check.status),['unresolved','unresolved']);
+ const difference=await run({monument:'vitthala-temple-hampi',location:'Hampi, Karnataka',date:'900 CE'});
+ assert.deepEqual(difference.checks.map(check=>check.status),['compatible','differs']);
+ const unknownRecord=records.find(b=>b.status==='published'&&b.date_precision==='unknown');
+ const unknownDate=await run({monument:unknownRecord.slug,date:'1200 CE'});
+ assert.equal(unknownDate.checks[0].status,'unresolved');
+ await request(app).post('/api/heritage-claims').send({caption:'No supported fields'}).expect(400);
+ await request(app).post('/api/heritage-claims').send({photoKeys:['hampi-exterior'],location:'Hampi'}).expect(400);
+ await request(app).post('/api/heritage-claims').send({monument:'missing-monument',date:'1200 CE'}).expect(404);
+ await request(app).post('/api/heritage-claims').set('Sec-Fetch-Site','cross-site').send({photoKeys:['hampi-exterior']}).expect(403);
+});
+
+test('heritage claim checker only resolves public monuments and approved photographs',async()=>{
+ const building=records.find(b=>b.slug==='vitthala-temple-hampi');
+ const uri='/api/heritage-claims';
+ await pool.query("UPDATE images SET approved=false WHERE building_id=$1 AND storage_key='hampi-exterior'",[building.id]);
+ try{
+  const photo=(await request(app).post(uri).send({photoKeys:['hampi-exterior']}).expect(200)).body;
+  assert.deepEqual(photo.photos,[]);
+ } finally {
+  await pool.query("UPDATE images SET approved=true WHERE building_id=$1 AND storage_key='hampi-exterior'",[building.id]);
+ }
+ await pool.query("UPDATE buildings SET status='archived' WHERE id=$1",[building.id]);
+ try{
+  const directory=(await request(app).get('/api/heritage-claims/monuments').expect(200)).body.items;
+  assert.ok(!directory.some(item=>item.slug===building.slug));
+  await request(app).post(uri).send({monument:building.slug}).expect(404);
+  const photo=(await request(app).post(uri).send({photoKeys:['hampi-exterior']}).expect(200)).body;
+  assert.deepEqual(photo.photos,[]);
+ } finally {
+  await pool.query("UPDATE buildings SET status='published' WHERE id=$1",[building.id]);
+ }
 });
 test('combined location, type, material and all-elements filters return the known match',async()=>{
  const b=records.find(x=>x.slug==='badami-cave-3');

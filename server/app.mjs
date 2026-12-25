@@ -1,3 +1,4 @@
+import {claimMonuments,checkHeritageClaim} from './heritage-claims.mjs';
 import {listEmpires,getEmpire,saveEmpire,saveAssociation} from './empires.mjs';
 import {events,saveEvent} from './life-events.mjs';
 import {answerQuestion} from './chat.mjs';
@@ -39,6 +40,12 @@ export async function createApp() {
  app.post('/api/lab/performance',practiceLimit,async(req,res)=>{z.object({}).strict().parse(req.body);res.json(await labPerformance());});
  app.get('/api/empires',async(req,res)=>res.json(await listEmpires()));
  app.get('/api/empires/:slug',async(req,res)=>{const e=await getEmpire(z.string().regex(/^[a-z0-9-]+$/).parse(req.params.slug));if(!e)return res.status(404).json({error:'Empire profile not found'});res.json(e);});
+ app.get('/api/heritage-claims/monuments',async(req,res)=>res.json(await claimMonuments()));
+ app.post('/api/heritage-claims',rateLimit({windowMs:60*1000,limit:30,standardHeaders:'draft-8',legacyHeaders:false,message:{error:'Claim check limit reached. Try again in a minute.'}}),async(req,res)=>{
+  res.set('Cache-Control','no-store');
+  if(req.get('Sec-Fetch-Site')==='cross-site')return res.status(403).json({error:'Open the claim checker on Vastukala.'});
+  res.json(await checkHeritageClaim(req.body));
+ });
  app.get('/api/taxonomy',async(req,res)=>res.json(await taxonomy()));
  app.get('/api/sites',async(req,res)=>res.json((await taxonomy()).sites));
  app.get('/api/buildings',async(req,res)=>res.json(await listBuildings(req.query)));
