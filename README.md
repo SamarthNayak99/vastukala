@@ -12,11 +12,18 @@ Explore [the 50-monument expansion and Empires implementation](docs/india-150.md
 | Catalogue | Search names and aliases. Filter by state, site, type, material, and architectural element. |
 | Monument profiles | Read historical descriptions and follow citations for dates, styles, and documented features. |
 | Empires | Explore historical profiles, filter connected monuments, and inspect the source for each patronage or historical-context claim. |
+| Heritage Claim Checker | Review location and date claims from a caption, check for copies of approved archive photographs, and copy a result with references. |
 | Comparison | Select two monuments and inspect their shared and distinct features with supporting evidence. |
 | Photograph study | Zoom and pan, open images in full screen, compare photographs, and inspect annotated architectural features. |
 | Maps and timelines | Search clustered site markers by map area. Explore approximate construction ranges, BCE dates, and separately sourced historical events. |
 | Administration | Manage monument records, references, prepared photographs, hotspots, and events. Review publication status. |
 | DBMS Lab | Run guided SQL, explore the live schema, and practise transactions, constraint failures, and indexing with temporary tables. |
+
+### Check a heritage caption or photograph
+
+Open **Claim checker** in the navigation. Paste a caption, review the suggested monument, location, and date, then check the claims. You can also enter the claims directly. The checker compares the fields you confirm with the public catalogue. Date verdicts compare the claim with recorded periods. Use the cited references to see which phases those dates describe.
+
+Photo comparison looks for resized or recompressed copies of approved archive photographs. It runs in the browser. The API receives only the confirmed claim fields and candidate archive identifiers. The image and pasted caption are never uploaded. To refresh the checked-in comparison index after updating the approved photo manifest, prepare the catalogue media and run `npm run media:index-claims`.
 
 ## Run locally
 
