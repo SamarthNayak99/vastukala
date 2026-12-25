@@ -13,6 +13,7 @@
     "db:seed": "node scripts/seed.mjs",
     "admin:create": "node scripts/create-admin.mjs",
     "media:fetch": "node scripts/media.mjs",
+    "media:index-claims": "node scripts/index-claim-photos.mjs",
     "db:backup": "node scripts/backup.mjs",
     "build": "vite build --config client/vite.config.js",
     "build:vercel": "npm run build && node scripts/build-vercel.mjs",
