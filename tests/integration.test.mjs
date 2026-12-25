@@ -4,6 +4,7 @@ import {readFile} from 'node:fs/promises';
 import pg from 'pg';
 import request from 'supertest';
 import bcrypt from 'bcryptjs';
+import hotspotSeeds from '../research/hotspots.mjs';
 import {historicalQuery} from '../client/src/heritage-filters.mjs';
 
 test('DBMS Lab exposes actual public schema and bounded samples, excluding infrastructure',async()=>{
@@ -79,6 +80,39 @@ test('original Karnataka records remain across seven locations with prepared pho
  const res=await request(app).get('/api/buildings?limit=200&states=Karnataka').expect(200);assert.equal(res.body.total,32);const originals=res.body.items.filter(b=>!['mysore-palace','gol-gumbaz-vijayapura'].includes(b.slug));assert.equal(new Set(originals.map(x=>x.site)).size,7);assert.ok(originals.every(x=>x.images.some(i=>i.is_cover)&&x.citations.length&&x.elements.length));
  const counts=Object.fromEntries([...new Set(originals.map(x=>x.site))].map(site=>[site,originals.filter(x=>x.site===site).length]));
  assert.deepEqual(counts,{Aihole:6,Badami:6,Belur:1,Halebidu:1,Hampi:8,Pattadakal:7,Somanathapura:1});
+});
+test('Detail Finder resolves ten distinct approved and cited markers with documented examples',async()=>{
+ const {items}=(await request(app).get('/api/explore/detail-finder').expect(200)).body;
+ assert.equal(items.length,10);
+ assert.equal(new Set(items.map(item=>`${item.monument.slug}/${item.image.storage_key}/${item.element.id}`)).size,10);
+ assert.deepEqual(Object.fromEntries(['Hampi','Belur','Halebidu'].map(site=>[
+  site,items.filter(item=>item.monument.site===site).length
+ ])),{Hampi:6,Belur:2,Halebidu:2});
+ for(const {monument,image,hotspot,element,evidence,related,form,placement,clue} of items){
+  assert.ok(form&&placement&&clue&&element.description);
+  const seed=hotspotSeeds.find(point=>point.building===monument.slug&&point.storage_key===image.storage_key&&point.element===element.name);
+  assert.ok(seed);
+  assert.deepEqual([hotspot.label,hotspot.x,hotspot.y],[seed.label,seed.x,seed.y]);
+  const {building}=(await request(app).get('/api/explore/anatomy').query({building:monument.slug}).expect(200)).body;
+  const photo=building.images.find(candidate=>candidate.storage_key===image.storage_key);
+  assert.ok(photo?.approved);
+  const point=photo.hotspots.find(candidate=>candidate.element_id===element.id);
+  assert.ok(evidence.length);
+  assert.deepEqual(evidence,point.evidence);
+  assert.deepEqual([image.author,image.source_page_url,image.licence_url],[photo.author,photo.source_page_url,photo.licence_url]);
+  for(const example of related){
+   assert.notEqual(example.monument.slug,monument.slug);
+   const relatedRecord=records.find(candidate=>candidate.slug===example.monument.slug);
+   const relatedPhoto=relatedRecord.images.find(candidate=>candidate.storage_key===example.asset);
+   assert.equal(relatedRecord.status,'published');
+   assert.ok(relatedPhoto?.approved);
+   assert.ok(relatedPhoto.hotspots.some(candidate=>candidate.element_id===element.id&&candidate.label===example.label));
+   assert.ok(relatedRecord.citations.some(citation=>citation.target_kind==='element'&&citation.taxonomy_id===element.id));
+  }
+ }
+ assert.ok(items.filter(item=>item.monument.site!=='Hampi').every(item=>item.related.some(example=>
+  ['Belur','Halebidu'].includes(example.monument.site)&&example.monument.site!==item.monument.site
+ )));
 });
 test('combined location, type, material and all-elements filters return the known match',async()=>{
  const b=records.find(x=>x.slug==='badami-cave-3');
