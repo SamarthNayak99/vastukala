@@ -3,6 +3,7 @@ import React,{useEffect,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {api} from './api';
 import './explore.css';
+import './detail-finder.css';
 
 function useResource(path){const[state,set]=useState({loading:true,data:null,error:''});useEffect(()=>{let active=true;set({loading:true,data:null,error:''});api(path).then(data=>active&&set({loading:false,data,error:''})).catch(e=>active&&set({loading:false,data:null,error:e.message}));return()=>{active=false;};},[path]);return state;}
 function Notice({state}){return state.error?<p role="alert" className="notice error">{state.error}</p>:state.loading?<p role="status" className="notice">Reading the archive…</p>:null;}
@@ -33,12 +34,106 @@ export function AnatomyExperience(){
  const[params,setParams]=useSearchParams();const slug=params.get('building')||'';
  const state=useResource(`/explore/anatomy${slug?`?building=${encodeURIComponent(slug)}`:''}`);
  const[asset,setAsset]=useState(''),[active,setActive]=useState(null);
- useEffect(()=>{const b=state.data?.building;if(b){const im=b.images.find(x=>x.hotspots.length)||b.images[0];setAsset(im?.storage_key||'');setActive(im?.hotspots[0]?.element_id??null);}},[state.data]);
+ const requestedPhoto=params.get('photo'),requestedElement=params.get('element');
+ useEffect(()=>{
+  const b=state.data?.building;
+  if(!b)return;
+  const im=b.images.find(x=>x.storage_key===requestedPhoto)||b.images.find(x=>x.hotspots.length)||b.images[0];
+  const point=im?.hotspots.find(h=>String(h.element_id)===requestedElement)||im?.hotspots[0];
+  setAsset(im?.storage_key||'');
+  setActive(point?.element_id??null);
+ },[state.data,requestedPhoto,requestedElement]);
  const data=state.data,b=data?.building,im=b?.images.find(x=>x.storage_key===asset),point=im?.hotspots.find(x=>x.element_id===active);
  return <div className="explore-page anatomy-page"><Intro number="02" kicker="ANATOMY" title={<>Read the stone.<br/><em>One detail at a time.</em></>}>A photograph becomes a doorway. Select a numbered marker to explore a documented architectural element.</Intro>
+ <Link className="button finder-entry" to="/anatomy/detail-finder">Open the Architectural Detail Finder ↗</Link>
  <div className="anatomy-toolbar"><label>Annotated monument<select value={b?.slug||slug} onChange={e=>setParams({building:e.target.value})}>{b&&!data.catalogue.some(x=>x.slug===b.slug)&&<option value={b.slug}>{b.name} · {b.site} (not annotated)</option>}{data?.catalogue.map(x=><option key={x.id} value={x.slug}>{x.name} · {x.site}</option>)}</select></label><p>{data?.catalogue.length||0} monuments with reviewed hotspots · markers are curated, not automatically detected</p></div>
  <Notice state={state}/>{b&&im&&<><div className="anatomy-title"><div><p className="eyebrow">{b.site} / {b.type}</p><h2>{b.name}</h2></div><Link to={`/buildings/${b.slug}`}>Read the full record ↗</Link></div><div className="anatomy-layout"><section className="anatomy-stage"><div className="hotspot-photo"><img src={im.display_url} alt={im.alt_text}/>{im.hotspots.map((h,i)=><button key={h.element_id} className={`hotspot-marker ${active===h.element_id?'active':''}`} style={{left:`${h.x}%`,top:`${h.y}%`}} aria-label={`${i+1}. ${h.label}`} aria-pressed={active===h.element_id} onClick={()=>setActive(h.element_id)}>{i+1}</button>)}</div><div className="anatomy-caption"><span>{im.caption}</span><ImageCredit image={im}/></div><div className="anatomy-thumbnails">{b.images.map(image=><button key={image.id} aria-pressed={image.storage_key===asset} onClick={()=>{setAsset(image.storage_key);setActive(image.hotspots[0]?.element_id??null);}}><img src={image.thumbnail_url} alt={image.alt_text}/><span>{image.hotspots.length} marked {image.hotspots.length===1?'detail':'details'}</span></button>)}</div>{im.hotspots.length>0&&<div className="hotspot-list" aria-label="Details in this photograph">{im.hotspots.map((h,i)=><button key={h.element_id} aria-pressed={active===h.element_id} onClick={()=>setActive(h.element_id)}><span>{i+1}</span>{h.label}</button>)}</div>}</section>
  <aside className="anatomy-note" aria-live="polite">{point?<><p className="eyebrow">DETAIL {String(im.hotspots.indexOf(point)+1).padStart(2,'0')} / IN FOCUS</p><h2>{point.element.name}</h2><p className="element-definition">{point.element.description||'An architectural feature documented on this building.'}</p><p>{point.note}</p><p>{point.element.notes}</p><h3>The evidence</h3><Evidence items={point.evidence}/><a className="underlined" href={`/media/${im.storage_key}-2400.webp`} target="_blank" rel="noreferrer">Open the larger photograph ↗</a><h3>Follow this feature</h3><p className="muted">Other published records documenting {point.element.name.toLowerCase()}.</p><div className="related-elements">{point.related.length?point.related.map(x=><Link key={x.id} to={`/buildings/${x.slug}`}>{x.storage_key&&<img src={`/media/${x.storage_key}-480.webp`} alt=""/>}<span>{x.name}<small>{x.site} ↗</small></span></Link>):<p>No other published records document this feature yet.</p>}</div><Link className="feature-time-link" to={`/across-time?element=${point.element_id}`}>Follow this feature through time ↗</Link></>:<><p className="eyebrow">A CLOSER LOOK</p><h2>No reviewed markers on this view yet.</h2><p>Try another photograph or choose an annotated monument. We mark visible, cited features rather than guess at hidden details.</p></>}</aside></div></>}
+ </div>;
+}
+
+function finderAnatomyLink(monument, asset, elementId){
+ const params = new URLSearchParams({building: monument.slug, photo: asset, element: elementId});
+ return `/anatomy?${params}`;
+}
+
+function FinderCard({item}){
+ const {monument, clue, image, hotspot, element, evidence, related} = item;
+ return <article className="finder-card">
+  <header>
+   <p className="eyebrow">{monument.site}</p>
+   <h2>{monument.name}</h2>
+  </header>
+  <figure>
+   <div className="hotspot-photo">
+    <img src={image.display_url} srcSet={`${image.thumbnail_url} 480w, ${image.display_url} 1600w`}
+     sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw"
+     alt={`Architectural detail at ${monument.name}. ${clue}`}
+     width={image.width} height={image.height} loading="lazy"/>
+    <span className="hotspot-marker active finder-marker" aria-hidden="true"
+     style={{left: `${hotspot.x}%`, top: `${hotspot.y}%`}}/>
+   </div>
+   <figcaption><ImageCredit image={image}/></figcaption>
+  </figure>
+  <div className="finder-card-body">
+   <p className="finder-clue">{clue}</p>
+   <p className="muted">{item.form} · {item.placement}</p>
+   <details className="finder-reveal">
+    <summary>Reveal name and function</summary>
+    <div className="finder-answer">
+     <h3>{element.name}</h3>
+     <p className="finder-label">{hotspot.label}</p>
+     <p>{element.description}</p>
+     {hotspot.note && <p>{hotspot.note}</p>}
+     {element.notes && <p>{element.notes}</p>}
+     <h4>Sources</h4>
+     <Evidence items={evidence}/>
+     <Link className="underlined" to={finderAnatomyLink(monument, image.storage_key, element.id)}>View marked photograph in Anatomy ↗</Link>
+     {related.length > 0 && <>
+      <h4>Related examples</h4>
+      <ul>{related.map(example => <li key={`${example.monument.slug}/${example.asset}`}>
+       <Link to={finderAnatomyLink(example.monument, example.asset, element.id)}>
+        {example.label} · {example.monument.name}, {example.monument.site} ↗
+       </Link>
+      </li>)}</ul>
+     </>}
+    </div>
+   </details>
+  </div>
+ </article>;
+}
+
+const finderFilters = [['site', 'Site'], ['form', 'Form'], ['placement', 'Placement']];
+const clueValue = (item, key) => key === 'site' ? item.monument.site : item[key];
+
+export function DetailFinder(){
+ const state = useResource('/explore/detail-finder');
+ const [filters, setFilters] = useState({});
+ const items = state.data?.items || [];
+ const matches = items.filter(item => finderFilters.every(([key]) => !filters[key] || filters[key] === clueValue(item, key)));
+
+ return <div className="explore-page finder-page">
+  <header className="explore-heading">
+   <Link className="back" to="/anatomy">← Anatomy</Link>
+   <h1>Architectural Detail Finder</h1>
+   <p>Use the shape and placement clues to find a detail, then reveal its name and what it does.</p>
+  </header>
+  <Notice state={state}/>
+  {state.data && <>
+   <div className="anatomy-toolbar finder-filters" role="group" aria-label="Filter architectural details">
+    {finderFilters.map(([key, label]) => <label key={key}>{label}
+     <select value={filters[key] || ''} onChange={event => setFilters({...filters, [key]: event.target.value})}>
+      <option value="">All {label.toLowerCase()}s</option>
+      {[...new Set(items.map(item => clueValue(item, key)))].sort().map(value => <option key={value}>{value}</option>)}
+     </select>
+    </label>)}
+    <button type="button" onClick={() => setFilters({})} disabled={!Object.values(filters).some(Boolean)}>Clear filters</button>
+   </div>
+   <p className="finder-count" role="status">{matches.length} of {items.length} details</p>
+   {matches.length ? <section className="finder-grid" aria-label="Architectural details">
+    {matches.map(item => <FinderCard key={`${item.monument.slug}/${item.image.storage_key}/${item.element.id}`} item={item}/>)}
+   </section> : <p className="notice">{items.length ? 'No details match these clues. Try a different combination or clear the filters.' : 'No documented details are currently available.'}</p>}
+  </>}
  </div>;
 }
 
