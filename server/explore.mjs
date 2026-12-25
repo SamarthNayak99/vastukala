@@ -67,11 +67,30 @@ export async function detailFinder(){
   }];
  });
 
- return {items: items.map(item => ({
-  ...item,
-  related: items.filter(other => other.element.id === item.element.id && other.monument.slug !== item.monument.slug)
-   .map(({monument, image, hotspot}) => ({monument, asset: image.storage_key, label: hotspot.label}))
- }))};
+ // Only link to examples that also have a reviewed point and element citation.
+ const related = (await pool.query(`SELECT DISTINCT ON (h.element_id,b.id)
+  h.element_id,b.slug,b.name,s.name AS site,h.storage_key AS asset,h.label
+  FROM hotspots h JOIN buildings b ON b.id=h.building_id
+  JOIN sites s ON s.id=b.site_id
+  JOIN images i ON i.building_id=b.id AND i.storage_key=h.storage_key AND i.approved
+  JOIN building_elements be ON be.building_id=b.id AND be.element_id=h.element_id
+  WHERE b.status='published' AND h.element_id=ANY($1::int[])
+  AND EXISTS (SELECT 1 FROM citations c WHERE c.building_element_id=be.id)
+  ORDER BY h.element_id,b.id,i.is_cover DESC,i.sort_order,h.id`,
+  [[...new Set(items.map(item => item.element.id))]])).rows;
+
+ return {items: items.map(item => {
+  const otherSelections = items.filter(other => other.element.id === item.element.id && other.monument.slug !== item.monument.slug);
+  const examples = otherSelections.map(({monument, image, hotspot}) => ({
+   monument, asset: image.storage_key, label: hotspot.label
+  }));
+  for(const {slug, name, site, asset, label} of related.filter(row => row.element_id === item.element.id)){
+   if(slug !== item.monument.slug && !examples.some(example => example.monument.slug === slug)){
+    examples.push({monument: {slug, name, site}, asset, label});
+   }
+  }
+  return {...item, related: examples.slice(0, 3)};
+ })};
 }
 
 export async function acrossTime(query){
