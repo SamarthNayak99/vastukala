@@ -121,12 +121,13 @@ export function DetailFinder(){
   <Notice state={state}/>
   {state.data && <>
    <div className="anatomy-toolbar finder-filters" role="group" aria-label="Filter architectural details">
-    {finderFilters.map(([key, label]) => <label key={key}>{label}
-     <select value={filters[key] || ''} onChange={event => setFilters({...filters, [key]: event.target.value})}>
+    {finderFilters.map(([key, label]) => <div className="finder-filter" key={key}>
+     <label htmlFor={`finder-${key}`}>{label}</label>
+     <select id={`finder-${key}`} value={filters[key] || ''} onChange={event => setFilters({...filters, [key]: event.target.value})}>
       <option value="">All {label.toLowerCase()}s</option>
       {[...new Set(items.map(item => clueValue(item, key)))].sort().map(value => <option key={value}>{value}</option>)}
      </select>
-    </label>)}
+    </div>)}
     <button type="button" onClick={() => setFilters({})} disabled={!Object.values(filters).some(Boolean)}>Clear filters</button>
    </div>
    <p className="finder-count" role="status">{matches.length} of {items.length} details</p>
