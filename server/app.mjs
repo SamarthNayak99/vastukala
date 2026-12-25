@@ -13,7 +13,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import { pool } from './db.mjs';
-import {compareBuildings,anatomy,acrossTime} from './explore.mjs';
+import {compareBuildings,anatomy,acrossTime,detailFinder} from './explore.mjs';
 import { taxonomy,listBuildings,getBuilding,saveBuilding,statistics } from './catalogue.mjs';
 export async function createApp() {
  const app=express(),production=process.env.NODE_ENV==='production';
@@ -47,6 +47,7 @@ export async function createApp() {
  app.get('/api/statistics',async(req,res)=>res.json(await statistics()));
  app.get('/api/compare',async(req,res)=>res.json(await compareBuildings(req.query.ids)));
  app.get('/api/explore/anatomy',async(req,res)=>res.json(await anatomy(req.query.building?z.string().regex(/^[a-z0-9-]+$/).parse(req.query.building):undefined)));
+ app.get('/api/explore/detail-finder',async(req,res)=>res.json(await detailFinder()));
  app.get('/api/explore/time',async(req,res)=>res.json(await acrossTime(req.query)));
  app.get('/api/auth/session',(req,res)=>{req.session.csrf ||= randomBytes(24).toString('hex');res.set('Cache-Control','no-store').json({authenticated:Boolean(req.session.adminId),csrf:req.session.csrf});});
  const csrf=(req,res,next)=>{const token=Buffer.from(req.get('X-CSRF-Token')||''),expected=Buffer.from(req.session.csrf||'');if(!token.length||token.length!==expected.length||!timingSafeEqual(token,expected))return res.status(403).json({error:'Session expired. Refresh the page and try again.'});next();};

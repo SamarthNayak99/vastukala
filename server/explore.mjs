@@ -1,4 +1,5 @@
 import {z} from 'zod';
+import detailSelections from '../research/detail-finder.mjs';
 import {pool} from './db.mjs';
 import {getBuilding,cataloguePage} from './catalogue.mjs';
 
@@ -46,6 +47,31 @@ export async function anatomy(slug){
  WHERE b.status='published' AND b.id<>$1 AND be.element_id=ANY($2::int[]) ORDER BY b.name,s.name`,[b.id,b.elements.map(x=>x.id)])).rows;
  b.images=b.images.map(im=>({...im,hotspots:im.hotspots.map(h=>({...h,element:b.elements.find(x=>x.id===h.element_id),evidence:evidenceFor(b,'element',h.element_id),related:related.filter(x=>x.element_id===h.element_id)}))}));
  return {catalogue,building:b};
+}
+
+export async function detailFinder(){
+ const slugs = [...new Set(detailSelections.map(detail => detail.building))];
+ const {rows} = await pool.query("SELECT id FROM buildings WHERE slug=ANY($1::text[]) AND status='published'", [slugs]);
+ const buildings = new Map((await cataloguePage(rows.map(row => row.id))).map(building => [building.slug, building]));
+ const items = detailSelections.flatMap(({building, asset, element: name, form, placement, clue}) => {
+  const record = buildings.get(building);
+  const element = record?.elements.find(item => item.name === name);
+  const image = record?.images.find(item => item.storage_key === asset);
+  const hotspot = image?.hotspots.find(item => item.element_id === element?.id);
+  const evidence = element ? evidenceFor(record, 'element', element.id) : [];
+  if(!hotspot || !evidence.length) return [];
+  const {hotspots, ...photo} = image;
+  return [{
+   monument: {slug: record.slug, name: record.name, site: record.site},
+   form, placement, clue, image: photo, hotspot, element, evidence
+  }];
+ });
+
+ return {items: items.map(item => ({
+  ...item,
+  related: items.filter(other => other.element.id === item.element.id && other.monument.slug !== item.monument.slug)
+   .map(({monument, image, hotspot}) => ({monument, asset: image.storage_key, label: hotspot.label}))
+ }))};
 }
 
 export async function acrossTime(query){
