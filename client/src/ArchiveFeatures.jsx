@@ -4,6 +4,7 @@ import './archive-features.css';
 
 export const features=[
  {path:'/vanished-india',label:'Vanished India',intro:'Revisit lost landmarks through photographs, maps and drawings.',Page:lazy(()=>import('./VanishedIndia'))},
+ {path:'/living-memory',label:'Living Memory',intro:'Find interviews on the map and preserve a story in its original language.',Page:lazy(()=>import('./LivingMemory'))},
  {path:'/construction-lab',label:'Construction lab',intro:'Experiment with flowing air, water storage, earthquakes and arches.',Page:lazy(()=>import('./ConstructionLab'))},
 ];
 
