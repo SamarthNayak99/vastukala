@@ -1,3 +1,4 @@
+import {nameDirectory} from './name-resolver.mjs';
 import {claimMonuments,checkHeritageClaim} from './heritage-claims.mjs';
 import {listEmpires,getEmpire,saveEmpire,saveAssociation} from './empires.mjs';
 import {events,saveEvent} from './life-events.mjs';
@@ -40,6 +41,7 @@ export async function createApp() {
  app.post('/api/lab/performance',practiceLimit,async(req,res)=>{z.object({}).strict().parse(req.body);res.json(await labPerformance());});
  app.get('/api/empires',async(req,res)=>res.json(await listEmpires()));
  app.get('/api/empires/:slug',async(req,res)=>{const e=await getEmpire(z.string().regex(/^[a-z0-9-]+$/).parse(req.params.slug));if(!e)return res.status(404).json({error:'Empire profile not found'});res.json(e);});
+ app.get('/api/name-resolver',async(req,res)=>res.json({items:await nameDirectory()}));
  app.get('/api/heritage-claims/monuments',async(req,res)=>res.json(await claimMonuments()));
  app.post('/api/heritage-claims',rateLimit({windowMs:60*1000,limit:30,standardHeaders:'draft-8',legacyHeaders:false,message:{error:'Claim check limit reached. Try again in a minute.'}}),async(req,res)=>{
   res.set('Cache-Control','no-store');

@@ -5,6 +5,7 @@ import pg from 'pg';
 import request from 'supertest';
 import bcrypt from 'bcryptjs';
 import hotspotSeeds from '../research/hotspots.mjs';
+import {resolveHeritageName,filterByPlace} from '../client/src/name-resolver.mjs';
 import {historicalQuery} from '../client/src/heritage-filters.mjs';
 
 test('DBMS Lab exposes actual public schema and bounded samples, excluding infrastructure',async()=>{
@@ -123,6 +124,85 @@ test('Detail Finder resolves ten distinct approved and cited markers with docume
   ['Belur','Halebidu'].includes(example.monument.site)&&example.monument.site!==item.monument.site
  )));
 });
+test('name directory resolves every published name and alias with the right cover and map',async()=>{
+ const {items}=(await request(app).get('/api/name-resolver').expect(200)).body;
+ const published=records.filter(record=>record.status==='published');
+ assert.equal(items.length,published.length);
+ for(const record of published) {
+  const entry=items.find(item=>item.slug===record.slug);
+  assert.equal(entry.site_id,record.site_id);
+  assert.equal(entry.map_level,record.latitude!=null?'monument':record.map_latitude!=null?'site':null);
+  const cover=record.images.find(image=>image.approved && image.is_cover);
+  assert.equal(entry.photo.storage_key,cover.storage_key);
+  assert.equal(entry.photo.source_page_url,cover.source_page_url);
+  assert.deepEqual(entry.aliases,record.aliases);
+  for(const text of [record.name,...record.aliases]) {
+   const hits=resolveHeritageName(items,text).filter(hit=>hit.record.slug===record.slug);
+   assert.equal(hits.length,1,text);
+   assert.equal(hits[0].match.strength,'exact',text);
+  }
+ }
+});
+
+test('sourced Kannada names cover all monuments at the three documented sites',async()=>{
+ const {items}=(await request(app).get('/api/name-resolver').expect(200)).body;
+ const counts={hampi:8,badami:6,pattadakal:7};
+ for(const [site,count] of Object.entries(counts)) {
+  const group=items.filter(item=>item.site_slug===site);
+  assert.equal(group.length,count);
+  assert.ok(group[0].siteKannada.length);
+  for(const {text,source} of group[0].siteKannada) {
+   assert.match(source.url,/^https:\/\//);
+   assert.deepEqual(resolveHeritageName(items,text).map(hit=>hit.record.slug),group.map(item=>item.slug));
+  }
+  for(const item of group) {
+   assert.ok(item.kannada.length,item.slug);
+   for(const {text,source} of item.kannada) {
+    assert.match(text,/\p{Script=Kannada}/u);
+    assert.ok(source.publisher && source.title);
+    assert.match(source.url,/^https:\/\//);
+    const hits=resolveHeritageName(items,text);
+    assert.ok(hits.some(hit=>hit.record.slug===item.slug && hit.match.strength==='exact' && hit.match.source.url===source.url),text);
+   }
+  }
+ }
+ assert.equal(items.filter(item=>item.kannada.length).length,21);
+});
+
+test('shared names retain both sites in either script and accept explicit location clues',async()=>{
+ const {items}=(await request(app).get('/api/name-resolver').expect(200)).body;
+ const sites=hits=>hits.map(hit=>hit.record.site_slug);
+ for(const term of ['Virupaksha Temple','ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯ','Virupaksha']) {
+  const hits=resolveHeritageName(items,term);
+  assert.deepEqual(sites(hits),['hampi','pattadakal']);
+  assert.deepEqual(sites(filterByPlace(hits,{district:'Bagalkote'})),['pattadakal']);
+  assert.deepEqual(sites(filterByPlace(hits,{site:'hampi'})),['hampi']);
+  assert.deepEqual(filterByPlace(hits,{site:'hampi',district:'Bagalkote'}),[]);
+ }
+ for(const term of ['ಹಂಪಿ ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯ','Virupaksha, Hampi','ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯ Vijayanagara','Pampapati Temple'])
+  assert.deepEqual(sites(resolveHeritageName(items,term)),['hampi'],term);
+ for(const term of ['Lokeshwara Temple','ಲೋಕೇಶ್ವರ','ವಿರೂಪಾಕ್ಷ ದೇವಾಲಯ ಪಟ್ಟದಕಲ್','Virūpākṣa Temple, Pattadakal'])
+  assert.deepEqual(sites(resolveHeritageName(items,term)),['pattadakal'],term);
+ for(const term of ['ಬಾದಾಮಿ ಗುಹೆ ೩','ಗುಹೆ 3','Cave Temple 3 Badami','BADAMI—CAVE ೩'])
+  assert.deepEqual(resolveHeritageName(items,term).map(hit=>hit.record.slug),['badami-cave-3']);
+ for(const term of ['','%_','ಗುಹೆ ೧೦','unknown monument','Virupaksha Temple Badami'])
+  assert.deepEqual(resolveHeritageName(items,term),[]);
+});
+
+test('name directory excludes drafts and unapproved covers',async()=>{
+ const draft=await pool.query("INSERT INTO buildings(site_id,type_id,name,slug,status) VALUES($1,$2,'Name draft','name-draft','draft') RETURNING id",[tax.sites[0].id,tax.building_types[0].id]);
+ const cover=records[0].images.find(image=>image.is_cover && image.approved);
+ try {
+  await pool.query('UPDATE images SET approved=false WHERE id=$1',[cover.id]);
+  const {items}=(await request(app).get('/api/name-resolver').expect(200)).body;
+  assert.ok(!items.some(item=>item.slug==='name-draft'));
+  assert.equal(items.find(item=>item.slug===records[0].slug).photo,null);
+ } finally {
+  await pool.query('UPDATE images SET approved=true WHERE id=$1',[cover.id]);
+  await pool.query('DELETE FROM buildings WHERE id=$1',[draft.rows[0].id]);
+ }
+});
+
 test('heritage claim checker separates location and chronology and includes the supporting references',async()=>{
  const directory=(await request(app).get('/api/heritage-claims/monuments').expect(200)).body.items;
  assert.equal(directory.length,150);
