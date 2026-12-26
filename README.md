@@ -16,6 +16,9 @@ Explore [the 50-monument expansion and Empires implementation](docs/india-150.md
 | Comparison | Select two monuments and inspect their shared and distinct features with supporting evidence. |
 | Photograph study | Zoom and pan, open images in full screen, compare photographs, and inspect annotated architectural features. |
 | Maps and timelines | Search clustered site markers by map area. Explore approximate construction ranges, BCE dates, and separately sourced historical events. |
+| Vanished India | Compare Delhi’s clock tower, Chennai’s Moore Market and Kolkata’s old pontoon bridge with 1914 city plans. Toggle inferred details in the illustrated reconstructions. |
+| India’s Living Memory | Explore five linked interviews by location, contribute an oral history with permission, and read reviewed translations. |
+| Traditional Construction Lab | Try four interactive models of ventilation, earthquake response, water harvesting and arch thrust. Compare settings and inspect each model’s assumptions. |
 | Administration | Manage monument records, references, prepared photographs, hotspots, and events. Review publication status. |
 | DBMS Lab | Run guided SQL, explore the live schema, and practise transactions, constraint failures, and indexing with temporary tables. |
 
@@ -46,6 +49,16 @@ The first photograph download can take time. The media command retries interrupt
 Open **Administrator** in the footer and sign in with the initial credentials saved in `.local/admin-credentials.txt`. A record needs at least one citation and an approved, prepared cover image before publication. The editor manages metadata for prepared images.
 
 To use an existing PostgreSQL server, copy `.env.example` to `.env` and set `DATABASE_URL` and a random `SESSION_SECRET` of at least 32 characters. Set `ADMIN_EMAIL` and an `ADMIN_PASSWORD` of at least 12 characters before creating the first administrator.
+
+### Living Memory
+
+The map uses heritage locations from the catalogue. The five Sahapedia interviews stay on the publisher’s website. Community contributions start empty.
+
+On an existing installation apply `npm run db:migrate` or sign in as an administrator and select **Living Memory → Activate Living Memory**. This button applies only migration 009 to the connected database. Check which database the deployment uses first. The interview directory works before activation.
+
+At `/living-memory`, add the original transcript, up to three translations and an optional voice clip of up to 40 seconds. Recording requires HTTPS or localhost. Some browsers support on-device translation drafts for specific language pairs. Contributors and reviewers can always enter translations manually. Review consent, personal information and translations in **Administrator → Living Memory** before publishing.
+
+Keep the private withdrawal code returned after submission. Withdrawal deletes the transcript, translations and recording from the active database. Copies made by visitors and existing backups may remain. Restrict access to backups, which include pending stories and recordings, and honour withdrawals when restoring an older snapshot.
 
 ## Try the database features
 

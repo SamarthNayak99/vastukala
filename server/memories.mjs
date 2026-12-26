@@ -85,6 +85,14 @@ async function audio(req,res,admin){
 async function ready(){
  return (await pool.query("SELECT to_regclass('public.oral_histories') IS NOT NULL AS ready")).rows[0].ready;
 }
+async function places(){
+ const enabled=await ready();
+ const {rows}=await pool.query(`SELECT s.id,s.slug,s.name,s.state,s.district,s.map_latitude,s.map_longitude,
+  ${enabled?'count(m.id)::int':'0'} AS count FROM sites s
+  ${enabled?'LEFT JOIN oral_histories m ON m.site_id=s.id AND m.published_at IS NOT NULL':''}
+  WHERE ${publicSite} GROUP BY s.id ORDER BY s.name`);
+ return {items:rows};
+}
 async function initialize(){
  const name='009_oral_histories.sql';
  const sql=await readFile(new URL('../database/migrations/009_oral_histories.sql',import.meta.url),'utf8');
@@ -99,6 +107,7 @@ export function memoryRoutes(csrf,{admin=false}={}){
  const router=Router();
  router.use((req,res,next)=>{res.set('Cache-Control','private, no-store');next();});
  if(admin)router.post('/initialize',csrf,async(req,res)=>{await initialize();res.json({ok:true});});
+ else router.get('/places',async(req,res)=>res.json(await places()));
  router.use(async(req,res,next)=>{
   if(await ready())return next();
   if(req.method==='GET' && req.path==='/')return res.json({ready:false,items:[],more:false});
@@ -119,12 +128,6 @@ export function memoryRoutes(csrf,{admin=false}={}){
   });
  }else{
   const limit=rateLimit({windowMs:15*60*1000,limit:20,standardHeaders:'draft-8',legacyHeaders:false,message:{error:'Please try again in 15 minutes.'}});
-  router.get('/places',async(req,res)=>{
-   const {rows}=await pool.query(`SELECT s.id,s.slug,s.name,s.state,s.district,s.map_latitude,s.map_longitude,
-    count(m.id)::int AS count FROM sites s LEFT JOIN oral_histories m
-    ON m.site_id=s.id AND m.published_at IS NOT NULL WHERE ${publicSite} GROUP BY s.id ORDER BY s.name`);
-   res.json({items:rows});
-  });
   router.post('/',limit,csrf,async(req,res)=>res.status(201).json(await submit(req.body)));
   router.post('/withdraw',limit,csrf,async(req,res)=>{
    const {receipt}=z.object({receipt:z.string().trim().regex(/^[a-f0-9]{48}$/)}).strict().parse(req.body);

@@ -4,6 +4,9 @@
   "buildCommand": "npm run build:vercel",
   "outputDirectory": "client/dist",
   "regions": ["sin1"],
+  "functions": {
+    "api/index.mjs": { "includeFiles": "database/migrations/009_oral_histories.sql" }
+  },
   "routes": [
     { "src": "/api/(.*)", "dest": "/api/index?__vastukala_route=$1" },
     { "handle": "filesystem" },

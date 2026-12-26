@@ -2,7 +2,17 @@
 
 ## Photographs and research
 
-Individual photographs retain their own licences. `research/media-manifest.json` records each author, source page, original URL, licence code/URL and modification note. The visitor interface shows attribution. Original photographs and generated display files are excluded from Git and recreated using the media script. Reuse must follow each image's licence, including applicable attribution and share-alike conditions.
+Individual photographs retain their own licences. `research/media-manifest.json` records each author, source page, original URL, licence code/URL and modification note. The visitor interface shows attribution. Original catalogue photographs and generated display files are excluded from Git and recreated using the media script. Reuse must follow each image's licence, including applicable attribution and share-alike conditions.
+
+Vanished India includes six public-domain scans from Wikimedia Commons in `client/public/vanished/`. The plans are by Wagner & Debes for Baedeker, 1914. See the linked source records for provenance.
+
+| Place | Photograph | City plan |
+| --- | --- | --- |
+| Delhi | [Chandni Chowk, Jadu Kissen](https://commons.wikimedia.org/wiki/File:Kissen1910.jpg) | [Delhi](https://commons.wikimedia.org/wiki/File:Delhi_(Baedeker,_1914).jpg) |
+| Chennai | [Moore Market, India Illustrated, 1905](https://commons.wikimedia.org/wiki/File:The_Moore_Market.jpg). Courtesy of Special Collections, University of Houston Libraries. | [Madras](https://commons.wikimedia.org/wiki/File:Madras_(Baedeker,_1914).jpg) |
+| Kolkata | [Old pontoon bridge, photographer unknown](https://commons.wikimedia.org/wiki/File:Old_Pontoon_Bridge.jpg) | [Calcutta](https://commons.wikimedia.org/wiki/File:Calcutta_(Baedeker,_1914).jpg) |
+
+India’s Living Memory links to external interviews published by Sahapedia. The interview credits and links are in `client/src/memory-sources.mjs`. Community contributors give permission to share their stories on Vastukala. Further reuse requires permission from the rights holders.
 
 Historical claims link to their sources through the research dataset and database citations. A reference to a source is not a grant of rights to reproduce its complete text or images.
 

@@ -58,7 +58,7 @@ export default function MemorySubmission({places,site,close}){
   <button type="button" className="button" onClick={close}>Back to the archive</button>
  </section>;
  return <form className="memory-form memory-submit" onSubmit={submit}>
-  <div>
+  <div inert={busy}>
    <h2>Share a memory</h2>
    <p>What did the street sound like? Who taught you a building technique? Write in the speaker’s own words. Leave out phone numbers, home addresses and sensitive details.</p>
    <label>Heritage location
@@ -70,7 +70,7 @@ export default function MemorySubmission({places,site,close}){
    <label>Public name or pseudonym (optional)<input name="speaker" maxLength="80" placeholder="Anonymous"/></label>
    <MemoryVoice onChange={setVoice} onBusy={setProcessing}/>
   </div>
-  <div>
+  <div inert={busy}>
    <label>Story title<input name="title" dir="auto" required minLength="3" maxLength="140"/></label>
    <label>Original language
     <select value={language} onChange={e=>setLanguage(e.target.value)}>

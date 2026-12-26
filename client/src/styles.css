@@ -15,8 +15,12 @@
  .header-actions{grid-column:2;grid-row:1}
 }
 
-/* Keep the architecture guide link readable as navigation wraps. */
+/* Keep the expanded archive navigation readable as links wrap. */
 .header nav{min-width:0;flex-wrap:wrap;row-gap:0}.header nav a{white-space:nowrap}
+@media(min-width:701px){
+ .header nav{justify-content:center;column-gap:clamp(14px,1.5vw,24px)}
+}
+@media(max-width:1240px){.header-link{display:none}}
 
 .resolver-link {display:inline-block;margin-top:12px;color:var(--rust);font-size:12px;text-decoration:underline;text-underline-offset:3px}
 @media(min-width:701px) {.header {height:auto;min-height:105px}}

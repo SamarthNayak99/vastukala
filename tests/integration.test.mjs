@@ -7,6 +7,8 @@ import bcrypt from 'bcryptjs';
 import hotspotSeeds from '../research/hotspots.mjs';
 import {resolveHeritageName,filterByPlace} from '../client/src/name-resolver.mjs';
 import {historicalQuery} from '../client/src/heritage-filters.mjs';
+import {interviews} from '../client/src/memory-sources.mjs';
+import {maxVoiceBytes} from '../shared/memory.mjs';
 
 test('DBMS Lab exposes actual public schema and bounded samples, excluding infrastructure',async()=>{
  const schema=(await request(app).get('/api/lab/schema').expect(200)).body;
@@ -586,6 +588,27 @@ test('timeline and event endpoints use bounded query counts while preserving pub
  finally{await pool.query('DELETE FROM buildings WHERE id=$1',[hidden.id]);}
 });
 
+test('linked interviews have mapped sites even before Living Memory is activated',async()=>{
+ await pool.query('ALTER TABLE oral_histories RENAME TO inactive_histories');
+ try{
+  const {body}=await request(app).get('/api/memories').expect(200);
+  assert.equal(body.ready,false);
+  await request(app).post('/api/memories').send({}).expect(503);
+  const {items}=(await request(app).get('/api/memories/places').expect(200)).body;
+  assert.ok(items.every(place=>place.count===0));
+  assert.equal(new Set(interviews.map(item=>item.url)).size,5);
+  for(const item of interviews){
+   const place=items.find(place=>place.slug===item.site);
+   assert.ok(place?.map_latitude && place?.map_longitude,item.site);
+   assert.equal(new URL(item.url).origin,'https://www.sahapedia.org');
+   assert.ok(item.title && item.speaker);
+  }
+  assert.equal((await request(app).get('/api/memories')).body.ready,false);
+ }finally{
+  await pool.query('ALTER TABLE inactive_histories RENAME TO oral_histories');
+ }
+});
+
 test('oral histories require consent, a valid public place and separate recording permission',async()=>{
  const agent=request.agent(app);
  const {csrf}=(await agent.get('/api/auth/session')).body;
@@ -600,6 +623,19 @@ test('oral histories require consent, a valid public place and separate recordin
  await agent.get('/api/lab/tables/oral_histories').expect(400);
  await agent.get('/api/memories?status=pending').expect(200).expect(({body})=>assert.deepEqual(body.items,[]));
  const {receipt}=(await post({}).expect(201)).body;
+ await agent.post('/api/memories/withdraw').set('X-CSRF-Token',csrf).send({receipt}).expect(200);
+});
+
+test('the full 40-second recording fits the API and an extra sample is rejected',async()=>{
+ const agent=request.agent(app);
+ const {csrf}=(await agent.get('/api/auth/session')).body;
+ const post=bytes=>agent.post('/api/memories').set('X-CSRF-Token',csrf).send({
+  site:'hampi',title:'Temporary test',role:'Historian',speaker:'Anonymous',language:'kn',
+  transcript:'Temporary text for an audio duration test.',translations:{},
+  voice:Buffer.alloc(bytes).toString('base64'),consent:true,voiceConsent:true
+ });
+ await post(maxVoiceBytes+2).expect(400);
+ const {receipt}=(await post(maxVoiceBytes).expect(201)).body;
  await agent.post('/api/memories/withdraw').set('X-CSRF-Token',csrf).send({receipt}).expect(200);
 });
 
@@ -631,6 +667,8 @@ test('moderation protects recordings, preserves original text and allows complet
  await agent.put(manage).send(moderation).expect(403);
  const moderate=patch=>agent.put(manage).set('X-CSRF-Token',csrf).send({...moderation,...patch});
  await moderate({transcript:'Changed'}).expect(400);
+ await moderate({translations:{en:'Overwrite original'}}).expect(409);
+ await moderate({translations:{kn:'1',ta:'2',hi:'3',bho:'4'}}).expect(400);
  await moderate({}).expect(200);
  await moderate({}).expect(409);
  assert.equal((await place()).count,1);
