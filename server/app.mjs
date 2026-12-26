@@ -1,3 +1,4 @@
+import {memoryRoutes} from './memories.mjs';
 import {nameDirectory} from './name-resolver.mjs';
 import {claimMonuments,checkHeritageClaim} from './heritage-claims.mjs';
 import {listEmpires,getEmpire,saveEmpire,saveAssociation} from './empires.mjs';
@@ -23,7 +24,7 @@ export async function createApp() {
  if(!secret&&!production){try{secret=JSON.parse(await readFile('.local/runtime.json','utf8')).sessionSecret;}catch{}}
  if(!secret||secret.length<32)throw new Error('Set SESSION_SECRET to at least 32 characters.');
  if(production)app.set('trust proxy',1);
- app.use(helmet({contentSecurityPolicy:{directives:{imgSrc:["'self'","data:","https://*.tile.openstreetmap.org"],scriptSrc:["'self'"],styleSrc:["'self'","'unsafe-inline'","https://fonts.googleapis.com"],fontSrc:["'self'","https://fonts.gstatic.com"],upgradeInsecureRequests:production?[]:null}}}));
+ app.use(helmet({contentSecurityPolicy:{directives:{mediaSrc:["'self'","blob:"],imgSrc:["'self'","data:","https://*.tile.openstreetmap.org"],scriptSrc:["'self'"],styleSrc:["'self'","'unsafe-inline'","https://fonts.googleapis.com"],fontSrc:["'self'","https://fonts.gstatic.com"],upgradeInsecureRequests:production?[]:null}}}));
  app.use(express.json({limit:'2mb'}));
  const Store=connectPgSimple(session);
  const store=new Store({pool,tableName:'sessions'});app.locals.sessionStore=store;
@@ -61,9 +62,11 @@ export async function createApp() {
  app.get('/api/auth/session',(req,res)=>{req.session.csrf ||= randomBytes(24).toString('hex');res.set('Cache-Control','no-store').json({authenticated:Boolean(req.session.adminId),csrf:req.session.csrf});});
  const csrf=(req,res,next)=>{const token=Buffer.from(req.get('X-CSRF-Token')||''),expected=Buffer.from(req.session.csrf||'');if(!token.length||token.length!==expected.length||!timingSafeEqual(token,expected))return res.status(403).json({error:'Session expired. Refresh the page and try again.'});next();};
  const admin=(req,res,next)=>req.session.adminId?next():res.status(401).json({error:'Administrator login required.'});
+ app.use('/api/memories',memoryRoutes(csrf));
  app.post('/api/auth/login',rateLimit({windowMs:15*60*1000,limit:10,standardHeaders:'draft-8',legacyHeaders:false}),csrf,async(req,res)=>{const input=z.object({email:z.email().max(254),password:z.string().min(1).max(200)}).parse(req.body);const account=(await pool.query('SELECT * FROM admins WHERE email=$1',[input.email.toLowerCase()])).rows[0];if(!account||!await bcrypt.compare(input.password,account.password_hash))return res.status(401).json({error:'Email or password is incorrect.'});await new Promise((resolve,reject)=>req.session.regenerate(error=>error?reject(error):resolve()));req.session.adminId=account.id;req.session.csrf=randomBytes(24).toString('hex');res.json({authenticated:true,csrf:req.session.csrf});});
  app.post('/api/auth/logout',admin,csrf,async(req,res)=>{await new Promise((resolve,reject)=>req.session.destroy(error=>error?reject(error):resolve()));res.clearCookie('vastukala.sid');res.json({ok:true});});
  app.use('/api/admin',admin,(req,res,next)=>{res.set('Cache-Control','no-store');next();});
+ app.use('/api/admin/memories',memoryRoutes(csrf,{admin:true}));
  app.post('/api/admin/empires',csrf,async(req,res)=>res.status(201).json(await saveEmpire(req.body)));
  app.put('/api/admin/empires/:id',csrf,async(req,res)=>res.json(await saveEmpire(req.body,z.coerce.number().int().positive().parse(req.params.id))));
  app.post('/api/admin/empire-associations',csrf,async(req,res)=>res.status(201).json(await saveAssociation(req.body)));

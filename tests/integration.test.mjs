@@ -585,3 +585,71 @@ test('timeline and event endpoints use bounded query counts while preserving pub
  try{await request(app).get('/api/buildings/hidden-events-test/events').expect(404);}
  finally{await pool.query('DELETE FROM buildings WHERE id=$1',[hidden.id]);}
 });
+
+test('oral histories require consent, a valid public place and separate recording permission',async()=>{
+ const agent=request.agent(app);
+ const {csrf}=(await agent.get('/api/auth/session')).body;
+ const story={title:'Test interview',site:'hampi',language:'en',speaker:'Anonymous',role:'Resident',
+  transcript:'Temporary transcript for the isolated test database.',consent:true,translations:{},voiceConsent:false};
+ const post=patch=>agent.post('/api/memories').set('X-CSRF-Token',csrf).send({...story,...patch});
+ await agent.post('/api/memories').send(story).expect(403);
+ for(const patch of [{site:'unknown'},{consent:false},{speaker:''},{language:'xyz'},{translations:{en:'Overwrite'}},
+  {published:true},{voice:'AAE='},{voiceConsent:true},{voiceConsent:true,voice:'AA=='}])await post(patch).expect(400);
+ await agent.get('/api/admin/memories').expect(401);
+ await agent.post('/api/admin/memories/initialize').expect(401);
+ await agent.get('/api/lab/tables/oral_histories').expect(400);
+ await agent.get('/api/memories?status=pending').expect(200).expect(({body})=>assert.deepEqual(body.items,[]));
+ const {receipt}=(await post({}).expect(201)).body;
+ await agent.post('/api/memories/withdraw').set('X-CSRF-Token',csrf).send({receipt}).expect(200);
+});
+
+test('moderation protects recordings, preserves original text and allows complete withdrawal',async()=>{
+ const agent=request.agent(app);
+ let {csrf}=(await agent.get('/api/auth/session')).body;
+ const sample=Buffer.alloc(32000,2);
+ const transcript='Test only. This recording and text should remain private until review.';
+ const {receipt}=(await agent.post('/api/memories').set('X-CSRF-Token',csrf).send({
+  site:'badami',title:'Temporary test',role:'Artisan',speaker:'Anonymous',transcript,language:'en',
+  translations:{},voice:sample.toString('base64'),consent:true,voiceConsent:true
+ }).expect(201)).body;
+ assert.match(receipt,/^[a-f0-9]{48}$/);
+ const place=async()=> (await agent.get('/api/memories/places')).body.items.find(row=>row.slug==='badami');
+ assert.equal((await place()).count,0);
+ assert.deepEqual((await agent.get('/api/memories')).body.items,[]);
+ const auth=await agent.post('/api/auth/login').set('X-CSRF-Token',csrf).send({email:'tester@vastukala.local',password:'test-password-1234'}).expect(200);
+ csrf=auth.body.csrf;
+ await agent.post('/api/admin/memories/initialize').expect(403);
+ await agent.post('/api/admin/memories/initialize').set('X-CSRF-Token',csrf).expect(200);
+ const [memory]=(await agent.get('/api/admin/memories').expect(200)).body.items;
+ assert.equal(memory.transcript,transcript);
+ assert.ok(memory.recorded && !memory.withdrawal_hash);
+ const url='/api/memories/'+memory.id+'/audio',manage='/api/admin/memories/'+memory.id;
+ await request(app).get(url).expect(404);
+ await request(app).get(manage+'/audio').expect(401);
+ await agent.get(manage+'/audio').expect(200).expect('Content-Type',/audio\/wav/);
+ const moderation={publish:true,translations:{kn:'ಪರೀಕ್ಷೆ'},revision:1};
+ await agent.put(manage).send(moderation).expect(403);
+ const moderate=patch=>agent.put(manage).set('X-CSRF-Token',csrf).send({...moderation,...patch});
+ await moderate({transcript:'Changed'}).expect(400);
+ await moderate({}).expect(200);
+ await moderate({}).expect(409);
+ assert.equal((await place()).count,1);
+ const [entry]=(await request(app).get('/api/memories?site=badami&language=kn').expect(200)).body.items;
+ assert.equal(entry.transcript,transcript);
+ assert.equal(entry.translations.kn,'ಪರೀಕ್ಷೆ');
+ for(const key of ['voice','consent_at','revision','withdrawal_hash'])assert.ok(!(key in entry));
+ assert.deepEqual((await agent.get('/api/memories?site=hampi')).body.items,[]);
+ const wav=await request(app).get(url).set('Range','bytes=0-43').buffer(true)
+  .parse((res,cb)=>{const chunks=[];res.on('data',chunk=>chunks.push(chunk));res.on('end',()=>cb(null,Buffer.concat(chunks)));})
+  .expect(206).expect('Cache-Control',/no-store/).expect('Content-Range','bytes 0-43/32044');
+ assert.equal(wav.body.toString('ascii',0,4),'RIFF');
+ assert.equal(wav.body.readUInt32LE(40),32000);
+ await moderate({revision:2,publish:false}).expect(200);
+ await request(app).get(url).expect(404);
+ await moderate({revision:3}).expect(200);
+ await agent.post('/api/memories/withdraw').set('X-CSRF-Token',csrf).send({receipt:'0'.repeat(48)}).expect(404);
+ await agent.post('/api/memories/withdraw').set('X-CSRF-Token',csrf).send({receipt}).expect(200);
+ await request(app).get(url).expect(404);
+ assert.equal((await place()).count,0);
+ assert.deepEqual((await agent.get('/api/admin/memories?status=published')).body.items,[]);
+});
