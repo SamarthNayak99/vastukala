@@ -1,0 +1,33 @@
+import React,{lazy} from 'react';
+import {Link,NavLink} from 'react-router-dom';
+import './archive-features.css';
+
+export const features=[
+ {path:'/vanished-india',label:'Vanished India',intro:'Revisit lost landmarks through photographs, maps and drawings.',Page:lazy(()=>import('./VanishedIndia'))},
+];
+
+export function FeatureLinks(){
+ return <>{features.map(({path,label})=><NavLink key={path} to={path}>{label}</NavLink>)}</>;
+}
+
+export function FeatureIndex(){
+ return <section aria-label="Explore the archive" className="feature-index">
+  {features.map(({path,label,intro})=><Link to={path} key={path}>
+   <h3>{label}<span aria-hidden="true">→</span></h3><p>{intro}</p>
+  </Link>)}
+ </section>;
+}
+
+export function FeaturePage({title,accent,children,summary}) {
+ return <div className="explore-page feature-page">
+  <div className="feature-head">
+   <h1>{title} <em>{accent}</em></h1>
+   <p>{summary}</p>
+  </div>
+  {children}
+ </div>;
+}
+
+export function Citation({href,children}) {
+ return <a className="archive-ref" href={href} target="_blank" rel="noreferrer">{children}</a>;
+}

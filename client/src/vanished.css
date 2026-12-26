@@ -1,0 +1,32 @@
+.lost-selector {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:30px}
+.lost-selector button {display:flex;align-items:center;gap:16px;padding:8px;text-align:left;font:26px/1.1 'Libre Caslon Display',Georgia,serif}
+.lost-selector button[aria-pressed=true] {background:light-dark(#eee5d7,#382c23);border-color:var(--rust);box-shadow:inset 0 -2px var(--rust)}
+.lost-selector button:hover {border-color:var(--rust)}
+.lost-selector img {width:32%;height:68px;object-fit:cover;object-position:50% 34%}
+.lost-selector small {display:block;margin-top:4px;color:var(--muted);font:12px 'DM Sans',sans-serif}
+.lost-spread {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:5%;align-items:start}
+.lost-spread figure {min-width:0;margin:0}
+.lost-plate {display:grid;place-items:center;background:#27241f;height:clamp(380px,39vw,555px);margin-top:14px;overflow:hidden;grid-template-rows:100%}
+.lost-plate img,.lost-plan {display:block;width:100%;height:100%;object-fit:contain}
+.lost-drawing {width:100%;height:100%;color:var(--ink);background-color:light-dark(#eee6d7,#342b22);background-image:linear-gradient(to right,var(--line) 1px,transparent 1px),linear-gradient(to bottom,var(--line) 1px,transparent 1px);background-size:28px 28px}
+.lost-drawing .inferred {display:none;stroke:var(--rust);stroke-dasharray:5 4;stroke-width:2}
+.lost-drawing.with-inference .inferred {display:block}
+.lost-spread figcaption,.lost-tools {font-size:12px;line-height:1.7;color:var(--muted);margin-top:12px}
+.lost-tools {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.lost-tools label {color:var(--ink);display:flex;align-items:center;gap:6px}
+.lost-copy h2 {font-size:clamp(36px,3.5vw,56px);margin:0 0 14px}
+.lost-copy>p:not(.eyebrow) {font-size:15px}
+.lost-copy ol {list-style:none;padding:0;margin:24px 0}
+.lost-copy li {border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:62px 1fr;gap:16px;font-size:14px;line-height:1.6}
+.lost-copy li strong {font-weight:600;color:var(--rust)}
+.lost-sources {display:grid;gap:6px;justify-items:start}
+.lost-sources p {margin:0}
+@media(max-width:800px){
+ .lost-selector {gap:8px;margin-bottom:18px}
+ .lost-selector button {display:block;font-size:22px;padding:6px}
+ .lost-selector img {width:100%;height:58px;display:block;margin-bottom:8px}
+ .lost-selector small {font-size:11px}
+ .lost-spread {grid-template-columns:1fr;gap:24px}
+ .lost-plate {height:clamp(265px,80vw,475px)}
+ .lost-tools button {min-height:44px}
+}
