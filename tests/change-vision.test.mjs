@@ -47,7 +47,12 @@ for (const study of studies) test(study.subject+' • every dated pair registers
     assert.ok(a.author && a.license && a.note && new URL(a.source).protocol==='https:');
     for (const b of study.photos.slice(i+1)) {
       assert.ok(a.date<b.date);
-      const r=comparePhotos(cv,await frame(a.id),await frame(b.id));
+      const source=await frame(a.id);
+      const r=comparePhotos(cv,source,await frame(b.id));
+      for (const y of [0,Math.floor(r.height/2),r.height-1]){
+        const offset=((r.crop.y+y)*source.width+r.crop.x)*4;
+        assert.ok(source.data.subarray(offset,offset+4*r.width).equals(r.before.subarray(y*r.width*4,(y+1)*r.width*4)));
+      }
       assert.ok(r.matched>=14 && r.error<3.5 && r.coverage>=25);
       assert.ok(summarize(r,.52).flags.length>0);
     }

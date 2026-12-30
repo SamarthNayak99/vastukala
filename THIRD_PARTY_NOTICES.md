@@ -30,7 +30,7 @@ No broad open-source licence has been added for Vastukala project code in this p
 
 ## Heritage Change Detection
 
-The photographic studies in `client/public/changes` are resized WebP copies. Each
+The photographic studies in `client/public/changes` are resized WebP copies, with selected crops of details. Each
 photograph retains its own licence, including share-alike terms where applicable.
 See [the dated credits and source links](client/src/change/studies.mjs) for
 authors, individual licences and original file pages. Comparisons crop, align

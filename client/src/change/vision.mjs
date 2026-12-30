@@ -140,7 +140,9 @@ export function comparePhotos(cv,early,late) {
     if (crop.area<a.rows*a.cols*.25 || Math.min(crop.w,crop.h)<100) reject();
     function extract(image) {
       const view=keep(image.roi(new cv.Rect(crop.x,crop.y,crop.w,crop.h)));
-      const rgba=keep(view.clone()), gray=keep(new cv.Mat());
+      const rgba=keep(new cv.Mat()), gray=keep(new cv.Mat());
+      // A ROI can have a larger row stride than width × 4. Materialize a packed copy.
+      view.copyTo(rgba);
       cv.cvtColor(rgba,gray,cv.COLOR_RGBA2GRAY);
       cv.GaussianBlur(gray,gray,new cv.Size(5,5),1.2);
       return {data:rgba.data.slice(),gray:gray.data.slice()};
@@ -148,7 +150,7 @@ export function comparePhotos(cv,early,late) {
     const first=extract(a), last=extract(aligned);
     const diff=differences(first.gray,last.gray,crop.w,crop.h);
     if (diff.samples.filter(p=>p.score>.48).length>diff.samples.length*.55) reject();
-    return {...stats,...diff,width:crop.w,height:crop.h,coverage:Math.round(100*crop.area/(a.rows*a.cols)),
+    return {...stats,...diff,crop,width:crop.w,height:crop.h,coverage:Math.round(100*crop.area/(a.rows*a.cols)),
       before:first.data,after:last.data};
   } finally {
     for (const obj of owned.reverse()) obj.delete();
