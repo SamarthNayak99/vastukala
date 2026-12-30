@@ -691,3 +691,47 @@ test('moderation protects recordings, preserves original text and allows complet
  assert.equal((await place()).count,0);
  assert.deepEqual((await agent.get('/api/admin/memories?status=published')).body.items,[]);
 });
+
+test('condition photographs require consent, safe decoding, CSRF and moderation before publication',async()=>{
+ const sharp=(await import('sharp')).default;
+ const original=await sharp('client/public/changes/taj-feb.webp').withMetadata().jpeg().toBuffer();
+ const body={slug:'taj-mahal-agra',viewpoint:'minarets',date:'2016-02-17',author:'Test photographer',
+   note:'Test observation of scaffolding',image:original.toString('base64'),consent:true};
+ const visitor=request.agent(app), staff=request.agent(app);
+ const url='/api/condition-photos', adminUrl='/api/admin/condition-photos';
+ const userToken=(await visitor.get('/api/auth/session')).body.csrf;
+ const submit=diff=>visitor.post(url).set('X-CSRF-Token',userToken).send({...body,...diff});
+ await visitor.post(url).send(body).expect(403);
+ await visitor.get(adminUrl).expect(401);
+ await visitor.post(adminUrl+'/initialize').set('X-CSRF-Token',userToken).expect(401);
+ for(const diff of [{consent:false},{image:'AAAA'},{image:'/9j/AAAA'},{date:'2099-01-01'},{slug:'unknown-monument'}])
+   await submit(diff).expect(400);
+ const token=(await staff.get('/api/auth/session')).body.csrf;
+ const {csrf}=(await staff.post('/api/auth/login').set('X-CSRF-Token',token)
+   .send({email:'tester@vastukala.local',password:'test-password-1234'}).expect(200)).body;
+ await staff.post(adminUrl+'/initialize').set('X-CSRF-Token',csrf).send({}).expect(200);
+ const {receipt}=(await submit({}).expect(201)).body;
+ const pending=(await staff.get(adminUrl).expect(200)).body.items[0];
+ const item='/'+pending.id;
+ const edit=payload=>staff.put(adminUrl+item).set('X-CSRF-Token',csrf).send(payload);
+ assert.equal((await visitor.get(url)).body.items.length,0);
+ await visitor.get(url+item+'/image').expect(404);
+ const clean=(await staff.get(adminUrl+item+'/image').expect(200)).body;
+ assert.equal((await sharp(clean).metadata()).exif,undefined);
+ const approval={revision:1,publish:true,review:'Source checked for this test.'};
+ await edit({...approval,review:''}).expect(400);
+ await edit(approval).expect(200);
+ await edit(approval).expect(409);
+ assert.equal((await visitor.get(url+'?slug=agra-fort')).body.items.length,0);
+ const listing=(await visitor.get(url+'?slug=taj-mahal-agra&viewpoint=minarets')).body.items;
+ assert.equal(listing[0].date,body.date);
+ assert.equal(listing[0].withdrawal_hash,undefined);
+ await visitor.get(url+item+'/image').expect(200).expect('Content-Type',/image\/jpeg/);
+ await edit({...approval,publish:false,revision:2}).expect(200);
+ await visitor.get(url+item+'/image').expect(404);
+ await edit({...approval,revision:3}).expect(200);
+ const withdraw=()=>visitor.post(url+'/withdraw').set('X-CSRF-Token',userToken).send({receipt});
+ await withdraw().expect(200);
+ await withdraw().expect(404);
+ await staff.get(adminUrl+item+'/image').expect(404);
+});
