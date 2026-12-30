@@ -27,3 +27,15 @@ The interface requests Google Fonts with local/system fallbacks. Fonts and exter
 Dependencies and resolved versions are recorded in `package.json` and `package-lock.json`. React, Express, PostgreSQL tooling, Leaflet, markercluster, Sharp and other dependencies retain their respective licences. Installing dependencies does not transfer their ownership or remove their licence obligations.
 
 No broad open-source licence has been added for Vastukala project code in this private first version.
+
+## Heritage Change Detection
+
+The photographic studies in `client/public/changes` are resized WebP copies. Each
+photograph retains its own licence, including share-alike terms where applicable.
+See [the dated credits and source links](client/src/change/studies.mjs) for
+authors, individual licences and original file pages. Comparisons crop, align
+and optionally highlight the images. Credits and licence links accompany them
+in the viewer and printed record.
+
+OpenCV.js is distributed by @techstark/opencv-js under the
+[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
