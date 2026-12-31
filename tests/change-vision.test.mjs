@@ -58,3 +58,13 @@ for (const study of studies) test(study.subject+' • every dated pair registers
     }
   }
 });
+
+test('practice files have unique digests for local date and attribution lookup',async()=>{
+  const {readFile}=await import('node:fs/promises');
+  const {createHash}=await import('node:crypto');
+  const known=JSON.parse(await readFile('client/src/change/known-photos.json'));
+  const images=studies.flatMap(study=>study.photos);
+  assert.equal(new Set(Object.values(known)).size,images.length);
+  for (const photo of images)
+    assert.equal(createHash('sha256').update(await readFile('client/public'+photo.src)).digest('hex'),known[photo.id]);
+});

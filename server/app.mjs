@@ -87,7 +87,12 @@ export async function createApp() {
  app.post('/api/admin/sources',csrf,async(req,res)=>{const b=z.object({title:z.string().min(1).max(500),author_or_publisher:z.string().min(1).max(500),url:z.url().refine(x=>/^https?:/.test(x)),accessed_on:z.iso.date()}).parse(req.body);res.status(201).json((await pool.query('INSERT INTO sources(title,author_or_publisher,url,accessed_on) VALUES($1,$2,$3,$4) RETURNING *',[b.title,b.author_or_publisher,b.url,b.accessed_on])).rows[0]);});
  app.use('/api',(req,res)=>res.status(404).json({error:'Endpoint not found.'}));
  app.use('/media',express.static(path.resolve('media/display'),{maxAge:'1d',dotfiles:'deny'}));
- app.use(express.static(path.resolve('client/dist')));
+ // The self-contained OpenCV worker generates bindings at runtime. Only
+ // this worker may compile code. It cannot fetch scripts or make requests.
+ app.use(express.static(path.resolve('client/dist'),{setHeaders(res,file){
+  if(/^change\.worker-[\w-]+\.js$/.test(path.basename(file)))
+   res.set('Content-Security-Policy', "default-src 'none'; script-src 'unsafe-eval'");
+ }}));
  app.get('/{*splat}',(req,res)=>res.sendFile(path.resolve('client/dist/index.html')));
  app.use((error,req,res,next)=>{if(error instanceof z.ZodError)return res.status(400).json({error:error.issues.map(x=>x.message).join(' ')});if(error.code==='23505')return res.status(409).json({error:'That record or relationship already exists.'});if(['23503','23514','22P02','22003'].includes(error.code))return res.status(400).json({error:'Invalid value or relationship. Check the selected records.'});if(error.type==='entity.parse.failed')return res.status(400).json({error:'Invalid JSON.'});if(error.type==='entity.too.large')return res.status(413).json({error:'Record is too large.'});if(!error.status)console.error(error);res.status(error.status||500).json({error:error.status?error.message:'Unable to complete the request.'});});
  return app;
