@@ -1,3 +1,4 @@
+import DemoButton from './DemoButton';
 import React,{useState} from 'react';
 import model from './er-diagrams.json';
 import './er-diagrams.css';
@@ -20,6 +21,7 @@ export default function ErDiagrams({onInspect}){
  const choose=id=>{setSelected(id);setZoom(100);};
  return <section className="lab-er" aria-label="ER diagram collection">
   <div className="er-intro"><p className="eyebrow">THE DATABASE, DRAWN OUT</p><h2>See how the records connect.</h2><p>{model.pages.length} diagrams explain {model.tableCount} permanent tables and {model.fks.length} declared foreign keys, plus the separate temporary practice model.</p></div>
+  <DemoButton onDemo={()=>choose('03-taxonomies')}>Trace materials, styles and elements through their junction tables</DemoButton>
   <div className="er-legend"><span><b>PK</b> Identifies a row</span><span><b>FK</b> References another table</span><span><b>UQ</b> Unique value</span><span><b>?</b> Nullable column</span><span><b>1 / 0..1</b> Required / optional parent</span><span><b>0..*</b> Zero or many children</span></div>
   <div className="er-layout"><nav className="er-menu" aria-label="Choose an ER diagram">{model.pages.map((p,i)=><button key={p.id} aria-pressed={selected===p.id} onClick={()=>choose(p.id)}><span>{String(i+1).padStart(2,'0')}</span>{p.title}</button>)}</nav>
    <article className="er-detail" aria-labelledby="er-title">
