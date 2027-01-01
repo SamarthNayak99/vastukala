@@ -2,7 +2,11 @@ import React,{lazy} from 'react';
 import {Link,NavLink} from 'react-router-dom';
 import './archive-features.css';
 
+const VisitPlanners=lazy(()=>import('./VisitPlanners'));
+
 export const features=[
+ {path:'/heritage-planner',label:'Heritage Planner',intro:'Prepare an access question for a monument in English or Kannada.',Page:VisitPlanners},
+ {path:'/city-planner',label:'City Planner',intro:'Choose two stops in one place and check the route.',Page:VisitPlanners},
  {path:'/change-detection',label:'Heritage Change Detection',intro:'Align dated photographs, magnify the same detail and check what changed.',Page:lazy(()=>import('./change/ChangeDetection'))},
  {path:'/vanished-india',label:'Vanished India',intro:'Revisit lost landmarks through photographs, maps and drawings.',Page:lazy(()=>import('./VanishedIndia'))},
  {path:'/living-memory',label:'Living Memory',intro:'Find interviews on the map and preserve a story in its original language.',Page:lazy(()=>import('./LivingMemory'))},
