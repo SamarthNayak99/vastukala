@@ -7,6 +7,7 @@ import bcrypt from 'bcryptjs';
 import hotspotSeeds from '../research/hotspots.mjs';
 import {resolveHeritageName,filterByPlace} from '../client/src/name-resolver.mjs';
 import {historicalQuery} from '../client/src/heritage-filters.mjs';
+import {badamiFilters,chariotClues,comparisonIds,domeRange,tajPair} from '../client/src/demo-examples.mjs';
 import {mapLocations} from '../client/src/map-locations.mjs';
 import {interviews} from '../client/src/memory-sources.mjs';
 import {maxVoiceBytes} from '../shared/memory.mjs';
@@ -94,6 +95,37 @@ test('original Karnataka records remain across seven locations with prepared pho
  const counts=Object.fromEntries([...new Set(originals.map(x=>x.site))].map(site=>[site,originals.filter(x=>x.site===site).length]));
  assert.deepEqual(counts,{Aihole:6,Badami:6,Belur:1,Halebidu:1,Hampi:8,Pattadakal:7,Somanathapura:1});
 });
+test('Show demo finds the same published examples without assuming numeric IDs',async()=>{
+ const get=async path=>(await request(app).get('/api/'+path).expect(200)).body;
+ const filters=badamiFilters(tax);
+ const collection=await get('buildings?'+new URLSearchParams(filters));
+ assert.deepEqual(collection.items.map(b=>b.slug),['badami-cave-3']);
+ assert.ok(collection.items[0].citations.some(c=>c.url==='https://bagalkot.nic.in/en/tourist-place/badami-caves/'));
+ assert.equal(badamiFilters({...tax,elements:[]}),null);
+
+ const {items}=await get('buildings?limit=200');
+ const pair=await get('compare?ids='+comparisonIds(items));
+ assert.deepEqual(pair.buildings.map(b=>b.slug),['taj-mahal-agra','humayuns-tomb-delhi']);
+ assert.ok(pair.shared.elements.some(e=>e.name==='Dome'));
+ assert.equal(comparisonIds([]),null);
+ const images=items.flatMap(b=>b.images).reverse();
+ const views=tajPair(images).map(i=>images[i]);
+ assert.ok(views.every(im=>im.author&&im.source_page_url));
+ assert.equal(tajPair(views.slice(1)),null);
+ const agra=items.filter(b=>b.site_slug==='india-agra');
+ assert.ok(['taj-mahal-agra','agra-fort'].every(slug=>agra.some(b=>b.slug===slug&&b.latitude&&b.longitude)));
+
+ const {site,form,placement}=chariotClues;
+ const matches=(await get('explore/detail-finder')).items.filter(item=>
+  item.monument.site===site && item.form===form && item.placement===placement);
+ assert.deepEqual(matches.map(item=>item.element.name),['Stone chariot shrine']);
+ assert.equal(matches[0].image.storage_key,'hampi-exterior');
+ const element=tax.elements.find(e=>e.name==='Dome').id;
+ const time=await get('explore/time?'+new URLSearchParams({element,...domeRange}));
+ assert.equal(time.dated.length,11);
+ assert.ok(time.dated.some(b=>b.slug==='taj-mahal-agra'));
+});
+
 test('Detail Finder resolves ten distinct approved and cited markers with documented examples',async()=>{
  const {items}=(await request(app).get('/api/explore/detail-finder').expect(200)).body;
  assert.equal(items.length,10);

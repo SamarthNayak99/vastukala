@@ -16,12 +16,20 @@ Explore [the 50-monument expansion and Empires implementation](docs/india-150.md
 | Comparison | Select two monuments and inspect their shared and distinct features with supporting evidence. |
 | Photograph study | Zoom and pan, open images in full screen, compare photographs, and inspect annotated architectural features. |
 | Maps and timelines | Search clustered site markers by map area. Explore approximate construction ranges, BCE dates, and separately sourced historical events. |
+| Heritage Planner | Load a monument and prepare an access question in English or Kannada. Check current arrangements with site staff. |
+| City Planner | Pick two stops in the same heritage area, reverse the order or open the route in Google Maps. |
 | Heritage Change Detection | Align two dated photos, inspect a shared detail, review visual differences and print a field record. |
 | Vanished India | Compare Delhi’s clock tower, Chennai’s Moore Market and Kolkata’s old pontoon bridge with 1914 city plans. Toggle inferred details in the illustrated reconstructions. |
 | India’s Living Memory | Explore five linked interviews by location, contribute an oral history with permission, and read reviewed translations. |
 | Traditional Construction Lab | Try four interactive models of ventilation, earthquake response, water harvesting and arch thrust. Compare settings and inspect each model’s assumptions. |
 | Administration | Manage monument records, references, prepared photographs, hotspots, and events. Review publication status. |
 | DBMS Lab | Run guided SQL, explore the live schema, and practise transactions, constraint failures, and indexing with temporary tables. |
+
+### Show a working example
+
+Use **Show demo** on a visitor page or DBMS Lab exercise. On Discover, the button pauses the gallery at Vitthala Temple. In **The collection**, look beside the filters. Six selections narrow the results to Badami Cave 3. Use Reset to clear them.
+
+**Ask Vastukala** fills an editable question. Choose **Ask the guide** to send it. **Claim checker** loads an approved Hampi photograph and a caption with a location error. Choose **Check against the archive** to run both checks. **Heritage Change Detection** loads two dated minaret photographs and calculates a change map. Demo actions do not publish contributions or send chat messages.
 
 ### Check a heritage caption or photograph
 
