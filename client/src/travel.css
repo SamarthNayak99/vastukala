@@ -1,0 +1,48 @@
+.trip{max-width:1390px;margin:auto;padding:48px 5% 100px;overflow-wrap:anywhere}
+.trip h1,.trip h2,.trip h3{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:1.06;margin:0}
+.trip h1{font-size:clamp(48px,6vw,84px)}
+.trip h2{font-size:clamp(42px,5vw,68px);margin-bottom:16px}
+.trip h3{font-size:clamp(29px,3vw,38px)}
+.trip h4{font-size:14px;margin:18px 0 6px}
+.trip p{line-height:1.55;margin:0 0 14px}
+.trip .eyebrow{color:var(--rust);letter-spacing:.14em;font-size:11px;text-transform:uppercase}
+.trip-title,.trip-summary,.trip-row,.trip-step,.trip-tools,.trip-links,.trip-search{display:flex;align-items:center;gap:12px}
+.trip-title,.trip-summary,.trip-row{justify-content:space-between}
+.trip-title,.trip-tools,.trip-links,.trip-search,.trip-summary{flex-wrap:wrap}
+.trip-title{padding-bottom:28px;border-bottom:1px solid var(--line)}
+.trip-fields{display:grid;grid-template-columns:1fr 1.2fr;gap:14px;width:min(100%,620px)}
+.trip label{font-size:13px;font-weight:600;min-width:0}
+.trip-fields input,.trip-fields select{display:block;margin-top:7px;width:100%;font-weight:400;font-size:16px}
+.trip-layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr);gap:5%;margin-top:36px}
+.trip-search{margin-top:16px}
+.trip-summary{margin-bottom:8px}
+.trip-summary select{margin-left:6px;padding:7px}
+.trip .trip-note,.trip small,.trip figcaption{color:var(--muted);font-size:13px}
+.trip small{display:block;margin-top:5px}
+.trip-tools button,.trip-row button,.trip-search button{font-size:13px;padding:9px 12px}
+.trip button:enabled:hover{color:var(--rust);border-color:var(--rust)}
+.trip-stop{border-top:1px solid var(--line);margin-top:25px;padding-top:24px;break-inside:avoid}
+.trip-step{align-items:start;margin-bottom:20px}
+.trip-step>span{color:var(--rust);font:italic 26px Georgia;padding-top:4px}
+.trip-story{display:grid;grid-template-columns:37% 1fr;gap:22px;margin-bottom:18px;font-size:15px}
+.trip-story figure{margin:0;min-width:0}
+.trip-story img{width:100%;aspect-ratio:5/4;object-fit:cover;display:block}
+.trip-story figcaption{margin-top:7px;font-size:11px}
+.trip-story .credit{position:static;display:block;color:inherit;background:none;padding:0}
+.trip-story ul{margin:4px 0 16px;padding-left:18px;line-height:1.55}
+.trip-story li::marker{color:var(--rust)}
+.trip a:not(.button):hover{text-decoration:underline}
+.trip-links,.trip-extra>a{font-size:14px;color:var(--rust);font-weight:600}
+.trip-stays{padding:26px;background:light-dark(#ece4d6,#302921);border-top:3px solid var(--rust)}
+.trip aside h3{margin-bottom:10px}
+.trip-stays select{width:100%;margin-bottom:8px}
+.trip-row{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
+.trip-row>span,.trip-row>button{font-size:13px;white-space:nowrap}
+.trip-stays .button{display:block;text-align:center;margin:20px 0 12px}
+.trip-stays .trip-note:last-child{margin:0;font-size:12px}
+.trip-stays .trip-note a{text-decoration:underline}
+.trip-extra{margin:34px 0}
+.trip-extra>a{display:block;margin-top:20px}
+@media(max-width:900px){.trip-layout{grid-template-columns:1fr;gap:26px}.trip-fields{width:100%}.trip-title{gap:24px}.trip{padding-top:28px}}
+@media(max-width:580px){.trip-fields,.trip-story{grid-template-columns:1fr}.trip-stays{padding:20px}.trip-tools{gap:7px}.trip-story img{aspect-ratio:16/9}}
+@media print{body:has(.trip) :is(.header,footer,.lab-corner,.trip-tools,.trip-fields,.trip-search,.trip-extra,.trip-links,.trip-stays select,.trip-stays .button){display:none}.trip{padding:0}.trip-layout{display:block}.trip-stays{break-inside:avoid}.trip-story img{max-height:150px}}

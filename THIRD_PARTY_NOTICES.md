@@ -39,3 +39,9 @@ in the viewer and printed record.
 
 OpenCV.js is distributed by @techstark/opencv-js under the
 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+
+## Travel planner lodging directory
+
+The January 2027 snapshot in `client/src/nearby-stays.json` is a derived database © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), distributed under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The JSON file is the machine-readable database. Each ref identifies the original OpenStreetMap node, way or relation. For example, append the ref to https://www.openstreetmap.org/ to inspect a listing.
+
+The snapshot uses named tourism features tagged hotel, guest_house, hostel or motel near archive points, queried via Overpass. The list uses feature centres and straight-line distance, deduplicates names per destination and excludes identifiable non-lodging entries. No availability, endorsement or price information is implied.

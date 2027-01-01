@@ -6,7 +6,7 @@ const Visitor=createContext(null);
 export const useVisitor=()=>useContext(Visitor);
 
 export function VisitorProvider({children,login}){
- const {pathname}=useLocation();
+ const {pathname,search}=useLocation();
  const admin=/^\/admin(\/|$)/i.test(pathname);
  const start=/^\/login\/*$/i.test(pathname);
  const [session,setSession]=useState(null);
@@ -47,7 +47,8 @@ export function VisitorProvider({children,login}){
  if(!start&&!admin&&!session?.user){
   if(fault)return <main className="page" role="alert">Unable to check your session. <button onClick={refresh}>Retry</button></main>;
   if(!session)return <main className="page" role="status">Checking your session…</main>;
-  return <Navigate replace to="/login"/>;
+  const plan=pathname==='/travel'?'?trip='+encodeURIComponent(search):'';
+  return <Navigate replace to={'/login'+plan}/>;
  }
  return <Visitor.Provider value={{session,user:session?.user,submit,refresh,fault}}>{start?login:children}</Visitor.Provider>;
 }

@@ -92,11 +92,11 @@ function Pending(){
   :<p role="status">Opening your account…</p>}</div>;
 }
 
-function LoginForm({mode,building}){
+function LoginForm({mode,building,trip}){
  const {submit,session}=useVisitor();
  const [error,setError]=useState(''),[busy,setBusy]=useState(false);
  const create=mode==='register',recover=mode==='recover';
- const link=action=>'/login?'+new URLSearchParams({mode:action,...(building?{building}:{})});
+ const link=action=>'/login?'+new URLSearchParams({mode:action,...(building?{building}:{}),...(trip!=null?{trip}:{})});
  const title=create?'Create an account':recover?'Reset password':'Welcome back';
  async function authenticate(path,data){
   if(busy)return;
@@ -142,6 +142,8 @@ export function Login(){
  const mode=['register','recover'].includes(params.get('mode'))?params.get('mode'):'login';
  const slug=params.get('building');
  const building=/^[a-z0-9-]+$/.test(slug||'')?slug:null;
+ const trip=params.get('trip');
+ if(user&&trip!=null)return <Navigate replace to={{pathname:'/travel',search:new URLSearchParams(trip).toString()}}/>;
  if(user)return <Navigate replace to={building?'/buildings/'+building:'/'}/>;
  if(session?.ready===undefined)return <Pending/>;
  return <section className="account-page">
@@ -152,7 +154,7 @@ export function Login(){
     <p>{session.admin?'Sign out of collection management before logging in as a visitor.':
      'Visitor sign-in is waiting for activation by the archive administrator.'}</p>
     <Link className="account-link-text" to="/admin">{session.admin?'Collection management':'Administrator sign-in'} <OpenArrow/></Link>
-   </div>:<LoginForm key={mode} mode={mode} building={building}/>}
+   </div>:<LoginForm key={mode} mode={mode} building={building} trip={trip}/>}
   </div>
   <a className="account-guest" href="/privacy.html">Account privacy</a>
   {!session.admin&&session.ready&&<Link className="account-guest" to="/admin">Administrator sign-in →</Link>}

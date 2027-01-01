@@ -374,6 +374,27 @@ test('SQL calendar dates survive JSON backup round trips without timezone shifts
  const restored=(await pool.query('SELECT $1::date AS accessed_on',[json.accessed_on])).rows[0];
  assert.equal(restored.accessed_on,source.accessed_on);
 });
+test('a visitor can plan from every published place and monument',async()=>{
+ const {itinerary,distanceKm}=await import('../shared/travel.mjs');
+ const hotels=JSON.parse(await readFile('client/src/nearby-stays.json','utf8'));
+ await request(app).get('/api/travel').expect(401);
+ const {body}=await reader.get('/api/travel').expect(200).expect('Cache-Control',/no-store/);
+ const {records:places}=mapLocations(body);
+ assert.equal(places.length,150);
+ assert.equal(new Set(places.map(b=>b.site_id)).size,123);
+ for(const b of places){
+  assert.ok(b.position&&b.details.length&&b.image&&b.summary,b.slug);
+  const plan=itinerary(places,b,null);
+  assert.equal(plan.stops[0].id,b.id);
+  assert.equal(plan.stops.length,places.filter(p=>p.site_id===b.site_id).length);
+  assert.ok(plan.nearby.every(p=>p.km<=60&&p.site_id!==b.site_id));
+  assert.ok(hotels[b.slug]?.length,b.slug);
+  for(const h of hotels[b.slug]){
+   assert.ok(h.name&&h.ref&&distanceKm(b.position,[h.lat,h.lon])<=55,b.slug);
+  }
+ }
+});
+
 test('every published monument has a Google Maps destination and belongs to its recorded pin',async()=>{
  const {items}=(await reader.get('/api/buildings?limit=200').expect(200)).body;
  const {groups}=mapLocations(items);

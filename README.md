@@ -130,3 +130,9 @@ Verification covers the expanded integration and chatbot tests, a successful pro
 The catalogue documents a curated selection of monuments. On the India map, numbered clusters zoom in and pins marked ↗ open their recorded coordinates in Google Maps. Monuments without individual coordinates use an approximate site pin and a name-based Google Maps search in the list below the map. Historical event coverage varies by monument. The [research register](research/resources.md) records source references. Photograph authors and reuse terms are listed in the [media manifest](research/media-manifest.json) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 Local credentials, database files, backups, generated media, and academic submission files belong in the local workspace.
+
+### Travel planner
+
+After signing in, open **Plan a trip** at `/travel`, or select **Plan a visit** on a monument or in the map list. Choose a starting monument, add other archive stops within 60 km, change their order and adjust time per stop. The estimate excludes time in transit. Copying the link preserves the selection in the URL. Anyone opening the link must sign in.
+
+The authenticated `GET /api/travel` reads published monuments, site coordinates, cover images and architectural details. No migration or external API key is required. Lodging suggestions use the dated OpenStreetMap extract described in THIRD_PARTY_NOTICES.md. Listings are attached by monument slug. Newly published places also receive Google Maps searches even before their next lodging update. Distances are approximate and may cross terrain or water.

@@ -72,6 +72,7 @@ export function HeritageMap(){
    {visible.map(b=><div className="map-record" key={b.id}>
     <Link to={'/buildings/'+b.slug}>{b.name} · {b.site}</Link>
     <div className="map-record-actions">
+      <Link to={'/travel?from='+b.slug}>Plan a visit</Link>
      <a href={b.mapsUrl} target="_blank" rel="noopener noreferrer"
       aria-label={`${b.siteOnly?'Search for':'Open'} ${b.name}, ${b.site} on Google Maps (new tab)`}>
       {b.siteOnly?'Search Google Maps':'Google Maps'} ↗

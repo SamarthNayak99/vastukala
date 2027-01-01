@@ -1,0 +1,7127 @@
+{
+  "vitthala-temple-hampi": [
+    {
+      "name": "Siri Guesthouse",
+      "lat": 15.3060698,
+      "lon": 76.4739837,
+      "kind": "guest house",
+      "ref": "node/13381673204"
+    },
+    {
+      "name": "Like Guest House",
+      "lat": 15.3068818,
+      "lon": 76.4760836,
+      "kind": "guest house",
+      "ref": "node/9925995817"
+    },
+    {
+      "name": "Mayura Bhuvaneshwari Hotel",
+      "lat": 15.3091649,
+      "lon": 76.4788819,
+      "kind": "hotel",
+      "ref": "node/2419203463"
+    },
+    {
+      "name": "Hotel Varsha",
+      "lat": 15.3056384,
+      "lon": 76.4740398,
+      "kind": "hotel",
+      "ref": "node/9925995122"
+    },
+    {
+      "name": "Clarks Inn",
+      "lat": 15.3066101,
+      "lon": 76.4769676,
+      "kind": "hotel",
+      "ref": "node/4506422926"
+    },
+    {
+      "name": "Shree Venkateshwara Lodge",
+      "lat": 15.3052389,
+      "lon": 76.4750181,
+      "kind": "hotel",
+      "ref": "node/8196825768"
+    },
+    {
+      "name": "Samrudhi Homestay",
+      "lat": 15.3176172,
+      "lon": 76.4557649,
+      "kind": "guest house",
+      "ref": "node/5884148085"
+    },
+    {
+      "name": "Mani Home Stay",
+      "lat": 15.3135892,
+      "lon": 76.4512672,
+      "kind": "guest house",
+      "ref": "node/14079649887"
+    }
+  ],
+  "chennakeshava-temple-belur": [
+    {
+      "name": "Vishnu Regency",
+      "lat": 13.1624241,
+      "lon": 75.8638205,
+      "kind": "hotel",
+      "ref": "node/647787528"
+    },
+    {
+      "name": "Shankar Comforts",
+      "lat": 13.1639927,
+      "lon": 75.8647483,
+      "kind": "hotel",
+      "ref": "node/1153240314"
+    }
+  ],
+  "virupaksha-temple-pattadakal": [
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    }
+  ],
+  "badami-cave-3": [
+    {
+      "name": "Clarks Inn",
+      "lat": 15.918732,
+      "lon": 75.6803124,
+      "kind": "hotel",
+      "ref": "way/404591164"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Udupi Hotel Anand",
+      "lat": 15.9240747,
+      "lon": 75.6788679,
+      "kind": "hotel",
+      "ref": "way/1130691807"
+    },
+    {
+      "name": "Anand Deluxe Lodge",
+      "lat": 15.9242933,
+      "lon": 75.6787645,
+      "kind": "hotel",
+      "ref": "way/1130691808"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    },
+    {
+      "name": "Mayura Chalukya",
+      "lat": 15.916836,
+      "lon": 75.6747756,
+      "kind": "hotel",
+      "ref": "node/601836401"
+    }
+  ],
+  "durga-temple-aihole": [
+    {
+      "name": "Hotel Badami Court unit of shreejit Resorts Pvt Ltd",
+      "lat": 15.9377829,
+      "lon": 75.6751678,
+      "kind": "hotel",
+      "ref": "node/13589522401"
+    },
+    {
+      "name": "Mavi Retreat",
+      "lat": 15.9376672,
+      "lon": 75.6741464,
+      "kind": "hotel",
+      "ref": "node/13563404601"
+    },
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    }
+  ],
+  "virupaksha-temple-hampi": [
+    {
+      "name": "Siri Guesthouse",
+      "lat": 15.3060698,
+      "lon": 76.4739837,
+      "kind": "guest house",
+      "ref": "node/13381673204"
+    },
+    {
+      "name": "Like Guest House",
+      "lat": 15.3068818,
+      "lon": 76.4760836,
+      "kind": "guest house",
+      "ref": "node/9925995817"
+    },
+    {
+      "name": "Mayura Bhuvaneshwari Hotel",
+      "lat": 15.3091649,
+      "lon": 76.4788819,
+      "kind": "hotel",
+      "ref": "node/2419203463"
+    },
+    {
+      "name": "Hotel Varsha",
+      "lat": 15.3056384,
+      "lon": 76.4740398,
+      "kind": "hotel",
+      "ref": "node/9925995122"
+    },
+    {
+      "name": "Clarks Inn",
+      "lat": 15.3066101,
+      "lon": 76.4769676,
+      "kind": "hotel",
+      "ref": "node/4506422926"
+    },
+    {
+      "name": "Shree Venkateshwara Lodge",
+      "lat": 15.3052389,
+      "lon": 76.4750181,
+      "kind": "hotel",
+      "ref": "node/8196825768"
+    },
+    {
+      "name": "Samrudhi Homestay",
+      "lat": 15.3176172,
+      "lon": 76.4557649,
+      "kind": "guest house",
+      "ref": "node/5884148085"
+    },
+    {
+      "name": "Mani Home Stay",
+      "lat": 15.3135892,
+      "lon": 76.4512672,
+      "kind": "guest house",
+      "ref": "node/14079649887"
+    }
+  ],
+  "achyutaraya-temple-hampi": [
+    {
+      "name": "Siri Guesthouse",
+      "lat": 15.3060698,
+      "lon": 76.4739837,
+      "kind": "guest house",
+      "ref": "node/13381673204"
+    },
+    {
+      "name": "Like Guest House",
+      "lat": 15.3068818,
+      "lon": 76.4760836,
+      "kind": "guest house",
+      "ref": "node/9925995817"
+    },
+    {
+      "name": "Mayura Bhuvaneshwari Hotel",
+      "lat": 15.3091649,
+      "lon": 76.4788819,
+      "kind": "hotel",
+      "ref": "node/2419203463"
+    },
+    {
+      "name": "Hotel Varsha",
+      "lat": 15.3056384,
+      "lon": 76.4740398,
+      "kind": "hotel",
+      "ref": "node/9925995122"
+    },
+    {
+      "name": "Clarks Inn",
+      "lat": 15.3066101,
+      "lon": 76.4769676,
+      "kind": "hotel",
+      "ref": "node/4506422926"
+    },
+    {
+      "name": "Shree Venkateshwara Lodge",
+      "lat": 15.3052389,
+      "lon": 76.4750181,
+      "kind": "hotel",
+      "ref": "node/8196825768"
+    },
+    {
+      "name": "Samrudhi Homestay",
+      "lat": 15.3176172,
+      "lon": 76.4557649,
+      "kind": "guest house",
+      "ref": "node/5884148085"
+    },
+    {
+      "name": "Mani Home Stay",
+      "lat": 15.3135892,
+      "lon": 76.4512672,
+      "kind": "guest house",
+      "ref": "node/14079649887"
+    }
+  ],
+  "krishna-temple-hampi": [
+    {
+      "name": "Siri Guesthouse",
+      "lat": 15.3060698,
+      "lon": 76.4739837,
+      "kind": "guest house",
+      "ref": "node/13381673204"
+    },
+    {
+      "name": "Like Guest House",
+      "lat": 15.3068818,
+      "lon": 76.4760836,
+      "kind": "guest house",
+      "ref": "node/9925995817"
+    },
+    {
+      "name": "Mayura Bhuvaneshwari Hotel",
+      "lat": 15.3091649,
+      "lon": 76.4788819,
+      "kind": "hotel",
+      "ref": "node/2419203463"
+    },
+    {
+      "name": "Hotel Varsha",
+      "lat": 15.3056384,
+      "lon": 76.4740398,
+      "kind": "hotel",
+      "ref": "node/9925995122"
+    },
+    {
+      "name": "Clarks Inn",
+      "lat": 15.3066101,
+      "lon": 76.4769676,
+      "kind": "hotel",
+      "ref": "node/4506422926"
+    },
+    {
+      "name": "Shree Venkateshwara Lodge",
+      "lat": 15.3052389,
+      "lon": 76.4750181,
+      "kind": "hotel",
+      "ref": "node/8196825768"
+    },
+    {
+      "name": "Samrudhi Homestay",
+      "lat": 15.3176172,
+      "lon": 76.4557649,
+      "kind": "guest house",
+      "ref": "node/5884148085"
+    },
+    {
+      "name": "Mani Home Stay",
+      "lat": 15.3135892,
+      "lon": 76.4512672,
+      "kind": "guest house",
+      "ref": "node/14079649887"
+    }
+  ],
+  "hazara-rama-temple-hampi": [
+    {
+      "name": "Siri Guesthouse",
+      "lat": 15.3060698,
+      "lon": 76.4739837,
+      "kind": "guest house",
+      "ref": "node/13381673204"
+    },
+    {
+      "name": "Like Guest House",
+      "lat": 15.3068818,
+      "lon": 76.4760836,
+      "kind": "guest house",
+      "ref": "node/9925995817"
+    },
+    {
+      "name": "Mayura Bhuvaneshwari Hotel",
+      "lat": 15.3091649,
+      "lon": 76.4788819,
+      "kind": "hotel",
+      "ref": "node/2419203463"
+    },
+    {
+      "name": "Hotel Varsha",
+      "lat": 15.3056384,
+      "lon": 76.4740398,
+      "kind": "hotel",
+      "ref": "node/9925995122"
+    },
+    {
+      "name": "Clarks Inn",
+      "lat": 15.3066101,
+      "lon": 76.4769676,
+      "kind": "hotel",
+      "ref": "node/4506422926"
+    },
+    {
+      "name": "Shree Venkateshwara Lodge",
+      "lat": 15.3052389,
+      "lon": 76.4750181,
+      "kind": "hotel",
+      "ref": "node/8196825768"
+    },
+    {
+      "name": "Samrudhi Homestay",
+      "lat": 15.3176172,
+      "lon": 76.4557649,
+      "kind": "guest house",
+      "ref": "node/5884148085"
+    },
+    {
+      "name": "Mani Home Stay",
+      "lat": 15.3135892,
+      "lon": 76.4512672,
+      "kind": "guest house",
+      "ref": "node/14079649887"
+    }
+  ],
+  "lotus-mahal-hampi": [
+    {
+      "name": "Siri Guesthouse",
+      "lat": 15.3060698,
+      "lon": 76.4739837,
+      "kind": "guest house",
+      "ref": "node/13381673204"
+    },
+    {
+      "name": "Like Guest House",
+      "lat": 15.3068818,
+      "lon": 76.4760836,
+      "kind": "guest house",
+      "ref": "node/9925995817"
+    },
+    {
+      "name": "Mayura Bhuvaneshwari Hotel",
+      "lat": 15.3091649,
+      "lon": 76.4788819,
+      "kind": "hotel",
+      "ref": "node/2419203463"
+    },
+    {
+      "name": "Hotel Varsha",
+      "lat": 15.3056384,
+      "lon": 76.4740398,
+      "kind": "hotel",
+      "ref": "node/9925995122"
+    },
+    {
+      "name": "Clarks Inn",
+      "lat": 15.3066101,
+      "lon": 76.4769676,
+      "kind": "hotel",
+      "ref": "node/4506422926"
+    },
+    {
+      "name": "Shree Venkateshwara Lodge",
+      "lat": 15.3052389,
+      "lon": 76.4750181,
+      "kind": "hotel",
+      "ref": "node/8196825768"
+    },
+    {
+      "name": "Samrudhi Homestay",
+      "lat": 15.3176172,
+      "lon": 76.4557649,
+      "kind": "guest house",
+      "ref": "node/5884148085"
+    },
+    {
+      "name": "Mani Home Stay",
+      "lat": 15.3135892,
+      "lon": 76.4512672,
+      "kind": "guest house",
+      "ref": "node/14079649887"
+    }
+  ],
+  "elephant-stables-hampi": [
+    {
+      "name": "Siri Guesthouse",
+      "lat": 15.3060698,
+      "lon": 76.4739837,
+      "kind": "guest house",
+      "ref": "node/13381673204"
+    },
+    {
+      "name": "Like Guest House",
+      "lat": 15.3068818,
+      "lon": 76.4760836,
+      "kind": "guest house",
+      "ref": "node/9925995817"
+    },
+    {
+      "name": "Mayura Bhuvaneshwari Hotel",
+      "lat": 15.3091649,
+      "lon": 76.4788819,
+      "kind": "hotel",
+      "ref": "node/2419203463"
+    },
+    {
+      "name": "Hotel Varsha",
+      "lat": 15.3056384,
+      "lon": 76.4740398,
+      "kind": "hotel",
+      "ref": "node/9925995122"
+    },
+    {
+      "name": "Clarks Inn",
+      "lat": 15.3066101,
+      "lon": 76.4769676,
+      "kind": "hotel",
+      "ref": "node/4506422926"
+    },
+    {
+      "name": "Shree Venkateshwara Lodge",
+      "lat": 15.3052389,
+      "lon": 76.4750181,
+      "kind": "hotel",
+      "ref": "node/8196825768"
+    },
+    {
+      "name": "Samrudhi Homestay",
+      "lat": 15.3176172,
+      "lon": 76.4557649,
+      "kind": "guest house",
+      "ref": "node/5884148085"
+    },
+    {
+      "name": "Mani Home Stay",
+      "lat": 15.3135892,
+      "lon": 76.4512672,
+      "kind": "guest house",
+      "ref": "node/14079649887"
+    }
+  ],
+  "queens-bath-hampi": [
+    {
+      "name": "Siri Guesthouse",
+      "lat": 15.3060698,
+      "lon": 76.4739837,
+      "kind": "guest house",
+      "ref": "node/13381673204"
+    },
+    {
+      "name": "Like Guest House",
+      "lat": 15.3068818,
+      "lon": 76.4760836,
+      "kind": "guest house",
+      "ref": "node/9925995817"
+    },
+    {
+      "name": "Mayura Bhuvaneshwari Hotel",
+      "lat": 15.3091649,
+      "lon": 76.4788819,
+      "kind": "hotel",
+      "ref": "node/2419203463"
+    },
+    {
+      "name": "Hotel Varsha",
+      "lat": 15.3056384,
+      "lon": 76.4740398,
+      "kind": "hotel",
+      "ref": "node/9925995122"
+    },
+    {
+      "name": "Clarks Inn",
+      "lat": 15.3066101,
+      "lon": 76.4769676,
+      "kind": "hotel",
+      "ref": "node/4506422926"
+    },
+    {
+      "name": "Shree Venkateshwara Lodge",
+      "lat": 15.3052389,
+      "lon": 76.4750181,
+      "kind": "hotel",
+      "ref": "node/8196825768"
+    },
+    {
+      "name": "Samrudhi Homestay",
+      "lat": 15.3176172,
+      "lon": 76.4557649,
+      "kind": "guest house",
+      "ref": "node/5884148085"
+    },
+    {
+      "name": "Mani Home Stay",
+      "lat": 15.3135892,
+      "lon": 76.4512672,
+      "kind": "guest house",
+      "ref": "node/14079649887"
+    }
+  ],
+  "mallikarjuna-temple-pattadakal": [
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    }
+  ],
+  "sangameshvara-temple-pattadakal": [
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    }
+  ],
+  "papanatha-temple-pattadakal": [
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    }
+  ],
+  "galaganatha-temple-pattadakal": [
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    }
+  ],
+  "kadasiddheshvara-temple-pattadakal": [
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    }
+  ],
+  "jambulinga-temple-pattadakal": [
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    }
+  ],
+  "badami-cave-1": [
+    {
+      "name": "Clarks Inn",
+      "lat": 15.918732,
+      "lon": 75.6803124,
+      "kind": "hotel",
+      "ref": "way/404591164"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Udupi Hotel Anand",
+      "lat": 15.9240747,
+      "lon": 75.6788679,
+      "kind": "hotel",
+      "ref": "way/1130691807"
+    },
+    {
+      "name": "Anand Deluxe Lodge",
+      "lat": 15.9242933,
+      "lon": 75.6787645,
+      "kind": "hotel",
+      "ref": "way/1130691808"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    },
+    {
+      "name": "Mayura Chalukya",
+      "lat": 15.916836,
+      "lon": 75.6747756,
+      "kind": "hotel",
+      "ref": "node/601836401"
+    }
+  ],
+  "badami-cave-2": [
+    {
+      "name": "Clarks Inn",
+      "lat": 15.918732,
+      "lon": 75.6803124,
+      "kind": "hotel",
+      "ref": "way/404591164"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Udupi Hotel Anand",
+      "lat": 15.9240747,
+      "lon": 75.6788679,
+      "kind": "hotel",
+      "ref": "way/1130691807"
+    },
+    {
+      "name": "Anand Deluxe Lodge",
+      "lat": 15.9242933,
+      "lon": 75.6787645,
+      "kind": "hotel",
+      "ref": "way/1130691808"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    },
+    {
+      "name": "Mayura Chalukya",
+      "lat": 15.916836,
+      "lon": 75.6747756,
+      "kind": "hotel",
+      "ref": "node/601836401"
+    }
+  ],
+  "badami-cave-4": [
+    {
+      "name": "Clarks Inn",
+      "lat": 15.918732,
+      "lon": 75.6803124,
+      "kind": "hotel",
+      "ref": "way/404591164"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Udupi Hotel Anand",
+      "lat": 15.9240747,
+      "lon": 75.6788679,
+      "kind": "hotel",
+      "ref": "way/1130691807"
+    },
+    {
+      "name": "Anand Deluxe Lodge",
+      "lat": 15.9242933,
+      "lon": 75.6787645,
+      "kind": "hotel",
+      "ref": "way/1130691808"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    },
+    {
+      "name": "Mayura Chalukya",
+      "lat": 15.916836,
+      "lon": 75.6747756,
+      "kind": "hotel",
+      "ref": "node/601836401"
+    }
+  ],
+  "bhutanatha-temple-badami": [
+    {
+      "name": "Clarks Inn",
+      "lat": 15.918732,
+      "lon": 75.6803124,
+      "kind": "hotel",
+      "ref": "way/404591164"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Udupi Hotel Anand",
+      "lat": 15.9240747,
+      "lon": 75.6788679,
+      "kind": "hotel",
+      "ref": "way/1130691807"
+    },
+    {
+      "name": "Anand Deluxe Lodge",
+      "lat": 15.9242933,
+      "lon": 75.6787645,
+      "kind": "hotel",
+      "ref": "way/1130691808"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    },
+    {
+      "name": "Mayura Chalukya",
+      "lat": 15.916836,
+      "lon": 75.6747756,
+      "kind": "hotel",
+      "ref": "node/601836401"
+    }
+  ],
+  "malegitti-shivalaya-badami": [
+    {
+      "name": "Clarks Inn",
+      "lat": 15.918732,
+      "lon": 75.6803124,
+      "kind": "hotel",
+      "ref": "way/404591164"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Udupi Hotel Anand",
+      "lat": 15.9240747,
+      "lon": 75.6788679,
+      "kind": "hotel",
+      "ref": "way/1130691807"
+    },
+    {
+      "name": "Anand Deluxe Lodge",
+      "lat": 15.9242933,
+      "lon": 75.6787645,
+      "kind": "hotel",
+      "ref": "way/1130691808"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    },
+    {
+      "name": "Mayura Chalukya",
+      "lat": 15.916836,
+      "lon": 75.6747756,
+      "kind": "hotel",
+      "ref": "node/601836401"
+    }
+  ],
+  "lad-khan-temple-aihole": [
+    {
+      "name": "Hotel Badami Court unit of shreejit Resorts Pvt Ltd",
+      "lat": 15.9377829,
+      "lon": 75.6751678,
+      "kind": "hotel",
+      "ref": "node/13589522401"
+    },
+    {
+      "name": "Mavi Retreat",
+      "lat": 15.9376672,
+      "lon": 75.6741464,
+      "kind": "hotel",
+      "ref": "node/13563404601"
+    },
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    }
+  ],
+  "meguti-jain-temple-aihole": [
+    {
+      "name": "Hotel Badami Court unit of shreejit Resorts Pvt Ltd",
+      "lat": 15.9377829,
+      "lon": 75.6751678,
+      "kind": "hotel",
+      "ref": "node/13589522401"
+    },
+    {
+      "name": "Mavi Retreat",
+      "lat": 15.9376672,
+      "lon": 75.6741464,
+      "kind": "hotel",
+      "ref": "node/13563404601"
+    },
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    }
+  ],
+  "ravana-phadi-cave-aihole": [
+    {
+      "name": "Hotel Badami Court unit of shreejit Resorts Pvt Ltd",
+      "lat": 15.9377829,
+      "lon": 75.6751678,
+      "kind": "hotel",
+      "ref": "node/13589522401"
+    },
+    {
+      "name": "Mavi Retreat",
+      "lat": 15.9376672,
+      "lon": 75.6741464,
+      "kind": "hotel",
+      "ref": "node/13563404601"
+    },
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    }
+  ],
+  "hucchimalli-temple-aihole": [
+    {
+      "name": "Hotel Badami Court unit of shreejit Resorts Pvt Ltd",
+      "lat": 15.9377829,
+      "lon": 75.6751678,
+      "kind": "hotel",
+      "ref": "node/13589522401"
+    },
+    {
+      "name": "Mavi Retreat",
+      "lat": 15.9376672,
+      "lon": 75.6741464,
+      "kind": "hotel",
+      "ref": "node/13563404601"
+    },
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    }
+  ],
+  "huchappayya-matha-aihole": [
+    {
+      "name": "Hotel Badami Court unit of shreejit Resorts Pvt Ltd",
+      "lat": 15.9377829,
+      "lon": 75.6751678,
+      "kind": "hotel",
+      "ref": "node/13589522401"
+    },
+    {
+      "name": "Mavi Retreat",
+      "lat": 15.9376672,
+      "lon": 75.6741464,
+      "kind": "hotel",
+      "ref": "node/13563404601"
+    },
+    {
+      "name": "Hotel Chalukya",
+      "lat": 15.886891,
+      "lon": 75.7049974,
+      "kind": "hotel",
+      "ref": "node/8196825540"
+    },
+    {
+      "name": "Rajsangam International Hotel",
+      "lat": 15.9240169,
+      "lon": 75.6796358,
+      "kind": "hotel",
+      "ref": "way/1128615773"
+    },
+    {
+      "name": "Hotel Sanman Deluxe",
+      "lat": 15.9242873,
+      "lon": 75.6793605,
+      "kind": "hotel",
+      "ref": "way/1130691806"
+    },
+    {
+      "name": "Hotel Mookambika Deluxe",
+      "lat": 15.9241421,
+      "lon": 75.6794005,
+      "kind": "hotel",
+      "ref": "way/1128615771"
+    },
+    {
+      "name": "Royal Deluxe Lodge",
+      "lat": 15.9245468,
+      "lon": 75.6787013,
+      "kind": "hotel",
+      "ref": "way/1128615776"
+    }
+  ],
+  "hoysaleswara-temple-halebidu": [
+    {
+      "name": "Shankar Comforts",
+      "lat": 13.1639927,
+      "lon": 75.8647483,
+      "kind": "hotel",
+      "ref": "node/1153240314"
+    }
+  ],
+  "keshava-temple-somanathapura": [
+    {
+      "name": "Shri Aprameya Resort",
+      "lat": 12.2499246,
+      "lon": 76.8095951,
+      "kind": "hotel",
+      "ref": "node/10589680805"
+    }
+  ],
+  "taj-mahal-agra": [
+    {
+      "name": "Sheela",
+      "lat": 27.1712717,
+      "lon": 78.0447017,
+      "kind": "hotel",
+      "ref": "node/4072890068"
+    },
+    {
+      "name": "Hotel Taj Kema",
+      "lat": 27.1714547,
+      "lon": 78.0461408,
+      "kind": "hotel",
+      "ref": "way/1558940313"
+    },
+    {
+      "name": "Hôtel Sia Palace",
+      "lat": 27.1695257,
+      "lon": 78.0409048,
+      "kind": "hotel",
+      "ref": "node/5151574821"
+    },
+    {
+      "name": "Hotel Sidhartha",
+      "lat": 27.1694194,
+      "lon": 78.040645,
+      "kind": "hotel",
+      "ref": "node/4209896875"
+    },
+    {
+      "name": "Joey’s Hostel Agra",
+      "lat": 27.1691191,
+      "lon": 78.0432423,
+      "kind": "hostel",
+      "ref": "node/6163512386"
+    },
+    {
+      "name": "Saniya Palace",
+      "lat": 27.1691149,
+      "lon": 78.0433777,
+      "kind": "hotel",
+      "ref": "node/2654011931"
+    },
+    {
+      "name": "Taj City Hotel",
+      "lat": 27.1688592,
+      "lon": 78.0432307,
+      "kind": "hotel",
+      "ref": "node/12348960009"
+    },
+    {
+      "name": "Sai palace",
+      "lat": 27.1686711,
+      "lon": 78.0431531,
+      "kind": "hotel",
+      "ref": "node/4539334690"
+    }
+  ],
+  "agra-fort": [
+    {
+      "name": "Akbar Hotel",
+      "lat": 27.1711181,
+      "lon": 78.0184537,
+      "kind": "hotel",
+      "ref": "node/4662644990"
+    },
+    {
+      "name": "Jigyasa Palace",
+      "lat": 27.179047,
+      "lon": 78.0084295,
+      "kind": "hotel",
+      "ref": "node/3092576227"
+    },
+    {
+      "name": "Splender Hotel",
+      "lat": 27.1740869,
+      "lon": 78.0092453,
+      "kind": "hotel",
+      "ref": "node/3079683133"
+    },
+    {
+      "name": "Sai President Hotel",
+      "lat": 27.1749197,
+      "lon": 78.0084326,
+      "kind": "hotel",
+      "ref": "node/3104178213"
+    },
+    {
+      "name": "Janta Guest House",
+      "lat": 27.1897657,
+      "lon": 78.0128442,
+      "kind": "guest house",
+      "ref": "node/3806213931"
+    },
+    {
+      "name": "Rest House",
+      "lat": 27.1678826,
+      "lon": 78.0146375,
+      "kind": "hotel",
+      "ref": "node/3271165493"
+    },
+    {
+      "name": "Pentas Hotel",
+      "lat": 27.1721075,
+      "lon": 78.0090452,
+      "kind": "hotel",
+      "ref": "node/3104185675"
+    },
+    {
+      "name": "Hotel Fvimal Dhara",
+      "lat": 27.1795589,
+      "lon": 78.0058215,
+      "kind": "hotel",
+      "ref": "node/3762162948"
+    }
+  ],
+  "fatehpur-sikri": [
+    {
+      "name": "Goverdhan",
+      "lat": 27.0942122,
+      "lon": 77.6666717,
+      "kind": "hotel",
+      "ref": "node/10915664500"
+    },
+    {
+      "name": "Mangalam Palace",
+      "lat": 27.0943033,
+      "lon": 77.6660905,
+      "kind": "hotel",
+      "ref": "node/2654011318"
+    },
+    {
+      "name": "Hotel Lake View",
+      "lat": 27.1149228,
+      "lon": 77.6576181,
+      "kind": "hotel",
+      "ref": "way/579191943"
+    }
+  ],
+  "qutb-minar-delhi": [
+    {
+      "name": "The Crescent",
+      "lat": 28.5246586,
+      "lon": 77.1907499,
+      "kind": "hotel",
+      "ref": "node/6411418993"
+    },
+    {
+      "name": "Kehar Palace",
+      "lat": 28.5194903,
+      "lon": 77.2005034,
+      "kind": "hotel",
+      "ref": "node/5630945107"
+    },
+    {
+      "name": "Odisha Hotel",
+      "lat": 28.519302,
+      "lon": 77.2004271,
+      "kind": "hotel",
+      "ref": "node/5630944567"
+    },
+    {
+      "name": "OYO Flagship Shri Ram Residency",
+      "lat": 28.5157222,
+      "lon": 77.2001975,
+      "kind": "hotel",
+      "ref": "way/351118900"
+    },
+    {
+      "name": "NIE Guest House",
+      "lat": 28.5389261,
+      "lon": 77.1928283,
+      "kind": "guest house",
+      "ref": "node/2991892709"
+    },
+    {
+      "name": "Grace Home",
+      "lat": 28.5241241,
+      "lon": 77.204222,
+      "kind": "hotel",
+      "ref": "node/11265802319"
+    },
+    {
+      "name": "Tree of Life",
+      "lat": 28.524386,
+      "lon": 77.2044421,
+      "kind": "guest house",
+      "ref": "node/1332266859"
+    },
+    {
+      "name": "AMIT KUMAR RENTAL ( GG 5th Place)",
+      "lat": 28.5411815,
+      "lon": 77.1851339,
+      "kind": "hotel",
+      "ref": "node/14058747201"
+    }
+  ],
+  "humayuns-tomb-delhi": [
+    {
+      "name": "b nineteen",
+      "lat": 28.5911807,
+      "lon": 77.2521566,
+      "kind": "hotel",
+      "ref": "node/2803462741"
+    },
+    {
+      "name": "Comfort Lodge",
+      "lat": 28.5895183,
+      "lon": 77.2524679,
+      "kind": "hotel",
+      "ref": "node/10770594512"
+    },
+    {
+      "name": "Maulsari",
+      "lat": 28.5988816,
+      "lon": 77.2419381,
+      "kind": "guest house",
+      "ref": "node/3093865190"
+    },
+    {
+      "name": "The Oberoi, New Delhi",
+      "lat": 28.5967207,
+      "lon": 77.2396346,
+      "kind": "hotel",
+      "ref": "way/632886917"
+    },
+    {
+      "name": "Preet Palace",
+      "lat": 28.5828557,
+      "lon": 77.252698,
+      "kind": "hotel",
+      "ref": "node/13979485977"
+    },
+    {
+      "name": "JRD Pride",
+      "lat": 28.5823539,
+      "lon": 77.2513139,
+      "kind": "hotel",
+      "ref": "node/14137995701"
+    },
+    {
+      "name": "The Lodhi",
+      "lat": 28.5915262,
+      "lon": 77.238125,
+      "kind": "hotel",
+      "ref": "node/13290316405"
+    },
+    {
+      "name": "J Residency",
+      "lat": 28.5812684,
+      "lon": 77.2532764,
+      "kind": "hotel",
+      "ref": "node/13594891201"
+    }
+  ],
+  "red-fort-delhi": [
+    {
+      "name": "Hotel Tara Palace",
+      "lat": 28.6534876,
+      "lon": 77.2345124,
+      "kind": "hotel",
+      "ref": "node/956194764"
+    },
+    {
+      "name": "Haveli Dharampura",
+      "lat": 28.6532399,
+      "lon": 77.2322984,
+      "kind": "hotel",
+      "ref": "relation/5247140"
+    },
+    {
+      "name": "Hotel Oasis",
+      "lat": 28.6475497,
+      "lon": 77.2398592,
+      "kind": "hotel",
+      "ref": "node/12441100098"
+    },
+    {
+      "name": "Rang Mahal Hotel",
+      "lat": 28.6472128,
+      "lon": 77.2400088,
+      "kind": "hotel",
+      "ref": "node/12440977090"
+    },
+    {
+      "name": "Wall Street",
+      "lat": 28.6460456,
+      "lon": 77.2400966,
+      "kind": "hotel",
+      "ref": "node/12441100411"
+    },
+    {
+      "name": "Royal Afghan",
+      "lat": 28.6459521,
+      "lon": 77.2401008,
+      "kind": "hotel",
+      "ref": "node/12441100412"
+    },
+    {
+      "name": "Five Star Guest House",
+      "lat": 28.6447128,
+      "lon": 77.2401573,
+      "kind": "hotel",
+      "ref": "node/12440467190"
+    },
+    {
+      "name": "Kaveri Hostel",
+      "lat": 28.6655875,
+      "lon": 77.2326174,
+      "kind": "hostel",
+      "ref": "way/1551657005"
+    }
+  ],
+  "great-stupa-sanchi": [
+    {
+      "name": "Krishna Hotel",
+      "lat": 23.4865191,
+      "lon": 77.7387209,
+      "kind": "hotel",
+      "ref": "node/1124758438"
+    },
+    {
+      "name": "The Pride Hotel",
+      "lat": 23.5229214,
+      "lon": 77.8138411,
+      "kind": "hotel",
+      "ref": "node/5639010623"
+    }
+  ],
+  "kandariya-mahadeva-khajuraho": [
+    {
+      "name": "Sunrise bed & Breakfast",
+      "lat": 24.8535715,
+      "lon": 79.917068,
+      "kind": "hotel",
+      "ref": "node/14029635701"
+    },
+    {
+      "name": "Yogi Lodge",
+      "lat": 24.8531906,
+      "lon": 79.9238693,
+      "kind": "hotel",
+      "ref": "node/1124756009"
+    },
+    {
+      "name": "Hotel Pramad Palace",
+      "lat": 24.8515761,
+      "lon": 79.924293,
+      "kind": "hotel",
+      "ref": "node/4781426968"
+    },
+    {
+      "name": "Fusion Guest House",
+      "lat": 24.8519277,
+      "lon": 79.9246032,
+      "kind": "hotel",
+      "ref": "node/5636739321"
+    },
+    {
+      "name": "Khajuraho rancho",
+      "lat": 24.8553849,
+      "lon": 79.9148187,
+      "kind": "hotel",
+      "ref": "node/7178466085"
+    },
+    {
+      "name": "A S Hotel",
+      "lat": 24.8484501,
+      "lon": 79.9214181,
+      "kind": "hotel",
+      "ref": "way/905610449"
+    },
+    {
+      "name": "Hotel Khajuraho Lake view",
+      "lat": 24.8493598,
+      "lon": 79.9233366,
+      "kind": "hotel",
+      "ref": "node/7265600485"
+    },
+    {
+      "name": "Marble Palace",
+      "lat": 24.8517634,
+      "lon": 79.9252925,
+      "kind": "hotel",
+      "ref": "node/5796108744"
+    }
+  ],
+  "ajanta-cave-1": [
+    {
+      "name": "Hotel Ajanta Green",
+      "lat": 20.5764731,
+      "lon": 75.7240718,
+      "kind": "hotel",
+      "ref": "node/14442241501"
+    },
+    {
+      "name": "MTDC Holiday Resort",
+      "lat": 20.5799914,
+      "lon": 75.7249627,
+      "kind": "hotel",
+      "ref": "node/2376668633"
+    },
+    {
+      "name": "Hotel View Point",
+      "lat": 20.4943015,
+      "lon": 75.7222358,
+      "kind": "hotel",
+      "ref": "node/14092295323"
+    }
+  ],
+  "kailasa-temple-ellora": [
+    {
+      "name": "Hotel Kailas",
+      "lat": 20.0236681,
+      "lon": 75.1746434,
+      "kind": "hotel",
+      "ref": "node/926897885"
+    },
+    {
+      "name": "Shree Darshan Lodge",
+      "lat": 20.025318,
+      "lon": 75.1637071,
+      "kind": "guest house",
+      "ref": "node/2525017228"
+    },
+    {
+      "name": "Abhishek Lodge",
+      "lat": 20.0248165,
+      "lon": 75.1634013,
+      "kind": "guest house",
+      "ref": "node/2525018222"
+    },
+    {
+      "name": "Annapurna",
+      "lat": 19.9958577,
+      "lon": 75.1935661,
+      "kind": "guest house",
+      "ref": "node/4849889628"
+    },
+    {
+      "name": "Nisarg",
+      "lat": 19.9910249,
+      "lon": 75.1972811,
+      "kind": "guest house",
+      "ref": "node/14089349477"
+    }
+  ],
+  "elephanta-cave-1": [
+    {
+      "name": "Training School Hostel",
+      "lat": 19.0338883,
+      "lon": 72.9251473,
+      "kind": "hostel",
+      "ref": "way/816592155"
+    },
+    {
+      "name": "Post Graduate's Hostel",
+      "lat": 19.0363287,
+      "lon": 72.9241777,
+      "kind": "hostel",
+      "ref": "way/905319553"
+    },
+    {
+      "name": "HBNI Hostel",
+      "lat": 19.0374403,
+      "lon": 72.9242731,
+      "kind": "hostel",
+      "ref": "way/905319551"
+    },
+    {
+      "name": "Tata Memorial Hospital Post Graduate's Hostel",
+      "lat": 19.0366481,
+      "lon": 72.9101256,
+      "kind": "hostel",
+      "ref": "way/353789529"
+    },
+    {
+      "name": "al-farook hotel",
+      "lat": 19.0388658,
+      "lon": 72.9465409,
+      "kind": "hotel",
+      "ref": "way/315277080"
+    },
+    {
+      "name": "dosti hotel",
+      "lat": 19.038676,
+      "lon": 72.9495571,
+      "kind": "hotel",
+      "ref": "way/315440399"
+    },
+    {
+      "name": "Janata Hotel",
+      "lat": 19.0397378,
+      "lon": 72.947922,
+      "kind": "hotel",
+      "ref": "way/307395968"
+    },
+    {
+      "name": "NIUS Hostel",
+      "lat": 19.0421486,
+      "lon": 72.9271423,
+      "kind": "hostel",
+      "ref": "way/373368298"
+    }
+  ],
+  "sun-temple-konark": [
+    {
+      "name": "Santoshi Hotel",
+      "lat": 19.8884904,
+      "lon": 86.0978901,
+      "kind": "hotel",
+      "ref": "node/4183410229"
+    },
+    {
+      "name": "Konark Hotel",
+      "lat": 19.8886152,
+      "lon": 86.0978847,
+      "kind": "hotel",
+      "ref": "node/4183332748"
+    },
+    {
+      "name": "Panthanivas",
+      "lat": 19.8873635,
+      "lon": 86.0981045,
+      "kind": "hotel",
+      "ref": "node/2815696103"
+    },
+    {
+      "name": "Sunrise Lodge",
+      "lat": 19.8890708,
+      "lon": 86.097846,
+      "kind": "hotel",
+      "ref": "node/4183427489"
+    },
+    {
+      "name": "Santi Hotel",
+      "lat": 19.8891105,
+      "lon": 86.0978388,
+      "kind": "hotel",
+      "ref": "node/4183371990"
+    },
+    {
+      "name": "Hotel Yatrinivas",
+      "lat": 19.8911345,
+      "lon": 86.0958934,
+      "kind": "hotel",
+      "ref": "relation/18843867"
+    },
+    {
+      "name": "Brianchi hotel",
+      "lat": 19.8910401,
+      "lon": 86.09906,
+      "kind": "hotel",
+      "ref": "node/4183427790"
+    },
+    {
+      "name": "Hotel Deluxe",
+      "lat": 19.8893975,
+      "lon": 86.100556,
+      "kind": "hotel",
+      "ref": "node/4183313092"
+    }
+  ],
+  "brihadisvara-temple-thanjavur": [
+    {
+      "name": "Hotel Pandiar",
+      "lat": 10.7808261,
+      "lon": 79.1330096,
+      "kind": "hotel",
+      "ref": "node/663579625"
+    },
+    {
+      "name": "Hotel Temple Tower",
+      "lat": 10.7758939,
+      "lon": 79.1320859,
+      "kind": "hotel",
+      "ref": "way/46416517"
+    },
+    {
+      "name": "Thanjai Guest House",
+      "lat": 10.7874355,
+      "lon": 79.1373104,
+      "kind": "hotel",
+      "ref": "node/2153276926"
+    },
+    {
+      "name": "Lion City",
+      "lat": 10.7826543,
+      "lon": 79.1392385,
+      "kind": "hotel",
+      "ref": "node/2153276824"
+    },
+    {
+      "name": "Hotel Ramnath",
+      "lat": 10.7875723,
+      "lon": 79.1377397,
+      "kind": "hotel",
+      "ref": "node/2153276925"
+    },
+    {
+      "name": "Hotel Gnanam",
+      "lat": 10.7865758,
+      "lon": 79.139055,
+      "kind": "hotel",
+      "ref": "node/665784993"
+    },
+    {
+      "name": "Tamil Nadu Tourist Home",
+      "lat": 10.7810961,
+      "lon": 79.1400671,
+      "kind": "hotel",
+      "ref": "node/671861702"
+    },
+    {
+      "name": "Hotel Parisutham",
+      "lat": 10.783186,
+      "lon": 79.1403156,
+      "kind": "hotel",
+      "ref": "node/2356058340"
+    }
+  ],
+  "airavatesvara-temple-darasuram": [
+    {
+      "name": "Hotel Athityaa",
+      "lat": 10.9585825,
+      "lon": 79.3754266,
+      "kind": "hotel",
+      "ref": "node/2271261928"
+    },
+    {
+      "name": "MP Temples Inn",
+      "lat": 10.9591852,
+      "lon": 79.3755687,
+      "kind": "hotel",
+      "ref": "node/7216724455"
+    },
+    {
+      "name": "Aadithya",
+      "lat": 10.9588946,
+      "lon": 79.3766034,
+      "kind": "hotel",
+      "ref": "node/1473226471"
+    },
+    {
+      "name": "InDeco Hotels",
+      "lat": 10.9648106,
+      "lon": 79.341081,
+      "kind": "hotel",
+      "ref": "node/11091213858"
+    },
+    {
+      "name": "Pandian Hotel",
+      "lat": 10.9599778,
+      "lon": 79.377302,
+      "kind": "guest house",
+      "ref": "node/2090819676"
+    },
+    {
+      "name": "Hotel Diamond",
+      "lat": 10.9596998,
+      "lon": 79.3790225,
+      "kind": "hotel",
+      "ref": "node/5405284745"
+    },
+    {
+      "name": "Taj Samurda Hotel",
+      "lat": 10.958496,
+      "lon": 79.3801681,
+      "kind": "hotel",
+      "ref": "node/2356058345"
+    },
+    {
+      "name": "Hotel Kasi International ",
+      "lat": 10.9621901,
+      "lon": 79.3781919,
+      "kind": "hotel",
+      "ref": "node/2271260220"
+    }
+  ],
+  "shore-temple-mahabalipuram": [
+    {
+      "name": "Sea Breeze",
+      "lat": 12.618075,
+      "lon": 80.1971045,
+      "kind": "hotel",
+      "ref": "node/353978498"
+    },
+    {
+      "name": "Sri Murugan Beach paradise",
+      "lat": 12.618512,
+      "lon": 80.197385,
+      "kind": "guest house",
+      "ref": "node/13524010292"
+    },
+    {
+      "name": "Oceanside",
+      "lat": 12.6185471,
+      "lon": 80.1969467,
+      "kind": "hotel",
+      "ref": "node/13524010282"
+    },
+    {
+      "name": "Lakhshmi Cottage",
+      "lat": 12.6190085,
+      "lon": 80.1973792,
+      "kind": "guest house",
+      "ref": "node/2154131329"
+    },
+    {
+      "name": "Rainbow Guesthouse",
+      "lat": 12.618552,
+      "lon": 80.196826,
+      "kind": "guest house",
+      "ref": "node/13524010281"
+    },
+    {
+      "name": "Villa Manikandan Guesthouse",
+      "lat": 12.6186614,
+      "lon": 80.1969199,
+      "kind": "guest house",
+      "ref": "node/13524010283"
+    },
+    {
+      "name": "Sea Shore Garden Resort",
+      "lat": 12.6194224,
+      "lon": 80.1977865,
+      "kind": "hotel",
+      "ref": "node/13524054023"
+    },
+    {
+      "name": "Sunrise Guest House",
+      "lat": 12.6175402,
+      "lon": 80.1961159,
+      "kind": "hotel",
+      "ref": "node/1141167811"
+    }
+  ],
+  "meenakshi-temple-madurai": [
+    {
+      "name": "Hotel Senthil Residency",
+      "lat": 9.9204671,
+      "lon": 78.1178285,
+      "kind": "hotel",
+      "ref": "node/6810052482"
+    },
+    {
+      "name": "Sree Devi",
+      "lat": 9.9198711,
+      "lon": 78.1174278,
+      "kind": "hotel",
+      "ref": "node/2287869527"
+    },
+    {
+      "name": "YMCA international guest house",
+      "lat": 9.917772,
+      "lon": 78.1171401,
+      "kind": "guest house",
+      "ref": "node/5893885323"
+    },
+    {
+      "name": "HRK",
+      "lat": 9.9212238,
+      "lon": 78.1170058,
+      "kind": "hotel",
+      "ref": "node/10686112405"
+    },
+    {
+      "name": "Hotel Temple View",
+      "lat": 9.9198038,
+      "lon": 78.1162455,
+      "kind": "hotel",
+      "ref": "node/10712098507"
+    },
+    {
+      "name": "Boopathi",
+      "lat": 9.9179232,
+      "lon": 78.1146342,
+      "kind": "hotel",
+      "ref": "node/4017003122"
+    },
+    {
+      "name": "Ramson",
+      "lat": 9.9184158,
+      "lon": 78.1144701,
+      "kind": "hotel",
+      "ref": "node/4364239796"
+    }
+  ],
+  "rani-ki-vav-patan": [
+    {
+      "name": "Saber Guest house",
+      "lat": 23.8524634,
+      "lon": 72.1275413,
+      "kind": "hotel",
+      "ref": "node/12571163082"
+    },
+    {
+      "name": "hotel garden",
+      "lat": 23.8408715,
+      "lon": 72.1310207,
+      "kind": "hotel",
+      "ref": "node/4692119094"
+    },
+    {
+      "name": "The Grand Raveta",
+      "lat": 23.8396491,
+      "lon": 72.1308285,
+      "kind": "hotel",
+      "ref": "node/7661050654"
+    },
+    {
+      "name": "Apple Residency",
+      "lat": 23.8435402,
+      "lon": 72.1348495,
+      "kind": "hotel",
+      "ref": "node/5077283453"
+    }
+  ],
+  "sun-temple-modhera": [
+    {
+      "name": "Hotel bhavni",
+      "lat": 23.4989315,
+      "lon": 72.0460392,
+      "kind": "hotel",
+      "ref": "node/4295528890"
+    },
+    {
+      "name": "Umiya lodge",
+      "lat": 23.4987771,
+      "lon": 72.0451788,
+      "kind": "hotel",
+      "ref": "node/4295533889"
+    }
+  ],
+  "amber-fort-jaipur": [
+    {
+      "name": "Hotel Amer View",
+      "lat": 26.9901847,
+      "lon": 75.8634129,
+      "kind": "hotel",
+      "ref": "node/5277013024"
+    },
+    {
+      "name": "Hotel KK Royal",
+      "lat": 26.9894972,
+      "lon": 75.865105,
+      "kind": "hotel",
+      "ref": "way/330236957"
+    },
+    {
+      "name": "Regenta Central",
+      "lat": 26.9581793,
+      "lon": 75.8436572,
+      "kind": "hotel",
+      "ref": "way/668634337"
+    },
+    {
+      "name": "Trident Hotel , Jaipur",
+      "lat": 26.9569767,
+      "lon": 75.8429925,
+      "kind": "hotel",
+      "ref": "node/6690847792"
+    },
+    {
+      "name": "Hotel Green Valley - Oyo",
+      "lat": 27.0085164,
+      "lon": 75.8806784,
+      "kind": "hotel",
+      "ref": "node/8043906266"
+    },
+    {
+      "name": "Red Fort Resort",
+      "lat": 27.0079493,
+      "lon": 75.8824408,
+      "kind": "hotel",
+      "ref": "way/863494864"
+    },
+    {
+      "name": "Jal-Tarang",
+      "lat": 26.9504941,
+      "lon": 75.8426103,
+      "kind": "hotel",
+      "ref": "node/13605707145"
+    },
+    {
+      "name": "Royal view , JAIPUR",
+      "lat": 26.9464264,
+      "lon": 75.8472955,
+      "kind": "hotel",
+      "ref": "node/11385255407"
+    }
+  ],
+  "hawa-mahal-jaipur": [
+    {
+      "name": "sanjay guest house",
+      "lat": 26.9236723,
+      "lon": 75.8220435,
+      "kind": "guest house",
+      "ref": "node/11693221006"
+    },
+    {
+      "name": "LMB Hotel",
+      "lat": 26.919609,
+      "lon": 75.825617,
+      "kind": "hotel",
+      "ref": "node/11552073599"
+    },
+    {
+      "name": "Madpackers hostel",
+      "lat": 26.9283054,
+      "lon": 75.8276042,
+      "kind": "hostel",
+      "ref": "node/13392834001"
+    },
+    {
+      "name": "Heart of the City",
+      "lat": 26.9219683,
+      "lon": 75.8209687,
+      "kind": "guest house",
+      "ref": "node/12368039708"
+    },
+    {
+      "name": "Zostel",
+      "lat": 26.9292673,
+      "lon": 75.828382,
+      "kind": "hostel",
+      "ref": "node/4297704489"
+    },
+    {
+      "name": "Sukh Sagar",
+      "lat": 26.9297963,
+      "lon": 75.8259276,
+      "kind": "hotel",
+      "ref": "node/13381312201"
+    },
+    {
+      "name": "Karnot Mahal",
+      "lat": 26.9207579,
+      "lon": 75.8351214,
+      "kind": "hotel",
+      "ref": "node/4218873784"
+    },
+    {
+      "name": "The Pink Nest",
+      "lat": 26.922035,
+      "lon": 75.8169304,
+      "kind": "hostel",
+      "ref": "node/13393369801"
+    }
+  ],
+  "jaisalmer-fort": [
+    {
+      "name": "Hotel Midfort",
+      "lat": 26.9125807,
+      "lon": 70.9117595,
+      "kind": "hotel",
+      "ref": "node/3693308805"
+    },
+    {
+      "name": "Zostel Jaisalmer",
+      "lat": 26.9124029,
+      "lon": 70.9116748,
+      "kind": "hostel",
+      "ref": "node/6262961485"
+    },
+    {
+      "name": "Deepak Rest House",
+      "lat": 26.9122497,
+      "lon": 70.9116374,
+      "kind": "hotel",
+      "ref": "node/12402610506"
+    },
+    {
+      "name": "Ganesh",
+      "lat": 26.912179,
+      "lon": 70.9116191,
+      "kind": "guest house",
+      "ref": "node/12402610504"
+    },
+    {
+      "name": "Diamond Guest House",
+      "lat": 26.9121351,
+      "lon": 70.9115654,
+      "kind": "guest house",
+      "ref": "node/12402610505"
+    },
+    {
+      "name": "Saffron Guest house",
+      "lat": 26.9127218,
+      "lon": 70.9116138,
+      "kind": "guest house",
+      "ref": "node/5339059123"
+    },
+    {
+      "name": "Desert Boys Guesthouse",
+      "lat": 26.9127409,
+      "lon": 70.911592,
+      "kind": "hotel",
+      "ref": "node/1030666848"
+    },
+    {
+      "name": "Mud Mirror Guest House",
+      "lat": 26.9119601,
+      "lon": 70.9122795,
+      "kind": "guest house",
+      "ref": "node/3906001755"
+    }
+  ],
+  "mahabodhi-temple-bodh-gaya": [
+    {
+      "name": "New Jyoti",
+      "lat": 24.6964769,
+      "lon": 84.989839,
+      "kind": "guest house",
+      "ref": "node/3941362037"
+    },
+    {
+      "name": "Mahamaya",
+      "lat": 24.6965076,
+      "lon": 84.9897371,
+      "kind": "hotel",
+      "ref": "node/3941357534"
+    },
+    {
+      "name": "Hotel Tathagat",
+      "lat": 24.6963125,
+      "lon": 84.9894847,
+      "kind": "hotel",
+      "ref": "node/3395307557"
+    },
+    {
+      "name": "Happy",
+      "lat": 24.6965642,
+      "lon": 84.9896106,
+      "kind": "guest house",
+      "ref": "node/3941357533"
+    },
+    {
+      "name": "Prince Kings",
+      "lat": 24.6965905,
+      "lon": 84.989515,
+      "kind": "hotel",
+      "ref": "node/3941357532"
+    },
+    {
+      "name": "OM",
+      "lat": 24.6963514,
+      "lon": 84.9892721,
+      "kind": "guest house",
+      "ref": "node/3937619682"
+    },
+    {
+      "name": "Welcome",
+      "lat": 24.6963587,
+      "lon": 84.9891824,
+      "kind": "guest house",
+      "ref": "node/3937622357"
+    },
+    {
+      "name": "Amrapali",
+      "lat": 24.6963732,
+      "lon": 84.9891168,
+      "kind": "guest house",
+      "ref": "node/3937619681"
+    }
+  ],
+  "nalanda-mahavihara": [
+    {
+      "name": "NCE girls hostel",
+      "lat": 25.3177512,
+      "lon": 85.4127283,
+      "kind": "hostel",
+      "ref": "node/12595795089"
+    },
+    {
+      "name": "NCE boys hostel",
+      "lat": 25.3184146,
+      "lon": 85.4112734,
+      "kind": "hostel",
+      "ref": "node/12595712491"
+    },
+    {
+      "name": "jimmy bhawan",
+      "lat": 25.3253056,
+      "lon": 85.4055733,
+      "kind": "guest house",
+      "ref": "node/12596249489"
+    },
+    {
+      "name": "gyanodaya school hostel",
+      "lat": 25.32632,
+      "lon": 85.403725,
+      "kind": "hostel",
+      "ref": "node/12595631351"
+    },
+    {
+      "name": "roop basant line hotel",
+      "lat": 25.3439772,
+      "lon": 85.3908053,
+      "kind": "guest house",
+      "ref": "node/12595885590"
+    },
+    {
+      "name": "Harnaut",
+      "lat": 25.3710018,
+      "lon": 85.5342945,
+      "kind": "guest house",
+      "ref": "node/1938618659"
+    },
+    {
+      "name": "Gokhool Hotel",
+      "lat": 25.2121692,
+      "lon": 84.98817,
+      "kind": "hotel",
+      "ref": "node/11727832384"
+    },
+    {
+      "name": "Hotel Rajgrih and Restaurant",
+      "lat": 25.1990403,
+      "lon": 84.9839941,
+      "kind": "hotel",
+      "ref": "node/4816446568"
+    }
+  ],
+  "charminar-hyderabad": [
+    {
+      "name": "Boys hostel",
+      "lat": 17.371096,
+      "lon": 78.4697971,
+      "kind": "hostel",
+      "ref": "node/13673385132"
+    },
+    {
+      "name": "OYO Pariwar Inn Hotel",
+      "lat": 17.3727596,
+      "lon": 78.4754734,
+      "kind": "hotel",
+      "ref": "node/4187312889"
+    },
+    {
+      "name": "Tasty Tiffens",
+      "lat": 17.3500982,
+      "lon": 78.4732277,
+      "kind": "hotel",
+      "ref": "node/9885108782"
+    },
+    {
+      "name": "Shaghouse Cafe",
+      "lat": 17.3480136,
+      "lon": 78.4708349,
+      "kind": "hotel",
+      "ref": "node/11365562378"
+    },
+    {
+      "name": "Rajdhani hotel",
+      "lat": 17.3777137,
+      "lon": 78.4749284,
+      "kind": "hotel",
+      "ref": "node/13673869065"
+    },
+    {
+      "name": "Gandhi Bhavan Hotel",
+      "lat": 17.3791827,
+      "lon": 78.4747354,
+      "kind": "hotel",
+      "ref": "node/6251490886"
+    },
+    {
+      "name": "Jewel Residency Lodge",
+      "lat": 17.3802824,
+      "lon": 78.4752348,
+      "kind": "hotel",
+      "ref": "node/6252005485"
+    },
+    {
+      "name": "OYO Imax Inn",
+      "lat": 17.3826206,
+      "lon": 78.4733301,
+      "kind": "hotel",
+      "ref": "way/361366433"
+    }
+  ],
+  "basilica-bom-jesus-goa": [
+    {
+      "name": "Navdurga",
+      "lat": 15.5009782,
+      "lon": 73.913528,
+      "kind": "hotel",
+      "ref": "node/4508704591"
+    },
+    {
+      "name": "Hotel Shubham",
+      "lat": 15.501234,
+      "lon": 73.9143187,
+      "kind": "hotel",
+      "ref": "node/13833373887"
+    },
+    {
+      "name": "Old Goa Residency",
+      "lat": 15.5000931,
+      "lon": 73.9143507,
+      "kind": "guest house",
+      "ref": "node/11055333864"
+    },
+    {
+      "name": "The Postcard Velha",
+      "lat": 15.501886,
+      "lon": 73.9200653,
+      "kind": "hotel",
+      "ref": "node/13091671818"
+    },
+    {
+      "name": "Miros Hotels",
+      "lat": 15.4921294,
+      "lon": 73.9098465,
+      "kind": "hotel",
+      "ref": "way/1448264052"
+    },
+    {
+      "name": "Gomes Pousada Guest House",
+      "lat": 15.491692,
+      "lon": 73.909363,
+      "kind": "guest house",
+      "ref": "node/4296331296"
+    },
+    {
+      "name": "D'souza Lakeview Villa",
+      "lat": 15.4959742,
+      "lon": 73.9263532,
+      "kind": "guest house",
+      "ref": "node/5789673763"
+    },
+    {
+      "name": "Wilsha",
+      "lat": 15.4855267,
+      "lon": 73.9232199,
+      "kind": "hotel",
+      "ref": "node/4284131589"
+    }
+  ],
+  "harmandir-sahib-amritsar": [
+    {
+      "name": "Arora Guest House",
+      "lat": 31.6215959,
+      "lon": 74.8775714,
+      "kind": "guest house",
+      "ref": "node/12306665303"
+    },
+    {
+      "name": "Dorm for foreigners",
+      "lat": 31.618871,
+      "lon": 74.8784285,
+      "kind": "hostel",
+      "ref": "node/5492516725"
+    },
+    {
+      "name": "HKJ Residency",
+      "lat": 31.6223705,
+      "lon": 74.8749196,
+      "kind": "hotel",
+      "ref": "node/4226994289"
+    },
+    {
+      "name": "City Inn Tower Hotel",
+      "lat": 31.6226506,
+      "lon": 74.8785821,
+      "kind": "hotel",
+      "ref": "node/3256513562"
+    },
+    {
+      "name": "Dashmesh Niwas",
+      "lat": 31.6168826,
+      "lon": 74.8756479,
+      "kind": "hotel",
+      "ref": "node/5481784351"
+    },
+    {
+      "name": "Hotel City Heart",
+      "lat": 31.6221048,
+      "lon": 74.8794166,
+      "kind": "hotel",
+      "ref": "node/5093978623"
+    },
+    {
+      "name": "Hotel Golden Tower",
+      "lat": 31.6223964,
+      "lon": 74.8799335,
+      "kind": "hotel",
+      "ref": "node/2429415115"
+    },
+    {
+      "name": "Osahan Paradise Homestay",
+      "lat": 31.6207936,
+      "lon": 74.8810244,
+      "kind": "guest house",
+      "ref": "node/12306525601"
+    }
+  ],
+  "victoria-memorial-kolkata": [
+    {
+      "name": "SSKM Doctors Hostel",
+      "lat": 22.5408519,
+      "lon": 88.3446131,
+      "kind": "hostel",
+      "ref": "node/9911046617"
+    },
+    {
+      "name": "AM AS VP abason",
+      "lat": 22.5406511,
+      "lon": 88.3444551,
+      "kind": "guest house",
+      "ref": "node/9911032317"
+    },
+    {
+      "name": "Red Arrow Residency",
+      "lat": 22.5405835,
+      "lon": 88.3483623,
+      "kind": "hotel",
+      "ref": "node/12791792190"
+    },
+    {
+      "name": "Shila International",
+      "lat": 22.5412928,
+      "lon": 88.3499599,
+      "kind": "hotel",
+      "ref": "way/358852790"
+    },
+    {
+      "name": "Central Government Touring Officers Guest House",
+      "lat": 22.5397503,
+      "lon": 88.3504115,
+      "kind": "guest house",
+      "ref": "node/9743229636"
+    },
+    {
+      "name": "The Senator",
+      "lat": 22.542823,
+      "lon": 88.3522655,
+      "kind": "hotel",
+      "ref": "node/6141500110"
+    },
+    {
+      "name": "Hotel Hindustan International",
+      "lat": 22.5409048,
+      "lon": 88.3516112,
+      "kind": "hotel",
+      "ref": "way/197120149"
+    },
+    {
+      "name": "Taj Bengal",
+      "lat": 22.538011,
+      "lon": 88.3342243,
+      "kind": "hotel",
+      "ref": "way/122950332"
+    }
+  ],
+  "shiva-dol-sivasagar": [
+    {
+      "name": "hotel picollo",
+      "lat": 26.9834754,
+      "lon": 94.6342744,
+      "kind": "hotel",
+      "ref": "node/4307250790"
+    },
+    {
+      "name": "Shiva Palace",
+      "lat": 26.9845376,
+      "lon": 94.6370273,
+      "kind": "hotel",
+      "ref": "node/13519576301"
+    },
+    {
+      "name": "Hotel Aryan",
+      "lat": 26.9868907,
+      "lon": 94.6384558,
+      "kind": "hotel",
+      "ref": "node/6485709285"
+    },
+    {
+      "name": "Assam State Tourist Lodge",
+      "lat": 26.9901529,
+      "lon": 94.6290755,
+      "kind": "hotel",
+      "ref": "node/6533205085"
+    },
+    {
+      "name": "Hotel Sivsagar",
+      "lat": 27.0704182,
+      "lon": 94.6891135,
+      "kind": "hotel",
+      "ref": "node/13511120949"
+    },
+    {
+      "name": "KAMAKHYA HOMESTAY NAZIRA",
+      "lat": 26.9084071,
+      "lon": 94.7281301,
+      "kind": "guest house",
+      "ref": "node/12852927692"
+    }
+  ],
+  "martand-sun-temple": [
+    {
+      "name": "Girls hostel GMCA",
+      "lat": 33.6700145,
+      "lon": 75.1730623,
+      "kind": "hostel",
+      "ref": "node/9907790798"
+    },
+    {
+      "name": "Boys hostel GMC Anantnag",
+      "lat": 33.6702482,
+      "lon": 75.1708739,
+      "kind": "hostel",
+      "ref": "node/9907798459"
+    },
+    {
+      "name": "Srichan Resorts",
+      "lat": 33.9178496,
+      "lon": 75.2881792,
+      "kind": "hotel",
+      "ref": "node/11499701869"
+    },
+    {
+      "name": "Zostel",
+      "lat": 33.9258058,
+      "lon": 75.273576,
+      "kind": "hostel",
+      "ref": "node/13227713201"
+    },
+    {
+      "name": "Baitul Afiat (JKYT Tral)",
+      "lat": 33.936016,
+      "lon": 75.1152938,
+      "kind": "hostel",
+      "ref": "node/10275401013"
+    },
+    {
+      "name": "ZAMEER S HOUSE",
+      "lat": 33.828471,
+      "lon": 74.9341035,
+      "kind": "guest house",
+      "ref": "node/9838287332"
+    },
+    {
+      "name": "UGG HOSTEL 15A",
+      "lat": 33.9442962,
+      "lon": 75.0169598,
+      "kind": "hostel",
+      "ref": "way/1436542843"
+    },
+    {
+      "name": "UGG HOSTEL 15B",
+      "lat": 33.9446114,
+      "lon": 75.0170926,
+      "kind": "hostel",
+      "ref": "way/1436542844"
+    }
+  ],
+  "padmanabhaswamy-temple": [
+    {
+      "name": "Venkadesha Bhavan",
+      "lat": 8.4829393,
+      "lon": 76.9416341,
+      "kind": "hotel",
+      "ref": "way/796750106"
+    },
+    {
+      "name": "Shri Sai Ram Lodge And Mini Hall",
+      "lat": 8.4810187,
+      "lon": 76.9427946,
+      "kind": "guest house",
+      "ref": "node/8758255890"
+    },
+    {
+      "name": "Sivada Heritage Inn",
+      "lat": 8.4805906,
+      "lon": 76.9430277,
+      "kind": "guest house",
+      "ref": "way/946078267"
+    },
+    {
+      "name": "Sree Krishna Guest house",
+      "lat": 8.4804832,
+      "lon": 76.9437454,
+      "kind": "guest house",
+      "ref": "way/940462330"
+    },
+    {
+      "name": "Rajdhani Tourist Home",
+      "lat": 8.482243,
+      "lon": 76.9463804,
+      "kind": "hotel",
+      "ref": "node/13895736462"
+    },
+    {
+      "name": "Sri Balaji Lodge",
+      "lat": 8.4831143,
+      "lon": 76.9469439,
+      "kind": "hotel",
+      "ref": "node/13895635666"
+    },
+    {
+      "name": "Vimal Tourist Home",
+      "lat": 8.483033,
+      "lon": 76.9470559,
+      "kind": "hotel",
+      "ref": "node/13895635665"
+    },
+    {
+      "name": "Hotel Sai Krishna",
+      "lat": 8.4788854,
+      "lon": 76.9425082,
+      "kind": "hotel",
+      "ref": "way/941072954"
+    }
+  ],
+  "csm-terminus-mumbai": [
+    {
+      "name": "City Palace",
+      "lat": 18.938201,
+      "lon": 72.8354677,
+      "kind": "hotel",
+      "ref": "node/1234802637"
+    },
+    {
+      "name": "Hotel Heraa",
+      "lat": 18.9392416,
+      "lon": 72.8383645,
+      "kind": "hotel",
+      "ref": "node/11465204240"
+    },
+    {
+      "name": "Hotel Manama",
+      "lat": 18.9394214,
+      "lon": 72.8384104,
+      "kind": "hotel",
+      "ref": "node/3229419686"
+    },
+    {
+      "name": "Ship Hotel",
+      "lat": 18.9396583,
+      "lon": 72.8385217,
+      "kind": "hotel",
+      "ref": "node/12298890609"
+    },
+    {
+      "name": "Sun Star Residency",
+      "lat": 18.9367764,
+      "lon": 72.8347815,
+      "kind": "hotel",
+      "ref": "node/3216971090"
+    },
+    {
+      "name": "Windsor",
+      "lat": 18.9365103,
+      "lon": 72.8386041,
+      "kind": "hotel",
+      "ref": "node/4133868438"
+    },
+    {
+      "name": "Imperial Palace",
+      "lat": 18.9447467,
+      "lon": 72.834718,
+      "kind": "hotel",
+      "ref": "node/245654643"
+    },
+    {
+      "name": "Residency",
+      "lat": 18.9352854,
+      "lon": 72.8330618,
+      "kind": "hotel",
+      "ref": "node/1643105794"
+    }
+  ],
+  "gateway-of-india-mumbai": [
+    {
+      "name": "Taj Mahal Palace",
+      "lat": 18.921902,
+      "lon": 72.8330507,
+      "kind": "hotel",
+      "ref": "way/28846517"
+    },
+    {
+      "name": "Carlton Hotel",
+      "lat": 18.9224055,
+      "lon": 72.8326985,
+      "kind": "hotel",
+      "ref": "node/961369363"
+    },
+    {
+      "name": "Red shield guesthouse",
+      "lat": 18.9212783,
+      "lon": 72.8320767,
+      "kind": "hostel",
+      "ref": "way/40387606"
+    },
+    {
+      "name": "Regent Hotel",
+      "lat": 18.9217634,
+      "lon": 72.8319766,
+      "kind": "hotel",
+      "ref": "way/353423394"
+    },
+    {
+      "name": "Abode Bombay",
+      "lat": 18.9237234,
+      "lon": 72.8326873,
+      "kind": "hotel",
+      "ref": "node/7137339285"
+    },
+    {
+      "name": "Gordon House Hotel",
+      "lat": 18.9238997,
+      "lon": 72.8328492,
+      "kind": "hotel",
+      "ref": "way/40388251"
+    },
+    {
+      "name": "Hotel Suba Palace",
+      "lat": 18.9240096,
+      "lon": 72.8329689,
+      "kind": "hotel",
+      "ref": "way/40388254"
+    },
+    {
+      "name": "Hotel Prosser's",
+      "lat": 18.9202644,
+      "lon": 72.8324837,
+      "kind": "hotel",
+      "ref": "way/40379745"
+    }
+  ],
+  "lotus-temple-delhi": [
+    {
+      "name": "The Meriton",
+      "lat": 28.553762,
+      "lon": 77.2646238,
+      "kind": "hotel",
+      "ref": "way/733579816"
+    },
+    {
+      "name": "The Oakland Plaza",
+      "lat": 28.5469213,
+      "lon": 77.2540743,
+      "kind": "hotel",
+      "ref": "node/6929384485"
+    },
+    {
+      "name": "The Orion Plaza",
+      "lat": 28.5469541,
+      "lon": 77.2537949,
+      "kind": "hotel",
+      "ref": "node/6929383988"
+    },
+    {
+      "name": "Clark Inn",
+      "lat": 28.5465156,
+      "lon": 77.2529361,
+      "kind": "hotel",
+      "ref": "node/7014000786"
+    },
+    {
+      "name": "Clark’s Inn",
+      "lat": 28.5465015,
+      "lon": 77.252927,
+      "kind": "hotel",
+      "ref": "node/6929383886"
+    },
+    {
+      "name": "Eros Hotel",
+      "lat": 28.5501814,
+      "lon": 77.2491737,
+      "kind": "hotel",
+      "ref": "way/221688672"
+    },
+    {
+      "name": "Hotel South View",
+      "lat": 28.5471742,
+      "lon": 77.2494125,
+      "kind": "hotel",
+      "ref": "node/5372987682"
+    },
+    {
+      "name": "Shervani",
+      "lat": 28.54661,
+      "lon": 77.2496586,
+      "kind": "hotel",
+      "ref": "node/5372989290"
+    }
+  ],
+  "jama-masjid-delhi": [
+    {
+      "name": "Haveli Dharampura",
+      "lat": 28.6532399,
+      "lon": 77.2322984,
+      "kind": "hotel",
+      "ref": "relation/5247140"
+    },
+    {
+      "name": "Hotel Tara Palace",
+      "lat": 28.6534876,
+      "lon": 77.2345124,
+      "kind": "hotel",
+      "ref": "node/956194764"
+    },
+    {
+      "name": "Hotel Oasis",
+      "lat": 28.6475497,
+      "lon": 77.2398592,
+      "kind": "hotel",
+      "ref": "node/12441100098"
+    },
+    {
+      "name": "Rang Mahal Hotel",
+      "lat": 28.6472128,
+      "lon": 77.2400088,
+      "kind": "hotel",
+      "ref": "node/12440977090"
+    },
+    {
+      "name": "Wall Street",
+      "lat": 28.6460456,
+      "lon": 77.2400966,
+      "kind": "hotel",
+      "ref": "node/12441100411"
+    },
+    {
+      "name": "Royal Afghan",
+      "lat": 28.6459521,
+      "lon": 77.2401008,
+      "kind": "hotel",
+      "ref": "node/12441100412"
+    },
+    {
+      "name": "Five Star Guest House",
+      "lat": 28.6447128,
+      "lon": 77.2401573,
+      "kind": "hotel",
+      "ref": "node/12440467190"
+    },
+    {
+      "name": "Stops Hostel Delhi",
+      "lat": 28.6409405,
+      "lon": 77.2387325,
+      "kind": "hostel",
+      "ref": "node/3698521844"
+    }
+  ],
+  "india-gate-delhi": [
+    {
+      "name": "Jodhpur Officers' Hostel",
+      "lat": 28.6093551,
+      "lon": 77.2233609,
+      "kind": "hostel",
+      "ref": "node/5455135888"
+    },
+    {
+      "name": "The Taj Mahal Hotel",
+      "lat": 28.6047652,
+      "lon": 77.2234847,
+      "kind": "hotel",
+      "ref": "way/168874776"
+    },
+    {
+      "name": "Shangri-La Hotel",
+      "lat": 28.6215031,
+      "lon": 77.2238516,
+      "kind": "hotel",
+      "ref": "way/369637830"
+    },
+    {
+      "name": "The Ambassador",
+      "lat": 28.6017391,
+      "lon": 77.228846,
+      "kind": "hotel",
+      "ref": "node/308894056"
+    },
+    {
+      "name": "Le Méridien",
+      "lat": 28.618805,
+      "lon": 77.2177001,
+      "kind": "hotel",
+      "ref": "way/360259497"
+    },
+    {
+      "name": "Aaradhna - Senior Citizen's Home for Women",
+      "lat": 28.6235853,
+      "lon": 77.236944,
+      "kind": "hostel",
+      "ref": "node/5232339851"
+    },
+    {
+      "name": "Ahuja Residency",
+      "lat": 28.6050512,
+      "lon": 77.2407688,
+      "kind": "hotel",
+      "ref": "way/348167517"
+    },
+    {
+      "name": "Shangri-La's Eros Hotel",
+      "lat": 28.6210244,
+      "lon": 77.2178611,
+      "kind": "hotel",
+      "ref": "node/4303021583"
+    }
+  ],
+  "jantar-mantar-jaipur": [
+    {
+      "name": "sanjay guest house",
+      "lat": 26.9236723,
+      "lon": 75.8220435,
+      "kind": "guest house",
+      "ref": "node/11693221006"
+    },
+    {
+      "name": "Heart of the City",
+      "lat": 26.9219683,
+      "lon": 75.8209687,
+      "kind": "guest house",
+      "ref": "node/12368039708"
+    },
+    {
+      "name": "Madpackers hostel",
+      "lat": 26.9283054,
+      "lon": 75.8276042,
+      "kind": "hostel",
+      "ref": "node/13392834001"
+    },
+    {
+      "name": "LMB Hotel",
+      "lat": 26.919609,
+      "lon": 75.825617,
+      "kind": "hotel",
+      "ref": "node/11552073599"
+    },
+    {
+      "name": "Sukh Sagar",
+      "lat": 26.9297963,
+      "lon": 75.8259276,
+      "kind": "hotel",
+      "ref": "node/13381312201"
+    },
+    {
+      "name": "Zostel",
+      "lat": 26.9292673,
+      "lon": 75.828382,
+      "kind": "hostel",
+      "ref": "node/4297704489"
+    },
+    {
+      "name": "The Pink Nest",
+      "lat": 26.922035,
+      "lon": 75.8169304,
+      "kind": "hostel",
+      "ref": "node/13393369801"
+    },
+    {
+      "name": "Karnot Mahal",
+      "lat": 26.9207579,
+      "lon": 75.8351214,
+      "kind": "hotel",
+      "ref": "node/4218873784"
+    }
+  ],
+  "chittorgarh-fort": [
+    {
+      "name": "Aadimata",
+      "lat": 24.8915157,
+      "lon": 74.6359359,
+      "kind": "hotel",
+      "ref": "node/13388563101"
+    },
+    {
+      "name": "The Grand Chittor",
+      "lat": 24.883235,
+      "lon": 74.6312159,
+      "kind": "hotel",
+      "ref": "node/12407251511"
+    },
+    {
+      "name": "Royal Palace",
+      "lat": 24.8821115,
+      "lon": 74.629211,
+      "kind": "hotel",
+      "ref": "node/12407690374"
+    },
+    {
+      "name": "Hotel Pratap Palace",
+      "lat": 24.8819988,
+      "lon": 74.6231345,
+      "kind": "hotel",
+      "ref": "way/1586430580"
+    },
+    {
+      "name": "Hotel Panna",
+      "lat": 24.8774874,
+      "lon": 74.6206511,
+      "kind": "hotel",
+      "ref": "node/1728788022"
+    },
+    {
+      "name": "Padmini Palace",
+      "lat": 24.9043063,
+      "lon": 74.6220782,
+      "kind": "hotel",
+      "ref": "node/3891336277"
+    },
+    {
+      "name": "The Elegance Resort",
+      "lat": 24.9103146,
+      "lon": 74.5886993,
+      "kind": "hotel",
+      "ref": "node/5076527264"
+    }
+  ],
+  "kumbhalgarh-fort": [
+    {
+      "name": "Cheap Lucky Guesthouse",
+      "lat": 25.1372978,
+      "lon": 73.5752385,
+      "kind": "guest house",
+      "ref": "node/7065985185"
+    },
+    {
+      "name": "The Aodhi Kumbhalgarh",
+      "lat": 25.1347391,
+      "lon": 73.5733977,
+      "kind": "hotel",
+      "ref": "node/12314275587"
+    },
+    {
+      "name": "Kumbhalgarh Safari Camp Hotel",
+      "lat": 25.1224003,
+      "lon": 73.5837865,
+      "kind": "hotel",
+      "ref": "way/761740725"
+    },
+    {
+      "name": "Lakheda",
+      "lat": 25.1229637,
+      "lon": 73.5906689,
+      "kind": "hotel",
+      "ref": "node/7244860083"
+    },
+    {
+      "name": "Via Lakhela Resort & Spa, Kumbhalgarh",
+      "lat": 25.1224514,
+      "lon": 73.5904542,
+      "kind": "hotel",
+      "ref": "way/1444472141"
+    },
+    {
+      "name": "Devi Resort",
+      "lat": 25.1225964,
+      "lon": 73.5932108,
+      "kind": "hotel",
+      "ref": "node/7244863979"
+    },
+    {
+      "name": "Raj Palace",
+      "lat": 25.1174145,
+      "lon": 73.5994323,
+      "kind": "hotel",
+      "ref": "node/10878704524"
+    },
+    {
+      "name": "Lal Bagh resort",
+      "lat": 25.0767385,
+      "lon": 73.5787436,
+      "kind": "hotel",
+      "ref": "node/10878733554"
+    }
+  ],
+  "mehrangarh-fort-jodhpur": [
+    {
+      "name": "Moon night Guesthouse",
+      "lat": 26.2977496,
+      "lon": 73.0206974,
+      "kind": "guest house",
+      "ref": "node/13620905748"
+    },
+    {
+      "name": "LG Guesthouse",
+      "lat": 26.2968713,
+      "lon": 73.0202131,
+      "kind": "guest house",
+      "ref": "node/13620905718"
+    },
+    {
+      "name": "Hill View",
+      "lat": 26.2983085,
+      "lon": 73.020841,
+      "kind": "guest house",
+      "ref": "node/4552433498"
+    },
+    {
+      "name": "Bhavyam Heritage Guest House",
+      "lat": 26.2976133,
+      "lon": 73.0208078,
+      "kind": "hotel",
+      "ref": "node/13423831013"
+    },
+    {
+      "name": "Sunshine Guesthouse",
+      "lat": 26.2968059,
+      "lon": 73.0203087,
+      "kind": "guest house",
+      "ref": "node/10261620024"
+    },
+    {
+      "name": "MH Guest House",
+      "lat": 26.2980248,
+      "lon": 73.0209014,
+      "kind": "hotel",
+      "ref": "node/7067011725"
+    },
+    {
+      "name": "Kesar Heritage Guest House",
+      "lat": 26.2971336,
+      "lon": 73.0209622,
+      "kind": "guest house",
+      "ref": "node/3902482566"
+    },
+    {
+      "name": "Tanus guesthouse",
+      "lat": 26.2966077,
+      "lon": 73.0210141,
+      "kind": "guest house",
+      "ref": "node/8133390517"
+    }
+  ],
+  "ranakpur-jain-temple": [
+    {
+      "name": "Shilpi",
+      "lat": 25.1189129,
+      "lon": 73.4732594,
+      "kind": "hotel",
+      "ref": "node/2595261642"
+    },
+    {
+      "name": "Roopam Hotel",
+      "lat": 25.1345759,
+      "lon": 73.4765206,
+      "kind": "hotel",
+      "ref": "node/2595261641"
+    },
+    {
+      "name": "Ranakpur Hill Resort",
+      "lat": 25.1384019,
+      "lon": 73.468713,
+      "kind": "hotel",
+      "ref": "node/5176020721"
+    },
+    {
+      "name": "Ranakpur Safari Resort",
+      "lat": 25.1390359,
+      "lon": 73.4683885,
+      "kind": "hotel",
+      "ref": "node/14321867254"
+    },
+    {
+      "name": "King's Abode",
+      "lat": 25.1399002,
+      "lon": 73.4686857,
+      "kind": "hotel",
+      "ref": "node/2595261640"
+    },
+    {
+      "name": "maharani bagh",
+      "lat": 25.1418076,
+      "lon": 73.4638488,
+      "kind": "hotel",
+      "ref": "node/9297084589"
+    },
+    {
+      "name": "Fateh Bagh",
+      "lat": 25.1443489,
+      "lon": 73.4641712,
+      "kind": "hotel",
+      "ref": "node/567189314"
+    },
+    {
+      "name": "lal bagh",
+      "lat": 25.1375559,
+      "lon": 73.4496251,
+      "kind": "guest house",
+      "ref": "way/992274153"
+    }
+  ],
+  "dilwara-temples": [
+    {
+      "name": "Digambar Jain Mandir And Dharamshala",
+      "lat": 24.608249,
+      "lon": 72.724117,
+      "kind": "hotel",
+      "ref": "way/1173613677"
+    },
+    {
+      "name": "The Retreat Villa",
+      "lat": 24.6072411,
+      "lon": 72.7249737,
+      "kind": "hotel",
+      "ref": "way/1173622747"
+    },
+    {
+      "name": "Hotel Golden Berry",
+      "lat": 24.607939,
+      "lon": 72.7266768,
+      "kind": "hotel",
+      "ref": "way/1173625969"
+    },
+    {
+      "name": "Palace Hotel Bikaner House",
+      "lat": 24.6042656,
+      "lon": 72.7198463,
+      "kind": "hotel",
+      "ref": "node/2881432780"
+    },
+    {
+      "name": "Hostel",
+      "lat": 24.6021942,
+      "lon": 72.7295872,
+      "kind": "hostel",
+      "ref": "way/952897079"
+    },
+    {
+      "name": "Central Government Touring Officers Guest House",
+      "lat": 24.597193,
+      "lon": 72.7158224,
+      "kind": "guest house",
+      "ref": "node/9740683789"
+    },
+    {
+      "name": "Cannaught House",
+      "lat": 24.591963,
+      "lon": 72.7143834,
+      "kind": "hotel",
+      "ref": "node/3890050123"
+    },
+    {
+      "name": "Hotel Swagat",
+      "lat": 24.591627,
+      "lon": 72.7134095,
+      "kind": "hotel",
+      "ref": "node/3902017781"
+    }
+  ],
+  "somnath-temple": [
+    {
+      "name": "VIP Atithigruh",
+      "lat": 20.8885538,
+      "lon": 70.4005307,
+      "kind": "guest house",
+      "ref": "way/431685423"
+    },
+    {
+      "name": "Shri Radhe",
+      "lat": 20.888574,
+      "lon": 70.4030013,
+      "kind": "hotel",
+      "ref": "node/3749584980"
+    },
+    {
+      "name": "Sagar Darshan Atithigruh",
+      "lat": 20.8892259,
+      "lon": 70.4000282,
+      "kind": "guest house",
+      "ref": "way/431685086"
+    },
+    {
+      "name": "Chetan Guest House",
+      "lat": 20.8885311,
+      "lon": 70.4033419,
+      "kind": "guest house",
+      "ref": "node/3294480442"
+    },
+    {
+      "name": "Hotel Krishna",
+      "lat": 20.8883497,
+      "lon": 70.4035361,
+      "kind": "hotel",
+      "ref": "node/3294480446"
+    },
+    {
+      "name": "Hotel Avadh",
+      "lat": 20.8887617,
+      "lon": 70.4044453,
+      "kind": "hotel",
+      "ref": "node/3294480444"
+    },
+    {
+      "name": "Hotel Kailash",
+      "lat": 20.8888989,
+      "lon": 70.4044263,
+      "kind": "hotel",
+      "ref": "node/3294480445"
+    },
+    {
+      "name": "Somnath Trust Booking Office",
+      "lat": 20.8887202,
+      "lon": 70.4058835,
+      "kind": "guest house",
+      "ref": "node/3179784293"
+    }
+  ],
+  "dwarkadhish-temple": [
+    {
+      "name": "Shree Radhe Sadan",
+      "lat": 22.2383703,
+      "lon": 68.9674344,
+      "kind": "hotel",
+      "ref": "way/1367421165"
+    },
+    {
+      "name": "Hotel Shree Krishna",
+      "lat": 22.23764,
+      "lon": 68.9680393,
+      "kind": "hotel",
+      "ref": "way/1343177733"
+    },
+    {
+      "name": "Murli Morari Dharamshala Dwarka",
+      "lat": 22.2385487,
+      "lon": 68.9679944,
+      "kind": "hotel",
+      "ref": "way/1367421150"
+    },
+    {
+      "name": "મોચી જ્ઞાતિ ધર્મશાળા",
+      "lat": 22.2382222,
+      "lon": 68.9684821,
+      "kind": "guest house",
+      "ref": "way/1343177691"
+    },
+    {
+      "name": "PAVITRA DWARKA",
+      "lat": 22.2386546,
+      "lon": 68.9667082,
+      "kind": "guest house",
+      "ref": "way/1367421179"
+    },
+    {
+      "name": "Hotel Gandhi",
+      "lat": 22.2389668,
+      "lon": 68.9678839,
+      "kind": "hotel",
+      "ref": "way/1367421158"
+    },
+    {
+      "name": "Bahan Bargwad",
+      "lat": 22.2379868,
+      "lon": 68.9663194,
+      "kind": "hotel",
+      "ref": "way/1367426029"
+    },
+    {
+      "name": "ASHIRVAD BHAVAN",
+      "lat": 22.2386345,
+      "lon": 68.9685608,
+      "kind": "hotel",
+      "ref": "way/1433915826"
+    }
+  ],
+  "dholavira-harappan-city": [
+    {
+      "name": "Toran Tourist Complex",
+      "lat": 23.8797111,
+      "lon": 70.2131647,
+      "kind": "guest house",
+      "ref": "node/3903351486"
+    }
+  ],
+  "jama-masjid-champaner": [
+    {
+      "name": "Hotel Sarvottam - Takes Foreigners",
+      "lat": 22.4645757,
+      "lon": 73.4447997,
+      "kind": "hotel",
+      "ref": "node/6976899085"
+    }
+  ],
+  "sidi-saiyyed-mosque": [
+    {
+      "name": "Good Night",
+      "lat": 23.0268808,
+      "lon": 72.5816588,
+      "kind": "hotel",
+      "ref": "node/2377178375"
+    },
+    {
+      "name": "New Esquire",
+      "lat": 23.0268288,
+      "lon": 72.5816543,
+      "kind": "guest house",
+      "ref": "node/2377178387"
+    },
+    {
+      "name": "House of MG",
+      "lat": 23.0270884,
+      "lon": 72.5816631,
+      "kind": "hotel",
+      "ref": "way/85210256"
+    },
+    {
+      "name": "Metropole",
+      "lat": 23.0266885,
+      "lon": 72.5819313,
+      "kind": "hotel",
+      "ref": "node/3306683253"
+    },
+    {
+      "name": "Mehul",
+      "lat": 23.0267135,
+      "lon": 72.581946,
+      "kind": "hotel",
+      "ref": "node/3306683252"
+    },
+    {
+      "name": "Volga",
+      "lat": 23.0268157,
+      "lon": 72.582027,
+      "kind": "hotel",
+      "ref": "node/3306683652"
+    },
+    {
+      "name": "Cadillac Guest House",
+      "lat": 23.0259742,
+      "lon": 72.5814073,
+      "kind": "guest house",
+      "ref": "node/2377178369"
+    },
+    {
+      "name": "Comfort",
+      "lat": 23.0264847,
+      "lon": 72.5821262,
+      "kind": "hotel",
+      "ref": "node/3306683245"
+    }
+  ],
+  "ramappa-temple": [
+    {
+      "name": "Srinivas Hotel",
+      "lat": 18.2972479,
+      "lon": 79.9622907,
+      "kind": "hotel",
+      "ref": "node/6850830241"
+    }
+  ],
+  "golconda-fort": [
+    {
+      "name": "trend Hotels treebo Fort Club",
+      "lat": 17.3704572,
+      "lon": 78.4243723,
+      "kind": "hotel",
+      "ref": "node/6982434587"
+    },
+    {
+      "name": "srilakshmi carry point",
+      "lat": 17.4079586,
+      "lon": 78.3931031,
+      "kind": "hotel",
+      "ref": "node/7008096299"
+    },
+    {
+      "name": "Dibbarotti",
+      "lat": 17.4093603,
+      "lon": 78.3946139,
+      "kind": "hotel",
+      "ref": "node/7248877408"
+    },
+    {
+      "name": "Hasnoon Guest House",
+      "lat": 17.4083116,
+      "lon": 78.4151321,
+      "kind": "guest house",
+      "ref": "node/4433624589"
+    },
+    {
+      "name": "Patnam Narender Reddy MLA",
+      "lat": 17.4126952,
+      "lon": 78.4172014,
+      "kind": "guest house",
+      "ref": "node/7006188187"
+    },
+    {
+      "name": "Kalpana women's hostel",
+      "lat": 17.3947062,
+      "lon": 78.4350991,
+      "kind": "hostel",
+      "ref": "node/7246803475"
+    },
+    {
+      "name": "Time to time my cafe",
+      "lat": 17.394889,
+      "lon": 78.4353477,
+      "kind": "hotel",
+      "ref": "node/7244480655"
+    },
+    {
+      "name": "Yuva boys hostel",
+      "lat": 17.3945897,
+      "lon": 78.4357664,
+      "kind": "hostel",
+      "ref": "node/7244487840"
+    }
+  ],
+  "qutb-shahi-tombs": [
+    {
+      "name": "srilakshmi carry point",
+      "lat": 17.4079586,
+      "lon": 78.3931031,
+      "kind": "hotel",
+      "ref": "node/7008096299"
+    },
+    {
+      "name": "Dibbarotti",
+      "lat": 17.4093603,
+      "lon": 78.3946139,
+      "kind": "hotel",
+      "ref": "node/7248877408"
+    },
+    {
+      "name": "Hasnoon Guest House",
+      "lat": 17.4083116,
+      "lon": 78.4151321,
+      "kind": "guest house",
+      "ref": "node/4433624589"
+    },
+    {
+      "name": "SBN Elite Hostel",
+      "lat": 17.417742,
+      "lon": 78.3818493,
+      "kind": "hostel",
+      "ref": "way/1427506911"
+    },
+    {
+      "name": "Nandu Men's PG",
+      "lat": 17.4180093,
+      "lon": 78.3815941,
+      "kind": "hostel",
+      "ref": "way/1427506912"
+    },
+    {
+      "name": "Patnam Narender Reddy MLA",
+      "lat": 17.4126952,
+      "lon": 78.4172014,
+      "kind": "guest house",
+      "ref": "node/7006188187"
+    },
+    {
+      "name": "Sai Shruthi Guest House",
+      "lat": 17.4171548,
+      "lon": 78.412401,
+      "kind": "guest house",
+      "ref": "node/4676059093"
+    },
+    {
+      "name": "Shepherd stories",
+      "lat": 17.4170832,
+      "lon": 78.4138443,
+      "kind": "hostel",
+      "ref": "node/5862968985"
+    }
+  ],
+  "brihadisvara-gangaikonda-cholapuram": [
+    {
+      "name": "JKS Deluxe Lodge",
+      "lat": 11.2131744,
+      "lon": 79.3650818,
+      "kind": "hotel",
+      "ref": "node/13017194208"
+    }
+  ],
+  "ranganathaswamy-srirangam": [
+    {
+      "name": "Desu Amrithavalli Thayamma's Estate",
+      "lat": 10.8609416,
+      "lon": 78.688565,
+      "kind": "guest house",
+      "ref": "node/4008824463"
+    },
+    {
+      "name": "Vamanaa Royal",
+      "lat": 10.8610687,
+      "lon": 78.6912838,
+      "kind": "hotel",
+      "ref": "node/5206031777"
+    },
+    {
+      "name": "Kovil Vasam",
+      "lat": 10.8625167,
+      "lon": 78.6868514,
+      "kind": "hotel",
+      "ref": "node/14058922201"
+    },
+    {
+      "name": "Pilgrim Palace",
+      "lat": 10.8573769,
+      "lon": 78.6897264,
+      "kind": "hotel",
+      "ref": "node/2152463910"
+    },
+    {
+      "name": "Devastanam Lodge",
+      "lat": 10.8646393,
+      "lon": 78.697027,
+      "kind": "hostel",
+      "ref": "node/9891879714"
+    },
+    {
+      "name": "Yatri nivas",
+      "lat": 10.8648642,
+      "lon": 78.6982256,
+      "kind": "hostel",
+      "ref": "node/11334896282"
+    },
+    {
+      "name": "Hotel Srees",
+      "lat": 10.8635071,
+      "lon": 78.7042407,
+      "kind": "hotel",
+      "ref": "node/5695893265"
+    },
+    {
+      "name": "Grand Arcadia",
+      "lat": 10.8512058,
+      "lon": 78.7003452,
+      "kind": "hotel",
+      "ref": "node/7205743525"
+    }
+  ],
+  "ramanathaswamy-rameswaram": [
+    {
+      "name": "Hotel Divine",
+      "lat": 9.2877238,
+      "lon": 79.3152367,
+      "kind": "hotel",
+      "ref": "node/13983701201"
+    },
+    {
+      "name": "Gujrat Bhawan",
+      "lat": 9.2881456,
+      "lon": 79.3196868,
+      "kind": "hotel",
+      "ref": "node/14107086001"
+    },
+    {
+      "name": "HOTEL VEL RESIDENCY",
+      "lat": 9.2889204,
+      "lon": 79.3205801,
+      "kind": "hotel",
+      "ref": "way/363455722"
+    },
+    {
+      "name": "Hare Rama Hare Krishna",
+      "lat": 9.2883991,
+      "lon": 79.3130987,
+      "kind": "hotel",
+      "ref": "node/4259907291"
+    },
+    {
+      "name": "Swami Ramanatha Tourist Home",
+      "lat": 9.2857635,
+      "lon": 79.3131403,
+      "kind": "guest house",
+      "ref": "node/3931902171"
+    },
+    {
+      "name": "Tamil Nadu Hotel Rameshwaram",
+      "lat": 9.291221,
+      "lon": 79.3224843,
+      "kind": "hotel",
+      "ref": "way/202988227"
+    },
+    {
+      "name": "Dheivanai Lodge",
+      "lat": 9.2860626,
+      "lon": 79.3006096,
+      "kind": "hostel",
+      "ref": "node/9024102052"
+    },
+    {
+      "name": "Hyatt Place Hotel",
+      "lat": 9.2863307,
+      "lon": 79.3003262,
+      "kind": "hotel",
+      "ref": "way/781376006"
+    }
+  ],
+  "kailasanatha-kanchipuram": [
+    {
+      "name": "Hindu Dharmashala",
+      "lat": 12.8445432,
+      "lon": 79.6952768,
+      "kind": "hostel",
+      "ref": "node/13993535501"
+    },
+    {
+      "name": "Ragha Residency",
+      "lat": 12.8396962,
+      "lon": 79.7049336,
+      "kind": "guest house",
+      "ref": "node/13618070422"
+    },
+    {
+      "name": "Kalathi's Non Veg. Hotel",
+      "lat": 12.8301487,
+      "lon": 79.7034285,
+      "kind": "hotel",
+      "ref": "node/1238734467"
+    },
+    {
+      "name": "GRT Regency",
+      "lat": 12.8285108,
+      "lon": 79.7067211,
+      "kind": "hotel",
+      "ref": "node/620382511"
+    },
+    {
+      "name": "Hotel Tamilnadu",
+      "lat": 12.8388302,
+      "lon": 79.7121897,
+      "kind": "hotel",
+      "ref": "node/5405137321"
+    }
+  ],
+  "tirumala-venkateswara": [
+    {
+      "name": "Vaikunta Nilayam",
+      "lat": 13.6814977,
+      "lon": 79.3480711,
+      "kind": "hotel",
+      "ref": "node/395733284"
+    },
+    {
+      "name": "Karnataka",
+      "lat": 13.6841958,
+      "lon": 79.3452447,
+      "kind": "hotel",
+      "ref": "node/398095939"
+    },
+    {
+      "name": "Ram Bageecha RGBH 1",
+      "lat": 13.6844469,
+      "lon": 79.3494461,
+      "kind": "hotel",
+      "ref": "node/397731036"
+    },
+    {
+      "name": "Ram Bageecha RGBH 2",
+      "lat": 13.6844697,
+      "lon": 79.3502262,
+      "kind": "hotel",
+      "ref": "node/397731039"
+    },
+    {
+      "name": "Varahaswamy GH2",
+      "lat": 13.6865827,
+      "lon": 79.3474494,
+      "kind": "hotel",
+      "ref": "node/398095911"
+    },
+    {
+      "name": "Varahaswamy GH1",
+      "lat": 13.6865463,
+      "lon": 79.3480552,
+      "kind": "hotel",
+      "ref": "node/398095916"
+    },
+    {
+      "name": "Mysore",
+      "lat": 13.6853787,
+      "lon": 79.3443539,
+      "kind": "hotel",
+      "ref": "node/398040864"
+    },
+    {
+      "name": "Karnataka Bhavan",
+      "lat": 13.685652,
+      "lon": 79.3444222,
+      "kind": "hotel",
+      "ref": "node/398040850"
+    }
+  ],
+  "veerabhadra-temple-lepakshi": [
+    {
+      "name": "Haritha Hotel",
+      "lat": 13.8036213,
+      "lon": 77.6115854,
+      "kind": "hotel",
+      "ref": "way/1312401920"
+    },
+    {
+      "name": "RK Residency",
+      "lat": 13.8108604,
+      "lon": 77.4880705,
+      "kind": "hotel",
+      "ref": "way/1307905621"
+    }
+  ],
+  "jagannath-temple-puri": [
+    {
+      "name": "Hotel Bishnu Bhaban",
+      "lat": 19.8040053,
+      "lon": 85.8167155,
+      "kind": "hotel",
+      "ref": "node/13684700029"
+    },
+    {
+      "name": "Shree Vishnu Darshan Holiday Home",
+      "lat": 19.8069848,
+      "lon": 85.8210928,
+      "kind": "hotel",
+      "ref": "node/4672913589"
+    },
+    {
+      "name": "Hotel Samraj",
+      "lat": 19.8074733,
+      "lon": 85.8215882,
+      "kind": "hotel",
+      "ref": "node/1051794820"
+    },
+    {
+      "name": "Guest house of SCGM",
+      "lat": 19.8085041,
+      "lon": 85.8219131,
+      "kind": "guest house",
+      "ref": "node/13520679507"
+    },
+    {
+      "name": "Marchikote Inn",
+      "lat": 19.8064603,
+      "lon": 85.8234404,
+      "kind": "hotel",
+      "ref": "node/1051794011"
+    },
+    {
+      "name": "Hotel Subhadra",
+      "lat": 19.8091899,
+      "lon": 85.823366,
+      "kind": "hotel",
+      "ref": "node/1051795001"
+    },
+    {
+      "name": "Hotel Sukadev Homes",
+      "lat": 19.8099482,
+      "lon": 85.8267807,
+      "kind": "hotel",
+      "ref": "node/13684281413"
+    },
+    {
+      "name": "Guest House Basant Kutir",
+      "lat": 19.7958935,
+      "lon": 85.8137488,
+      "kind": "hostel",
+      "ref": "way/1443474622"
+    }
+  ],
+  "lingaraj-temple-bhubaneswar": [
+    {
+      "name": "Nest Guest House",
+      "lat": 20.2410534,
+      "lon": 85.8371936,
+      "kind": "guest house",
+      "ref": "node/11700012569"
+    },
+    {
+      "name": "Kedar Gouri Resort",
+      "lat": 20.2414039,
+      "lon": 85.8414111,
+      "kind": "hotel",
+      "ref": "way/1377168362"
+    },
+    {
+      "name": "Home like Guesthouse",
+      "lat": 20.246333,
+      "lon": 85.8417853,
+      "kind": "guest house",
+      "ref": "node/5827021285"
+    },
+    {
+      "name": "Airport Park Villa",
+      "lat": 20.2464521,
+      "lon": 85.8247923,
+      "kind": "hotel",
+      "ref": "node/5827977985"
+    },
+    {
+      "name": "Hotel Kalinga Ashoke",
+      "lat": 20.2572971,
+      "lon": 85.8399886,
+      "kind": "hotel",
+      "ref": "node/1051669472"
+    },
+    {
+      "name": "Rajmahal",
+      "lat": 20.2610521,
+      "lon": 85.8366324,
+      "kind": "hotel",
+      "ref": "node/2473093418"
+    },
+    {
+      "name": "Park Tower",
+      "lat": 20.2583564,
+      "lon": 85.82094,
+      "kind": "hotel",
+      "ref": "way/1377168353"
+    },
+    {
+      "name": "Maa Bhagabati Lodge",
+      "lat": 20.2619036,
+      "lon": 85.8372921,
+      "kind": "hotel",
+      "ref": "node/11311562522"
+    }
+  ],
+  "gwalior-fort": [
+    {
+      "name": "Hotel Fort View",
+      "lat": 26.2138543,
+      "lon": 78.1710093,
+      "kind": "hotel",
+      "ref": "node/13579722102"
+    },
+    {
+      "name": "International Visitor's Hostel",
+      "lat": 26.2463742,
+      "lon": 78.1738381,
+      "kind": "hostel",
+      "ref": "relation/5386166"
+    },
+    {
+      "name": "Hotel MK Vivanta",
+      "lat": 26.2128826,
+      "lon": 78.1701221,
+      "kind": "hotel",
+      "ref": "node/13579722201"
+    },
+    {
+      "name": "Hotel Mayur",
+      "lat": 26.2130221,
+      "lon": 78.177855,
+      "kind": "hotel",
+      "ref": "node/3271125462"
+    },
+    {
+      "name": "Ambience",
+      "lat": 26.2148004,
+      "lon": 78.1818551,
+      "kind": "hotel",
+      "ref": "way/435616039"
+    },
+    {
+      "name": "Deo Bagh - 17th Century, Gwalior",
+      "lat": 26.2202293,
+      "lon": 78.1498911,
+      "kind": "hotel",
+      "ref": "way/1445710447"
+    },
+    {
+      "name": "Hotel Midway",
+      "lat": 26.2086784,
+      "lon": 78.166043,
+      "kind": "hotel",
+      "ref": "node/14511624311"
+    },
+    {
+      "name": "moti mahal deluxe",
+      "lat": 26.2150382,
+      "lon": 78.1872272,
+      "kind": "hotel",
+      "ref": "node/10961058881"
+    }
+  ],
+  "jahaz-mahal-mandu": [
+    {
+      "name": "Mandu Retreat",
+      "lat": 22.3558,
+      "lon": 75.3969199,
+      "kind": "hotel",
+      "ref": "node/3034008847"
+    },
+    {
+      "name": "Mandu Sarai",
+      "lat": 22.3518967,
+      "lon": 75.3971437,
+      "kind": "hotel",
+      "ref": "node/12782355501"
+    },
+    {
+      "name": "Rama Temple",
+      "lat": 22.3490114,
+      "lon": 75.3980512,
+      "kind": "guest house",
+      "ref": "node/4133879802"
+    },
+    {
+      "name": "Jain Dharamshala",
+      "lat": 22.3464463,
+      "lon": 75.3984097,
+      "kind": "hostel",
+      "ref": "node/3029403940"
+    },
+    {
+      "name": "Hotel Sai Dham",
+      "lat": 22.3491955,
+      "lon": 75.4028032,
+      "kind": "hotel",
+      "ref": "node/11075221905"
+    },
+    {
+      "name": "Ajuba guesthouse",
+      "lat": 22.3418465,
+      "lon": 75.3997409,
+      "kind": "guest house",
+      "ref": "node/5933571389"
+    },
+    {
+      "name": "Malwa Resort",
+      "lat": 22.3322555,
+      "lon": 75.3996677,
+      "kind": "hotel",
+      "ref": "node/3029431341"
+    }
+  ],
+  "jahangir-mahal-orchha": [
+    {
+      "name": "Sheesh Mahal Hotel",
+      "lat": 25.3508074,
+      "lon": 78.6437794,
+      "kind": "hotel",
+      "ref": "node/5886878285"
+    },
+    {
+      "name": "Sharma Guest House",
+      "lat": 25.3500782,
+      "lon": 78.6408429,
+      "kind": "guest house",
+      "ref": "node/1109077225"
+    },
+    {
+      "name": "Hotel Ganpati Palace",
+      "lat": 25.3527983,
+      "lon": 78.6414138,
+      "kind": "guest house",
+      "ref": "node/4751405239"
+    },
+    {
+      "name": "Shri Mahant Guesthouse",
+      "lat": 25.3509522,
+      "lon": 78.6403851,
+      "kind": "hotel",
+      "ref": "node/4585039891"
+    },
+    {
+      "name": "Fort View GuestHouse",
+      "lat": 25.3530912,
+      "lon": 78.6413325,
+      "kind": "hotel",
+      "ref": "node/5087558521"
+    },
+    {
+      "name": "Monarch Rama Hotel",
+      "lat": 25.3532974,
+      "lon": 78.6411379,
+      "kind": "hotel",
+      "ref": "node/7175207985"
+    },
+    {
+      "name": "Sunrise",
+      "lat": 25.3470704,
+      "lon": 78.6412273,
+      "kind": "hotel",
+      "ref": "node/7296620390"
+    },
+    {
+      "name": "Yuvraj",
+      "lat": 25.3468667,
+      "lon": 78.6411771,
+      "kind": "hotel",
+      "ref": "node/7296629288"
+    }
+  ],
+  "dhamek-stupa-sarnath": [
+    {
+      "name": "Jains Paying Guest House",
+      "lat": 25.380822,
+      "lon": 83.0277841,
+      "kind": "guest house",
+      "ref": "node/4743628994"
+    },
+    {
+      "name": "Hotel Buddha Int.",
+      "lat": 25.3762087,
+      "lon": 83.0263902,
+      "kind": "hotel",
+      "ref": "node/4599922231"
+    },
+    {
+      "name": "Srishti Shelter",
+      "lat": 25.3841293,
+      "lon": 83.0297851,
+      "kind": "guest house",
+      "ref": "node/13348230103"
+    },
+    {
+      "name": "Hyatt Place",
+      "lat": 25.370048,
+      "lon": 83.0261981,
+      "kind": "hotel",
+      "ref": "node/4599930330"
+    },
+    {
+      "name": "Lotus Int.",
+      "lat": 25.3688449,
+      "lon": 83.0238446,
+      "kind": "hotel",
+      "ref": "node/4599930335"
+    },
+    {
+      "name": "DoubleTree by Hilton Varanasi",
+      "lat": 25.3515644,
+      "lon": 82.9942136,
+      "kind": "hotel",
+      "ref": "way/1258208309"
+    },
+    {
+      "name": "Om guest house",
+      "lat": 25.3457804,
+      "lon": 82.9942862,
+      "kind": "guest house",
+      "ref": "node/8156957644"
+    },
+    {
+      "name": "Kendranchal (Central Government Touring Hostel)",
+      "lat": 25.3842657,
+      "lon": 82.9754731,
+      "kind": "guest house",
+      "ref": "way/1051043587"
+    }
+  ],
+  "bara-imambara-lucknow": [
+    {
+      "name": "Central Hotel",
+      "lat": 26.8490973,
+      "lon": 80.9249952,
+      "kind": "hotel",
+      "ref": "node/3926829702"
+    },
+    {
+      "name": "The Regnant",
+      "lat": 26.8766124,
+      "lon": 80.9374338,
+      "kind": "hotel",
+      "ref": "node/13326477589"
+    },
+    {
+      "name": "Clarks Avadh",
+      "lat": 26.8563567,
+      "lon": 80.9356865,
+      "kind": "hotel",
+      "ref": "way/212818778"
+    },
+    {
+      "name": "Madhur Milan Guest House",
+      "lat": 26.8471144,
+      "lon": 80.9272964,
+      "kind": "guest house",
+      "ref": "node/10759432365"
+    },
+    {
+      "name": "Gemini Continental",
+      "lat": 26.852589,
+      "lon": 80.936321,
+      "kind": "hotel",
+      "ref": "node/1666774337"
+    },
+    {
+      "name": "kanha inn",
+      "lat": 26.8423254,
+      "lon": 80.9193821,
+      "kind": "hotel",
+      "ref": "node/4727511676"
+    },
+    {
+      "name": "Radisson",
+      "lat": 26.8456527,
+      "lon": 80.9353104,
+      "kind": "hotel",
+      "ref": "way/1461483477"
+    },
+    {
+      "name": "Hotel Simla Palace",
+      "lat": 26.8400862,
+      "lon": 80.9255793,
+      "kind": "hotel",
+      "ref": "node/13124599332"
+    }
+  ],
+  "kashi-vishwanath-varanasi": [
+    {
+      "name": "Monu Family Guesthouse",
+      "lat": 25.3103097,
+      "lon": 83.0102945,
+      "kind": "hotel",
+      "ref": "node/988809645"
+    },
+    {
+      "name": "Shiva Inn",
+      "lat": 25.309968,
+      "lon": 83.0110713,
+      "kind": "guest house",
+      "ref": "node/5558995721"
+    },
+    {
+      "name": "Radha Krishna Guest House",
+      "lat": 25.3091536,
+      "lon": 83.0104742,
+      "kind": "guest house",
+      "ref": "node/4085056136"
+    },
+    {
+      "name": "Hotel Alka",
+      "lat": 25.3090867,
+      "lon": 83.0118766,
+      "kind": "hotel",
+      "ref": "node/7319403853"
+    },
+    {
+      "name": "Sunrise Lodge",
+      "lat": 25.3089662,
+      "lon": 83.0118747,
+      "kind": "hotel",
+      "ref": "node/6300468885"
+    },
+    {
+      "name": "Alakhnanda",
+      "lat": 25.3087587,
+      "lon": 83.0114933,
+      "kind": "guest house",
+      "ref": "node/7291056334"
+    },
+    {
+      "name": "Ganpati Guest House",
+      "lat": 25.3090646,
+      "lon": 83.0122457,
+      "kind": "hotel",
+      "ref": "node/7319403880"
+    },
+    {
+      "name": "Sankatha guesthouse",
+      "lat": 25.3111153,
+      "lon": 83.0131171,
+      "kind": "guest house",
+      "ref": "node/4142242189"
+    }
+  ],
+  "rasmancha-bishnupur": [
+    {
+      "name": "Bishnupur Tourist Lodge",
+      "lat": 23.066552,
+      "lon": 87.322711,
+      "kind": "hotel",
+      "ref": "node/3947231670"
+    },
+    {
+      "name": "Annapurna",
+      "lat": 23.0657115,
+      "lon": 87.3241604,
+      "kind": "hotel",
+      "ref": "relation/18655633"
+    },
+    {
+      "name": "New Mukherjee Lodge",
+      "lat": 23.0771186,
+      "lon": 87.3182487,
+      "kind": "hotel",
+      "ref": "node/10058683290"
+    }
+  ],
+  "mattancherry-palace": [
+    {
+      "name": "The Postcard Mandalay Hall, Kochi",
+      "lat": 9.957302,
+      "lon": 76.2594728,
+      "kind": "hotel",
+      "ref": "way/1188443582"
+    },
+    {
+      "name": "Caza Maria",
+      "lat": 9.9586771,
+      "lon": 76.2595398,
+      "kind": "hotel",
+      "ref": "node/671528082"
+    },
+    {
+      "name": "Ginger House museum",
+      "lat": 9.9567651,
+      "lon": 76.2604964,
+      "kind": "hotel",
+      "ref": "way/1464390905"
+    },
+    {
+      "name": "dutch manor",
+      "lat": 9.956875,
+      "lon": 76.2554083,
+      "kind": "hotel",
+      "ref": "node/12596978127"
+    },
+    {
+      "name": "Sui House B&B",
+      "lat": 9.9539192,
+      "lon": 76.2575761,
+      "kind": "guest house",
+      "ref": "node/4708345889"
+    },
+    {
+      "name": "T. D. Guest House",
+      "lat": 9.9560989,
+      "lon": 76.2517341,
+      "kind": "guest house",
+      "ref": "way/230636051"
+    },
+    {
+      "name": "Trident Hotel-Kochi",
+      "lat": 9.9590979,
+      "lon": 76.2693113,
+      "kind": "hotel",
+      "ref": "way/630413856"
+    },
+    {
+      "name": "Fathimas fast food",
+      "lat": 9.947913,
+      "lon": 76.2560028,
+      "kind": "hotel",
+      "ref": "node/7500481972"
+    }
+  ],
+  "mysore-palace": [
+    {
+      "name": "Hotel Kaveri Mysuru",
+      "lat": 12.3039903,
+      "lon": 76.6506485,
+      "kind": "hotel",
+      "ref": "node/6220049985"
+    },
+    {
+      "name": "Mysore Comforts",
+      "lat": 12.3060376,
+      "lon": 76.6507364,
+      "kind": "hotel",
+      "ref": "node/1153301956"
+    },
+    {
+      "name": "Yuvraj Landmark",
+      "lat": 12.3060781,
+      "lon": 76.6505589,
+      "kind": "hotel",
+      "ref": "node/4848868923"
+    },
+    {
+      "name": "Hotel Lok Sagar",
+      "lat": 12.3060991,
+      "lon": 76.6504902,
+      "kind": "hotel",
+      "ref": "node/13625217424"
+    },
+    {
+      "name": "Rajmahal Deluxe Lodge",
+      "lat": 12.3061242,
+      "lon": 76.6503175,
+      "kind": "hotel",
+      "ref": "node/13625175929"
+    },
+    {
+      "name": "Hotel Viceroy",
+      "lat": 12.309019,
+      "lon": 76.6563315,
+      "kind": "hotel",
+      "ref": "way/333762380"
+    },
+    {
+      "name": "Parklane Hotel",
+      "lat": 12.3086497,
+      "lon": 76.6583683,
+      "kind": "hotel",
+      "ref": "node/1638073734"
+    },
+    {
+      "name": "Hotel RRR",
+      "lat": 12.3086026,
+      "lon": 76.6587377,
+      "kind": "hotel",
+      "ref": "node/1065137570"
+    }
+  ],
+  "gol-gumbaz-vijayapura": [
+    {
+      "name": "Hotel Royal",
+      "lat": 16.8266509,
+      "lon": 75.7385714,
+      "kind": "hotel",
+      "ref": "node/4563700390"
+    },
+    {
+      "name": "Hotel Pearl",
+      "lat": 16.826766,
+      "lon": 75.732858,
+      "kind": "hotel",
+      "ref": "node/4563231190"
+    },
+    {
+      "name": "Hotel Kanishka",
+      "lat": 16.8272095,
+      "lon": 75.7293926,
+      "kind": "hotel",
+      "ref": "node/4563648139"
+    },
+    {
+      "name": "Madhuvan International",
+      "lat": 16.829025,
+      "lon": 75.7281658,
+      "kind": "hotel",
+      "ref": "node/4046426283"
+    },
+    {
+      "name": "Hotel Megharaj",
+      "lat": 16.8280149,
+      "lon": 75.727304,
+      "kind": "hotel",
+      "ref": "node/4563661491"
+    },
+    {
+      "name": "Hotel Madhura Residency",
+      "lat": 16.8281782,
+      "lon": 75.7242,
+      "kind": "hotel",
+      "ref": "node/8196825280"
+    },
+    {
+      "name": "KSTDC Mayura Guesthouse",
+      "lat": 16.8291645,
+      "lon": 75.7205932,
+      "kind": "hotel",
+      "ref": "node/3884398794"
+    },
+    {
+      "name": "Hotel Sagar",
+      "lat": 16.8292256,
+      "lon": 75.7179199,
+      "kind": "hotel",
+      "ref": "node/4563318890"
+    }
+  ],
+  "cellular-jail-port-blair": [
+    {
+      "name": "The Shelter",
+      "lat": 11.6752682,
+      "lon": 92.7449398,
+      "kind": "hotel",
+      "ref": "node/13980255535"
+    },
+    {
+      "name": "Auraville",
+      "lat": 11.6722462,
+      "lon": 92.7454377,
+      "kind": "hostel",
+      "ref": "node/13980288238"
+    },
+    {
+      "name": "Atlanta hotel",
+      "lat": 11.672117,
+      "lon": 92.7455221,
+      "kind": "hotel",
+      "ref": "node/13980228038"
+    },
+    {
+      "name": "RK Niwas",
+      "lat": 11.6749289,
+      "lon": 92.7440629,
+      "kind": "guest house",
+      "ref": "node/13980288239"
+    },
+    {
+      "name": "Bayleaf Inn",
+      "lat": 11.6709883,
+      "lon": 92.7440668,
+      "kind": "hotel",
+      "ref": "way/1540295118"
+    },
+    {
+      "name": "Lighthouse Residency",
+      "lat": 11.670891,
+      "lon": 92.7441333,
+      "kind": "hotel",
+      "ref": "node/658624526"
+    },
+    {
+      "name": "Sampat Regency",
+      "lat": 11.6704129,
+      "lon": 92.7436354,
+      "kind": "hotel",
+      "ref": "node/12425903103"
+    },
+    {
+      "name": "Lalaji Bayview",
+      "lat": 11.6725286,
+      "lon": 92.7423191,
+      "kind": "hotel",
+      "ref": "node/4779937617"
+    }
+  ],
+  "leh-palace": [
+    {
+      "name": "Ree hostel",
+      "lat": 34.1671441,
+      "lon": 77.5861402,
+      "kind": "hostel",
+      "ref": "node/12022724070"
+    },
+    {
+      "name": "Grand Himalaya",
+      "lat": 34.1675444,
+      "lon": 77.5863061,
+      "kind": "hotel",
+      "ref": "node/2914544459"
+    },
+    {
+      "name": "Khan Manzil",
+      "lat": 34.1660544,
+      "lon": 77.5846649,
+      "kind": "hotel",
+      "ref": "node/2069393966"
+    },
+    {
+      "name": "Hotel The Palace",
+      "lat": 34.1678717,
+      "lon": 77.5874869,
+      "kind": "hotel",
+      "ref": "node/14070868901"
+    },
+    {
+      "name": "Tak Guest House",
+      "lat": 34.1643158,
+      "lon": 77.5870334,
+      "kind": "guest house",
+      "ref": "node/4390148990"
+    },
+    {
+      "name": "To Go Chey guesthouse",
+      "lat": 34.1684659,
+      "lon": 77.586323,
+      "kind": "hostel",
+      "ref": "node/5003499221"
+    },
+    {
+      "name": "Old Ladakh Guest House",
+      "lat": 34.1641603,
+      "lon": 77.5872518,
+      "kind": "guest house",
+      "ref": "node/4390149189"
+    },
+    {
+      "name": "Kang Lha Chen",
+      "lat": 34.1667566,
+      "lon": 77.5835436,
+      "kind": "hotel",
+      "ref": "way/344057387"
+    }
+  ],
+  "tawang-monastery": [
+    {
+      "name": "Dolma Khangsar",
+      "lat": 27.5923208,
+      "lon": 91.8595039,
+      "kind": "guest house",
+      "ref": "node/5301728721"
+    },
+    {
+      "name": "Tenzin Guest House",
+      "lat": 27.5797938,
+      "lon": 91.8662852,
+      "kind": "guest house",
+      "ref": "node/6966288986"
+    },
+    {
+      "name": "Zambhala Hotel",
+      "lat": 27.5901299,
+      "lon": 91.870097,
+      "kind": "hotel",
+      "ref": "way/1112682376"
+    },
+    {
+      "name": "JC Homestay",
+      "lat": 27.5753248,
+      "lon": 91.8635021,
+      "kind": "guest house",
+      "ref": "node/6957418985"
+    },
+    {
+      "name": "Hotel Maa",
+      "lat": 27.5947456,
+      "lon": 91.8704875,
+      "kind": "hotel",
+      "ref": "node/6089194688"
+    },
+    {
+      "name": "Tawang Tourist Lodge",
+      "lat": 27.5954978,
+      "lon": 91.870247,
+      "kind": "hotel",
+      "ref": "node/5302924223"
+    },
+    {
+      "name": "Hotel Massang",
+      "lat": 27.5946958,
+      "lon": 91.8718882,
+      "kind": "hotel",
+      "ref": "node/10294852909"
+    },
+    {
+      "name": "Shangrila",
+      "lat": 27.594806,
+      "lon": 91.8719257,
+      "kind": "hotel",
+      "ref": "node/5302087221"
+    }
+  ],
+  "hadimba-temple": [
+    {
+      "name": "Sunflower Hotel",
+      "lat": 32.2420974,
+      "lon": 77.1873217,
+      "kind": "hotel",
+      "ref": "way/1150182517"
+    },
+    {
+      "name": "Jamuna Hotel",
+      "lat": 32.2420653,
+      "lon": 77.1875912,
+      "kind": "hotel",
+      "ref": "node/5692576623"
+    },
+    {
+      "name": "Snow Drop",
+      "lat": 32.2418259,
+      "lon": 77.1878751,
+      "kind": "hotel",
+      "ref": "node/14366768901"
+    },
+    {
+      "name": "Hotel Silmog Garden",
+      "lat": 32.2428895,
+      "lon": 77.1871748,
+      "kind": "hotel",
+      "ref": "node/6944387939"
+    },
+    {
+      "name": "Hotel aroma",
+      "lat": 32.2428994,
+      "lon": 77.1876885,
+      "kind": "hotel",
+      "ref": "node/6715955788"
+    },
+    {
+      "name": "Hitel Chaman",
+      "lat": 32.2416519,
+      "lon": 77.1880596,
+      "kind": "hotel",
+      "ref": "node/5034945221"
+    },
+    {
+      "name": "Lonchenpa bnb",
+      "lat": 32.2414267,
+      "lon": 77.1877256,
+      "kind": "hotel",
+      "ref": "way/1150182516"
+    },
+    {
+      "name": "Kimkaksh",
+      "lat": 32.2433221,
+      "lon": 77.1874895,
+      "kind": "hotel",
+      "ref": "node/2380691310"
+    }
+  ],
+  "masrur-temples": [
+    {
+      "name": "Hotel Abhi Residency",
+      "lat": 32.097743,
+      "lon": 76.2717167,
+      "kind": "hotel",
+      "ref": "node/11363346438"
+    },
+    {
+      "name": "Rooms Avalible",
+      "lat": 32.1008828,
+      "lon": 76.2752749,
+      "kind": "hotel",
+      "ref": "node/10236380209"
+    },
+    {
+      "name": "Ashoka Hotel",
+      "lat": 32.1103518,
+      "lon": 76.2782643,
+      "kind": "hotel",
+      "ref": "node/5613402521"
+    },
+    {
+      "name": "Hotel Grand Raj Kangra",
+      "lat": 32.1110981,
+      "lon": 76.2790304,
+      "kind": "hotel",
+      "ref": "node/5060388531"
+    },
+    {
+      "name": "Hotel Gopal",
+      "lat": 32.1827102,
+      "lon": 76.2194162,
+      "kind": "hotel",
+      "ref": "node/6506193524"
+    },
+    {
+      "name": "Hotel Krishna International",
+      "lat": 32.1180375,
+      "lon": 76.2841581,
+      "kind": "hotel",
+      "ref": "node/11363321435"
+    }
+  ],
+  "tabo-monastery": [
+    {
+      "name": "Tashi Khangsar",
+      "lat": 32.0923641,
+      "lon": 78.3819316,
+      "kind": "hotel",
+      "ref": "node/1931835981"
+    },
+    {
+      "name": "Tiger den",
+      "lat": 32.0934583,
+      "lon": 78.3834399,
+      "kind": "guest house",
+      "ref": "node/5876717585"
+    },
+    {
+      "name": "Monastery Guesthouse",
+      "lat": 32.0936537,
+      "lon": 78.3827949,
+      "kind": "guest house",
+      "ref": "node/1185263460"
+    },
+    {
+      "name": "Maitreya Guest House & Restaurant",
+      "lat": 32.0939358,
+      "lon": 78.3829635,
+      "kind": "guest house",
+      "ref": "node/4356735492"
+    },
+    {
+      "name": "Kesang Homestay Guesthouse",
+      "lat": 32.093704,
+      "lon": 78.3845881,
+      "kind": "guest house",
+      "ref": "node/4303620890"
+    },
+    {
+      "name": "Sonam Home Stay",
+      "lat": 32.0942745,
+      "lon": 78.3828153,
+      "kind": "guest house",
+      "ref": "node/1931835980"
+    },
+    {
+      "name": "Green Tara home stay tabo",
+      "lat": 32.0950134,
+      "lon": 78.3788544,
+      "kind": "hotel",
+      "ref": "node/14013920278"
+    },
+    {
+      "name": "Tow Dhey Himalaya Hotel & Restaurant",
+      "lat": 32.0954816,
+      "lon": 78.3810732,
+      "kind": "guest house",
+      "ref": "node/4355482494"
+    }
+  ],
+  "alchi-monastery": [
+    {
+      "name": "Choter",
+      "lat": 34.2237171,
+      "lon": 77.1680734,
+      "kind": "guest house",
+      "ref": "way/658469309"
+    },
+    {
+      "name": "Samdupling",
+      "lat": 34.222817,
+      "lon": 77.1723039,
+      "kind": "hotel",
+      "ref": "node/2380477658"
+    },
+    {
+      "name": "Potala Guesthouse",
+      "lat": 34.2229508,
+      "lon": 77.1730764,
+      "kind": "guest house",
+      "ref": "node/763528336"
+    },
+    {
+      "name": "Alchi Resort",
+      "lat": 34.2237552,
+      "lon": 77.1726596,
+      "kind": "guest house",
+      "ref": "node/2380477657"
+    },
+    {
+      "name": "Zimskhang Hotel",
+      "lat": 34.2229387,
+      "lon": 77.1738708,
+      "kind": "hotel",
+      "ref": "node/3912531347"
+    },
+    {
+      "name": "Zimskhang Guest House",
+      "lat": 34.2232957,
+      "lon": 77.1736988,
+      "kind": "guest house",
+      "ref": "node/1942465264"
+    },
+    {
+      "name": "Rantakchan Homestay",
+      "lat": 34.2234736,
+      "lon": 77.1744823,
+      "kind": "guest house",
+      "ref": "node/6818853985"
+    },
+    {
+      "name": "Othkhor G.H. 500",
+      "lat": 34.2234042,
+      "lon": 77.1748905,
+      "kind": "guest house",
+      "ref": "node/6389987485"
+    }
+  ],
+  "thiksey-monastery": [
+    {
+      "name": "Chamba Hotel",
+      "lat": 34.0562833,
+      "lon": 77.6672048,
+      "kind": "hotel",
+      "ref": "node/5025003221"
+    },
+    {
+      "name": "The Countryside Villa",
+      "lat": 34.0777549,
+      "lon": 77.6266587,
+      "kind": "hotel",
+      "ref": "node/13961744158"
+    },
+    {
+      "name": "Shey Hostel",
+      "lat": 34.0915741,
+      "lon": 77.607313,
+      "kind": "hostel",
+      "ref": "way/253300372"
+    },
+    {
+      "name": "Mahabodhi Guest House",
+      "lat": 34.1025647,
+      "lon": 77.6115793,
+      "kind": "guest house",
+      "ref": "node/2592468859"
+    },
+    {
+      "name": "Dhamma Laddha Vipassana Meditation Centre Ladakh",
+      "lat": 34.1186156,
+      "lon": 77.62908,
+      "kind": "hostel",
+      "ref": "node/4285870594"
+    },
+    {
+      "name": "Hotel Kartok",
+      "lat": 34.121819,
+      "lon": 77.6225203,
+      "kind": "hotel",
+      "ref": "node/4386658989"
+    },
+    {
+      "name": "LNA Hostel",
+      "lat": 34.1061857,
+      "lon": 77.5974041,
+      "kind": "hostel",
+      "ref": "node/2592452181"
+    },
+    {
+      "name": "Matho Khapula Homestay",
+      "lat": 33.9876087,
+      "lon": 77.6217128,
+      "kind": "guest house",
+      "ref": "node/7284311577"
+    }
+  ],
+  "kedarnath-temple": [
+    {
+      "name": "Agrabhavan",
+      "lat": 30.7349698,
+      "lon": 79.0671751,
+      "kind": "hotel",
+      "ref": "way/226737495"
+    },
+    {
+      "name": "Hotel Bikaner",
+      "lat": 30.735215,
+      "lon": 79.0674275,
+      "kind": "hotel",
+      "ref": "way/226737466"
+    },
+    {
+      "name": "SSS Residency",
+      "lat": 30.7346966,
+      "lon": 79.0671253,
+      "kind": "hotel",
+      "ref": "way/226737485"
+    },
+    {
+      "name": "Marwar House",
+      "lat": 30.734862,
+      "lon": 79.0675561,
+      "kind": "hotel",
+      "ref": "way/226737482"
+    },
+    {
+      "name": "New Agrabhavan",
+      "lat": 30.734889,
+      "lon": 79.0661017,
+      "kind": "hotel",
+      "ref": "way/226738241"
+    },
+    {
+      "name": "Patiyala Punjab Guest House",
+      "lat": 30.7343423,
+      "lon": 79.0670856,
+      "kind": "hotel",
+      "ref": "way/226734231"
+    },
+    {
+      "name": "Purohit Camps",
+      "lat": 30.7356245,
+      "lon": 79.0677921,
+      "kind": "hotel",
+      "ref": "way/1339812789"
+    },
+    {
+      "name": "New Himachal House",
+      "lat": 30.7344301,
+      "lon": 79.0663512,
+      "kind": "hotel",
+      "ref": "way/226737525"
+    }
+  ],
+  "badrinath-temple": [
+    {
+      "name": "GMVN Hotel Devlok",
+      "lat": 30.7438484,
+      "lon": 79.4934267,
+      "kind": "hotel",
+      "ref": "node/4421831590"
+    },
+    {
+      "name": "Paramarth Ashram",
+      "lat": 30.7456879,
+      "lon": 79.4945983,
+      "kind": "hostel",
+      "ref": "way/227070398"
+    },
+    {
+      "name": "Charan Padhuka",
+      "lat": 30.7381933,
+      "lon": 79.4954179,
+      "kind": "hotel",
+      "ref": "node/10001188317"
+    },
+    {
+      "name": "Janki Guest House",
+      "lat": 30.7375377,
+      "lon": 79.4938996,
+      "kind": "guest house",
+      "ref": "node/4421831591"
+    },
+    {
+      "name": "GMVN Tourist Rest House",
+      "lat": 30.7011833,
+      "lon": 79.5928678,
+      "kind": "guest house",
+      "ref": "node/11163224220"
+    },
+    {
+      "name": "Hotel Himalayan Holidays",
+      "lat": 30.7007443,
+      "lon": 79.5928436,
+      "kind": "hotel",
+      "ref": "node/12049302344"
+    },
+    {
+      "name": "Kuber Annex",
+      "lat": 30.7012475,
+      "lon": 79.5937006,
+      "kind": "hotel",
+      "ref": "node/12049285941"
+    }
+  ],
+  "katarmal-sun-temple": [
+    {
+      "name": "Ganga Guest House",
+      "lat": 29.644063,
+      "lon": 79.6630198,
+      "kind": "guest house",
+      "ref": "node/4762330607"
+    },
+    {
+      "name": "Kasar Mountain Light Homestay",
+      "lat": 29.6472016,
+      "lon": 79.663321,
+      "kind": "hotel",
+      "ref": "node/9399437053"
+    },
+    {
+      "name": "MangalMurti Himalayan Homestay",
+      "lat": 29.6474609,
+      "lon": 79.6634175,
+      "kind": "hotel",
+      "ref": "node/9399434539"
+    },
+    {
+      "name": "Manu Home Stay",
+      "lat": 29.6467519,
+      "lon": 79.6643962,
+      "kind": "hotel",
+      "ref": "node/9399384797"
+    },
+    {
+      "name": "Manoj Home Stay",
+      "lat": 29.6469913,
+      "lon": 79.6643511,
+      "kind": "hotel",
+      "ref": "node/9399425261"
+    },
+    {
+      "name": "The Real Place",
+      "lat": 29.6464119,
+      "lon": 79.6647415,
+      "kind": "guest house",
+      "ref": "node/3474642238"
+    },
+    {
+      "name": "Flower home stay",
+      "lat": 29.6461303,
+      "lon": 79.6650963,
+      "kind": "guest house",
+      "ref": "node/4879748750"
+    },
+    {
+      "name": "Mohan's",
+      "lat": 29.6497967,
+      "lon": 79.6643482,
+      "kind": "hotel",
+      "ref": "node/5689617421"
+    }
+  ],
+  "sheikh-chilli-tomb": [
+    {
+      "name": "Hotel D9 Kurukshetra",
+      "lat": 29.9553563,
+      "lon": 76.847212,
+      "kind": "hotel",
+      "ref": "node/10945648768"
+    },
+    {
+      "name": "Parinay Garden",
+      "lat": 29.9530554,
+      "lon": 76.8918745,
+      "kind": "hotel",
+      "ref": "node/6417884414"
+    },
+    {
+      "name": "Sethi Dabha",
+      "lat": 30.0104016,
+      "lon": 76.8870504,
+      "kind": "hotel",
+      "ref": "way/1443723427"
+    },
+    {
+      "name": "Hostel 3",
+      "lat": 29.9606048,
+      "lon": 76.7130756,
+      "kind": "hostel",
+      "ref": "way/1265030380"
+    },
+    {
+      "name": "Hostel 1",
+      "lat": 29.9598389,
+      "lon": 76.7130514,
+      "kind": "hostel",
+      "ref": "relation/17368403"
+    },
+    {
+      "name": "Teacher's Hostel",
+      "lat": 29.9606471,
+      "lon": 76.7124111,
+      "kind": "hostel",
+      "ref": "way/1265030382"
+    },
+    {
+      "name": "Hostel 2",
+      "lat": 29.9598379,
+      "lon": 76.7125025,
+      "kind": "hostel",
+      "ref": "relation/17368396"
+    },
+    {
+      "name": "Hostel 4",
+      "lat": 29.9607973,
+      "lon": 76.7119041,
+      "kind": "hostel",
+      "ref": "way/1266204430"
+    }
+  ],
+  "chandigarh-capitol-complex": [
+    {
+      "name": "Gobind Palace",
+      "lat": 30.768824,
+      "lon": 76.79119,
+      "kind": "hotel",
+      "ref": "node/4787464543"
+    },
+    {
+      "name": "Pride",
+      "lat": 30.7687888,
+      "lon": 76.7910863,
+      "kind": "hotel",
+      "ref": "node/4785019005"
+    },
+    {
+      "name": "Gurmail Singh",
+      "lat": 30.7746822,
+      "lon": 76.7942032,
+      "kind": "guest house",
+      "ref": "node/4367393189"
+    },
+    {
+      "name": "Kurukshetra Hostel Block A",
+      "lat": 30.7642529,
+      "lon": 76.7821957,
+      "kind": "hostel",
+      "ref": "way/155001318"
+    },
+    {
+      "name": "Kurukshetra Hostel Block B",
+      "lat": 30.7645306,
+      "lon": 76.7819964,
+      "kind": "hostel",
+      "ref": "way/155001316"
+    },
+    {
+      "name": "Kurukshetra Hostel Block C",
+      "lat": 30.7642863,
+      "lon": 76.7816477,
+      "kind": "hostel",
+      "ref": "way/155001310"
+    },
+    {
+      "name": "Himalaya Mess and Common Room",
+      "lat": 30.7649467,
+      "lon": 76.7815503,
+      "kind": "hostel",
+      "ref": "way/155001414"
+    },
+    {
+      "name": "Kurukshetra Mess and Common Room",
+      "lat": 30.7644949,
+      "lon": 76.7813124,
+      "kind": "hostel",
+      "ref": "way/155001413"
+    }
+  ],
+  "gobindgarh-fort": [
+    {
+      "name": "WOW Backpackers Hostel",
+      "lat": 31.616459,
+      "lon": 74.8702544,
+      "kind": "hostel",
+      "ref": "node/11422259759"
+    },
+    {
+      "name": "HKJ Residency",
+      "lat": 31.6223705,
+      "lon": 74.8749196,
+      "kind": "hotel",
+      "ref": "node/4226994289"
+    },
+    {
+      "name": "Dashmesh Niwas",
+      "lat": 31.6168826,
+      "lon": 74.8756479,
+      "kind": "hotel",
+      "ref": "node/5481784351"
+    },
+    {
+      "name": "Hotel Grand Hridey",
+      "lat": 31.6313525,
+      "lon": 74.8680302,
+      "kind": "hotel",
+      "ref": "way/1271942665"
+    },
+    {
+      "name": "Arora Guest House",
+      "lat": 31.6215959,
+      "lon": 74.8775714,
+      "kind": "guest house",
+      "ref": "node/12306665303"
+    },
+    {
+      "name": "Blue Eye Backpackers Hostel",
+      "lat": 31.6123872,
+      "lon": 74.8750786,
+      "kind": "hostel",
+      "ref": "node/11810024761"
+    },
+    {
+      "name": "Hotel Royal Villa II",
+      "lat": 31.6299512,
+      "lon": 74.8733127,
+      "kind": "hotel",
+      "ref": "node/11809604388"
+    },
+    {
+      "name": "Roopa International",
+      "lat": 31.6301755,
+      "lon": 74.8734071,
+      "kind": "hotel",
+      "ref": "way/1271733029"
+    }
+  ],
+  "pari-mahal": [
+    {
+      "name": "The Lalit Grand Palace Srinagar",
+      "lat": 34.0802064,
+      "lon": 74.8652634,
+      "kind": "hotel",
+      "ref": "way/172183537"
+    },
+    {
+      "name": "Entrance Lalit Grand Palace",
+      "lat": 34.0803609,
+      "lon": 74.8603995,
+      "kind": "hotel",
+      "ref": "node/9145029963"
+    },
+    {
+      "name": "Vivanta by Taj",
+      "lat": 34.1023074,
+      "lon": 74.88162,
+      "kind": "hotel",
+      "ref": "node/1801629742"
+    },
+    {
+      "name": "Whostels",
+      "lat": 34.103358,
+      "lon": 74.886674,
+      "kind": "hostel",
+      "ref": "node/11455212459"
+    },
+    {
+      "name": "Swiss Hotel",
+      "lat": 34.0867516,
+      "lon": 74.8446929,
+      "kind": "hotel",
+      "ref": "way/1109870147"
+    },
+    {
+      "name": "Kabir",
+      "lat": 34.0870428,
+      "lon": 74.8445189,
+      "kind": "hotel",
+      "ref": "node/2379445998"
+    },
+    {
+      "name": "Madhuban",
+      "lat": 34.0875342,
+      "lon": 74.844467,
+      "kind": "hotel",
+      "ref": "node/2379446001"
+    },
+    {
+      "name": "Rachna",
+      "lat": 34.0874508,
+      "lon": 74.8444364,
+      "kind": "hotel",
+      "ref": "node/2379446012"
+    }
+  ],
+  "avantipur-temples": [
+    {
+      "name": "UGG HOSTEL 15A",
+      "lat": 33.9442962,
+      "lon": 75.0169598,
+      "kind": "hostel",
+      "ref": "way/1436542843"
+    },
+    {
+      "name": "NURSES HOSTEL 17A",
+      "lat": 33.9444959,
+      "lon": 75.0162096,
+      "kind": "hostel",
+      "ref": "way/1436542849"
+    },
+    {
+      "name": "UGB HOSTEL 12A",
+      "lat": 33.9447127,
+      "lon": 75.0155055,
+      "kind": "hostel",
+      "ref": "way/1436542842"
+    },
+    {
+      "name": "UGG HOSTEL 15B",
+      "lat": 33.9446114,
+      "lon": 75.0170926,
+      "kind": "hostel",
+      "ref": "way/1436542844"
+    },
+    {
+      "name": "UGB HOSTEL 12B",
+      "lat": 33.9450308,
+      "lon": 75.0156512,
+      "kind": "hostel",
+      "ref": "way/1436542841"
+    },
+    {
+      "name": "PGG HOSTEL 16A",
+      "lat": 33.9449762,
+      "lon": 75.0172702,
+      "kind": "hostel",
+      "ref": "way/1436542845"
+    },
+    {
+      "name": "PGB HOSTEL 13C",
+      "lat": 33.9454345,
+      "lon": 75.0157933,
+      "kind": "hostel",
+      "ref": "way/1436542840"
+    },
+    {
+      "name": "PGG HOSTEL 16B",
+      "lat": 33.945281,
+      "lon": 75.0173713,
+      "kind": "hostel",
+      "ref": "way/1436542846"
+    },
+    {
+      "name": "The Countryside Resots",
+      "lat": 34.0354638,
+      "lon": 74.8640084,
+      "kind": "hotel",
+      "ref": "node/12068092685"
+    }
+  ],
+  "kamakhya-temple": [
+    {
+      "name": "City Lodge",
+      "lat": 26.1586471,
+      "lon": 91.68467,
+      "kind": "hotel",
+      "ref": "node/11932409961"
+    },
+    {
+      "name": "Baba Loknath Hotel & fast food",
+      "lat": 26.174819,
+      "lon": 91.7312039,
+      "kind": "hotel",
+      "ref": "node/13511655646"
+    },
+    {
+      "name": "Baba Loknath Hotel",
+      "lat": 26.1746302,
+      "lon": 91.7312935,
+      "kind": "hotel",
+      "ref": "node/13511655645"
+    },
+    {
+      "name": "Gaurang Hostel",
+      "lat": 26.1913613,
+      "lon": 91.7008015,
+      "kind": "hostel",
+      "ref": "node/12135370303"
+    },
+    {
+      "name": "Hotel new Castle",
+      "lat": 26.1759344,
+      "lon": 91.7328009,
+      "kind": "hotel",
+      "ref": "node/13511655662"
+    },
+    {
+      "name": "Hotel Eureka grand",
+      "lat": 26.1767975,
+      "lon": 91.734175,
+      "kind": "hotel",
+      "ref": "node/13511655673"
+    },
+    {
+      "name": "Maa hotel",
+      "lat": 26.171887,
+      "lon": 91.7359541,
+      "kind": "hotel",
+      "ref": "node/13516940935"
+    },
+    {
+      "name": "Hotel Shah",
+      "lat": 26.1771854,
+      "lon": 91.7350472,
+      "kind": "hotel",
+      "ref": "node/13511655678"
+    }
+  ],
+  "rang-ghar": [
+    {
+      "name": "hotel picollo",
+      "lat": 26.9834754,
+      "lon": 94.6342744,
+      "kind": "hotel",
+      "ref": "node/4307250790"
+    },
+    {
+      "name": "Shiva Palace",
+      "lat": 26.9845376,
+      "lon": 94.6370273,
+      "kind": "hotel",
+      "ref": "node/13519576301"
+    },
+    {
+      "name": "Assam State Tourist Lodge",
+      "lat": 26.9901529,
+      "lon": 94.6290755,
+      "kind": "hotel",
+      "ref": "node/6533205085"
+    },
+    {
+      "name": "Hotel Aryan",
+      "lat": 26.9868907,
+      "lon": 94.6384558,
+      "kind": "hotel",
+      "ref": "node/6485709285"
+    },
+    {
+      "name": "KAMAKHYA HOMESTAY NAZIRA",
+      "lat": 26.9084071,
+      "lon": 94.7281301,
+      "kind": "guest house",
+      "ref": "node/12852927692"
+    },
+    {
+      "name": "Hotel Sivsagar",
+      "lat": 27.0704182,
+      "lon": 94.6891135,
+      "kind": "hotel",
+      "ref": "node/13511120949"
+    }
+  ],
+  "charaideo-moidams": [
+    {
+      "name": "KAMAKHYA HOMESTAY NAZIRA",
+      "lat": 26.9084071,
+      "lon": 94.7281301,
+      "kind": "guest house",
+      "ref": "node/12852927692"
+    },
+    {
+      "name": "Hotel Sivsagar",
+      "lat": 27.0704182,
+      "lon": 94.6891135,
+      "kind": "hotel",
+      "ref": "node/13511120949"
+    },
+    {
+      "name": "Hotel Aryan",
+      "lat": 26.9868907,
+      "lon": 94.6384558,
+      "kind": "hotel",
+      "ref": "node/6485709285"
+    },
+    {
+      "name": "Shiva Palace",
+      "lat": 26.9845376,
+      "lon": 94.6370273,
+      "kind": "hotel",
+      "ref": "node/13519576301"
+    },
+    {
+      "name": "hotel picollo",
+      "lat": 26.9834754,
+      "lon": 94.6342744,
+      "kind": "hotel",
+      "ref": "node/4307250790"
+    },
+    {
+      "name": "Assam State Tourist Lodge",
+      "lat": 26.9901529,
+      "lon": 94.6290755,
+      "kind": "hotel",
+      "ref": "node/6533205085"
+    },
+    {
+      "name": "Helsa Cottage",
+      "lat": 26.7257116,
+      "lon": 95.0295504,
+      "kind": "hostel",
+      "ref": "node/6488145886"
+    }
+  ],
+  "nartiang-durga-temple": [
+    {
+      "name": "Orchid Inn",
+      "lat": 25.4963763,
+      "lon": 92.1707259,
+      "kind": "hotel",
+      "ref": "node/7016156486"
+    },
+    {
+      "name": "Tyrchi Inn",
+      "lat": 25.4835838,
+      "lon": 92.171444,
+      "kind": "hotel",
+      "ref": "node/7016154790"
+    },
+    {
+      "name": "RD Restwell",
+      "lat": 25.468724,
+      "lon": 92.1828955,
+      "kind": "guest house",
+      "ref": "node/7016157386"
+    },
+    {
+      "name": "Pine Breeze",
+      "lat": 25.4671313,
+      "lon": 92.2467051,
+      "kind": "guest house",
+      "ref": "node/7016301085"
+    },
+    {
+      "name": "Hotel Rajasthan",
+      "lat": 25.4685653,
+      "lon": 92.2788073,
+      "kind": "hotel",
+      "ref": "node/7016324789"
+    },
+    {
+      "name": "New Broadway",
+      "lat": 25.4441672,
+      "lon": 92.1958436,
+      "kind": "hotel",
+      "ref": "node/7016217286"
+    },
+    {
+      "name": "Pinky hotel",
+      "lat": 25.5505985,
+      "lon": 92.064706,
+      "kind": "hotel",
+      "ref": "node/7015867685"
+    }
+  ],
+  "kangla-fort": [
+    {
+      "name": "Avenue hotel",
+      "lat": 24.810865,
+      "lon": 93.9384051,
+      "kind": "hotel",
+      "ref": "node/6440127385"
+    },
+    {
+      "name": "Hotel Nirmala",
+      "lat": 24.8104195,
+      "lon": 93.9363632,
+      "kind": "guest house",
+      "ref": "node/6285705495"
+    },
+    {
+      "name": "Nirmala Hotel",
+      "lat": 24.8104811,
+      "lon": 93.9363993,
+      "kind": "hotel",
+      "ref": "node/6285730485"
+    },
+    {
+      "name": "Sangai Continental",
+      "lat": 24.8108276,
+      "lon": 93.9357555,
+      "kind": "hotel",
+      "ref": "node/6387635536"
+    },
+    {
+      "name": "The Classic Hotel",
+      "lat": 24.8154288,
+      "lon": 93.9427929,
+      "kind": "hotel",
+      "ref": "node/6387635534"
+    },
+    {
+      "name": "Phou-Oi-Bee Hotel",
+      "lat": 24.8148573,
+      "lon": 93.9453799,
+      "kind": "hotel",
+      "ref": "node/6387635535"
+    },
+    {
+      "name": "NORTH EAST HOTEL",
+      "lat": 24.8159773,
+      "lon": 93.9429932,
+      "kind": "hotel",
+      "ref": "node/7097953285"
+    },
+    {
+      "name": "Hotel Imphal",
+      "lat": 24.8160348,
+      "lon": 93.9430481,
+      "kind": "hotel",
+      "ref": "node/6387635533"
+    }
+  ],
+  "ujjayanta-palace": [
+    {
+      "name": "Royal Guest House",
+      "lat": 23.8386505,
+      "lon": 91.2812511,
+      "kind": "hotel",
+      "ref": "node/2681648149"
+    },
+    {
+      "name": "Rajdhani",
+      "lat": 23.8391411,
+      "lon": 91.2852588,
+      "kind": "hotel",
+      "ref": "node/2681636035"
+    },
+    {
+      "name": "Ujjayanta Homestay",
+      "lat": 23.8351568,
+      "lon": 91.2768374,
+      "kind": "guest house",
+      "ref": "node/10307893909"
+    },
+    {
+      "name": "Saurastra Hotel",
+      "lat": 23.8296753,
+      "lon": 91.2806367,
+      "kind": "hotel",
+      "ref": "node/2717336867"
+    },
+    {
+      "name": "Hotel City Centre",
+      "lat": 23.8299337,
+      "lon": 91.2796021,
+      "kind": "hotel",
+      "ref": "node/2715917537"
+    },
+    {
+      "name": "Executive Inn",
+      "lat": 23.8301437,
+      "lon": 91.278364,
+      "kind": "hotel",
+      "ref": "node/2718701517"
+    },
+    {
+      "name": "Hotel Welcome Palace",
+      "lat": 23.8295439,
+      "lon": 91.2797115,
+      "kind": "hotel",
+      "ref": "node/2715918131"
+    },
+    {
+      "name": "Hotel Rajmahal",
+      "lat": 23.8291659,
+      "lon": 91.2806816,
+      "kind": "hotel",
+      "ref": "node/2720497510"
+    }
+  ],
+  "neermahal": [
+    {
+      "name": "Sagar Mahal Tourist Lodge",
+      "lat": 23.4959451,
+      "lon": 91.3213724,
+      "kind": "hotel",
+      "ref": "relation/9997002"
+    },
+    {
+      "name": "Comilla Circuit House",
+      "lat": 23.4657368,
+      "lon": 91.1832108,
+      "kind": "guest house",
+      "ref": "way/441123531"
+    },
+    {
+      "name": "College hostel",
+      "lat": 23.4507584,
+      "lon": 91.1856768,
+      "kind": "hostel",
+      "ref": "node/5216302081"
+    },
+    {
+      "name": "Hotel Diana",
+      "lat": 23.4611165,
+      "lon": 91.1801135,
+      "kind": "hotel",
+      "ref": "node/6120564517"
+    }
+  ],
+  "kachari-ruins-dimapur": [
+    {
+      "name": "Saramati Hotel",
+      "lat": 25.9054982,
+      "lon": 93.7381439,
+      "kind": "hotel",
+      "ref": "node/2550840105"
+    },
+    {
+      "name": "Walisa Joylong Guest House",
+      "lat": 25.899927,
+      "lon": 93.7356711,
+      "kind": "guest house",
+      "ref": "node/6284230286"
+    },
+    {
+      "name": "Cedar Hotel",
+      "lat": 25.9065562,
+      "lon": 93.7328248,
+      "kind": "hotel",
+      "ref": "node/6875855385"
+    },
+    {
+      "name": "SPOT ON 49590 Hotel Rihno",
+      "lat": 25.9063486,
+      "lon": 93.7316207,
+      "kind": "hotel",
+      "ref": "node/6875849885"
+    },
+    {
+      "name": "Hotel Acacia",
+      "lat": 25.9068233,
+      "lon": 93.7309742,
+      "kind": "hotel",
+      "ref": "node/6875851285"
+    },
+    {
+      "name": "Grand Lotus Hotel, Dimapur",
+      "lat": 25.9097721,
+      "lon": 93.7273322,
+      "kind": "hotel",
+      "ref": "node/11795618871"
+    },
+    {
+      "name": "Hotel Europa Inn",
+      "lat": 25.9118098,
+      "lon": 93.7281935,
+      "kind": "hotel",
+      "ref": "node/6855110385"
+    },
+    {
+      "name": "Hote Senti",
+      "lat": 25.9135606,
+      "lon": 93.7289326,
+      "kind": "hotel",
+      "ref": "node/7371232737"
+    }
+  ],
+  "pemayangtse-monastery": [
+    {
+      "name": "Elgin Mount Pandim",
+      "lat": 27.3054014,
+      "lon": 88.248153,
+      "kind": "hotel",
+      "ref": "way/413020054"
+    },
+    {
+      "name": "Hotel De Regency",
+      "lat": 27.3015644,
+      "lon": 88.2376177,
+      "kind": "hotel",
+      "ref": "node/5242697243"
+    },
+    {
+      "name": "Hotel Kabur",
+      "lat": 27.3012006,
+      "lon": 88.2374584,
+      "kind": "hotel",
+      "ref": "node/4544266489"
+    },
+    {
+      "name": "Paksam homestay",
+      "lat": 27.3008594,
+      "lon": 88.2375303,
+      "kind": "hostel",
+      "ref": "node/6907462185"
+    },
+    {
+      "name": "Pakasm home stay",
+      "lat": 27.301045,
+      "lon": 88.2373822,
+      "kind": "guest house",
+      "ref": "node/6796341985"
+    },
+    {
+      "name": "Cyber Cafe",
+      "lat": 27.3012639,
+      "lon": 88.2372745,
+      "kind": "guest house",
+      "ref": "node/2208739480"
+    },
+    {
+      "name": "Alpine Hotel",
+      "lat": 27.3011809,
+      "lon": 88.2369764,
+      "kind": "hotel",
+      "ref": "node/5242700261"
+    },
+    {
+      "name": "Hotel Green Valley",
+      "lat": 27.3010108,
+      "lon": 88.2365513,
+      "kind": "hotel",
+      "ref": "node/9726221617"
+    }
+  ],
+  "rabdentse-ruins": [
+    {
+      "name": "Elgin Mount Pandim",
+      "lat": 27.3054014,
+      "lon": 88.248153,
+      "kind": "hotel",
+      "ref": "way/413020054"
+    },
+    {
+      "name": "Hotel De Regency",
+      "lat": 27.3015644,
+      "lon": 88.2376177,
+      "kind": "hotel",
+      "ref": "node/5242697243"
+    },
+    {
+      "name": "Paksam homestay",
+      "lat": 27.3008594,
+      "lon": 88.2375303,
+      "kind": "hostel",
+      "ref": "node/6907462185"
+    },
+    {
+      "name": "Hotel Kabur",
+      "lat": 27.3012006,
+      "lon": 88.2374584,
+      "kind": "hotel",
+      "ref": "node/4544266489"
+    },
+    {
+      "name": "Pakasm home stay",
+      "lat": 27.301045,
+      "lon": 88.2373822,
+      "kind": "guest house",
+      "ref": "node/6796341985"
+    },
+    {
+      "name": "Cyber Cafe",
+      "lat": 27.3012639,
+      "lon": 88.2372745,
+      "kind": "guest house",
+      "ref": "node/2208739480"
+    },
+    {
+      "name": "Alpine Hotel",
+      "lat": 27.3011809,
+      "lon": 88.2369764,
+      "kind": "hotel",
+      "ref": "node/5242700261"
+    },
+    {
+      "name": "Hotel Green Valley",
+      "lat": 27.3010108,
+      "lon": 88.2365513,
+      "kind": "hotel",
+      "ref": "node/9726221617"
+    }
+  ],
+  "malinithan": [
+    {
+      "name": "Hotel Vishal",
+      "lat": 27.4847523,
+      "lon": 94.9029154,
+      "kind": "hotel",
+      "ref": "node/3464362253"
+    },
+    {
+      "name": "Guru Prasad Das Chatra NIvas",
+      "lat": 27.4522981,
+      "lon": 94.8930505,
+      "kind": "hostel",
+      "ref": "way/1370897153"
+    },
+    {
+      "name": "Lummer Dai Chatra NIvas",
+      "lat": 27.4515606,
+      "lon": 94.8932928,
+      "kind": "hostel",
+      "ref": "way/1370897152"
+    },
+    {
+      "name": "SFS Hostel",
+      "lat": 27.7642597,
+      "lon": 95.00703,
+      "kind": "hostel",
+      "ref": "node/3547340612"
+    },
+    {
+      "name": "Urban Hotel",
+      "lat": 27.9805666,
+      "lon": 94.6886074,
+      "kind": "hotel",
+      "ref": "node/6917482785"
+    },
+    {
+      "name": "Bam Hotel",
+      "lat": 27.9824378,
+      "lon": 94.6898476,
+      "kind": "hotel",
+      "ref": "node/6917456585"
+    },
+    {
+      "name": "El Dorado Seda",
+      "lat": 27.4547055,
+      "lon": 95.0049455,
+      "kind": "hotel",
+      "ref": "way/1225872703"
+    },
+    {
+      "name": "Circuit House Arunachal",
+      "lat": 27.4698586,
+      "lon": 95.0178375,
+      "kind": "guest house",
+      "ref": "way/162053379"
+    }
+  ],
+  "sibuta-lung": [
+    {
+      "name": "HA Guest House",
+      "lat": 23.7132267,
+      "lon": 92.7307516,
+      "kind": "hotel",
+      "ref": "node/14508551501"
+    }
+  ],
+  "bhoramdeo-temple": [
+    {
+      "name": "Bhoramdeo Jungle Retreat",
+      "lat": 22.1134472,
+      "lon": 81.150234,
+      "kind": "hotel",
+      "ref": "way/433472034"
+    }
+  ],
+  "lakshmana-temple-sirpur": [
+    {
+      "name": "Raj",
+      "lat": 21.6284233,
+      "lon": 82.1809217,
+      "kind": "hotel",
+      "ref": "node/13417083837"
+    },
+    {
+      "name": "RIT Boys hostel",
+      "lat": 21.2261773,
+      "lon": 81.8055778,
+      "kind": "hostel",
+      "ref": "node/7810984522"
+    },
+    {
+      "name": "Pacific",
+      "lat": 21.1696333,
+      "lon": 81.8234058,
+      "kind": "hostel",
+      "ref": "way/1387056204"
+    },
+    {
+      "name": "Brahmaputra",
+      "lat": 21.1663742,
+      "lon": 81.8237429,
+      "kind": "hostel",
+      "ref": "way/1387056205"
+    },
+    {
+      "name": "Everest",
+      "lat": 21.1679419,
+      "lon": 81.8201188,
+      "kind": "hostel",
+      "ref": "way/1387056206"
+    },
+    {
+      "name": "Hotel Babylon International",
+      "lat": 21.23615,
+      "lon": 81.6817416,
+      "kind": "hotel",
+      "ref": "node/1796351662"
+    },
+    {
+      "name": "Govt Boys Hostel Dharsiva",
+      "lat": 21.4106642,
+      "lon": 81.6675252,
+      "kind": "hostel",
+      "ref": "node/13685255827"
+    }
+  ],
+  "maluti-temples": [
+    {
+      "name": "New Parichay",
+      "lat": 24.1171548,
+      "lon": 87.7970043,
+      "kind": "hotel",
+      "ref": "node/12716686116"
+    }
+  ],
+  "jagannath-temple-ranchi": [
+    {
+      "name": "Mukesh House Ranchi",
+      "lat": 23.3249483,
+      "lon": 85.2955704,
+      "kind": "guest house",
+      "ref": "node/4726986289"
+    },
+    {
+      "name": "Boys hostel 2",
+      "lat": 23.2962785,
+      "lon": 85.2940509,
+      "kind": "hostel",
+      "ref": "way/1160653749"
+    },
+    {
+      "name": "Girls Hostel",
+      "lat": 23.2961981,
+      "lon": 85.2943494,
+      "kind": "hostel",
+      "ref": "way/1160653752"
+    },
+    {
+      "name": "boys hostel 1",
+      "lat": 23.2958474,
+      "lon": 85.2939969,
+      "kind": "hostel",
+      "ref": "way/1160653750"
+    },
+    {
+      "name": "Faculty Building",
+      "lat": 23.2958887,
+      "lon": 85.2944445,
+      "kind": "hostel",
+      "ref": "way/1160653751"
+    },
+    {
+      "name": "Hotel Park Inn",
+      "lat": 23.3228706,
+      "lon": 85.3072721,
+      "kind": "hotel",
+      "ref": "node/4254524512"
+    },
+    {
+      "name": "The Raso",
+      "lat": 23.3218293,
+      "lon": 85.3091286,
+      "kind": "hotel",
+      "ref": "node/4254519523"
+    },
+    {
+      "name": "Fab Hotel Crown Plaza",
+      "lat": 23.3270593,
+      "lon": 85.3127691,
+      "kind": "motel",
+      "ref": "node/13147710730"
+    }
+  ],
+  "sher-shah-suri-tomb": [
+    {
+      "name": "Hotel Mahesh",
+      "lat": 24.954099,
+      "lon": 84.0016575,
+      "kind": "hotel",
+      "ref": "node/14392105626"
+    },
+    {
+      "name": "Hotel Sher Shah Bihar",
+      "lat": 24.9519342,
+      "lon": 83.9923348,
+      "kind": "hotel",
+      "ref": "node/7728619523"
+    }
+  ],
+  "hazarduari-palace": [
+    {
+      "name": "Hotel Green View",
+      "lat": 24.0985981,
+      "lon": 88.2569893,
+      "kind": "hotel",
+      "ref": "node/13681170901"
+    },
+    {
+      "name": "GCETTB Student Hostel",
+      "lat": 24.0971948,
+      "lon": 88.2625997,
+      "kind": "hostel",
+      "ref": "node/13112570104"
+    },
+    {
+      "name": "HOTEL THE FAME",
+      "lat": 24.0927376,
+      "lon": 88.2632713,
+      "kind": "hotel",
+      "ref": "way/839900528"
+    },
+    {
+      "name": "SInha Mess",
+      "lat": 24.0852552,
+      "lon": 88.2461021,
+      "kind": "hostel",
+      "ref": "node/12176862827"
+    },
+    {
+      "name": "NEW KUMAR HOSTEL",
+      "lat": 24.0855726,
+      "lon": 88.2419776,
+      "kind": "hostel",
+      "ref": "way/843177410"
+    },
+    {
+      "name": "MAIN HOSTEL",
+      "lat": 24.0851621,
+      "lon": 88.2430161,
+      "kind": "hostel",
+      "ref": "way/843177413"
+    },
+    {
+      "name": "Maa Laxmi Bhawan",
+      "lat": 24.064903,
+      "lon": 88.3264431,
+      "kind": "guest house",
+      "ref": "node/14407160100"
+    }
+  ],
+  "unakoti-reliefs": [
+    {
+      "name": "Sri Krishna Hotel",
+      "lat": 24.31855,
+      "lon": 91.9984348,
+      "kind": "guest house",
+      "ref": "node/3701336712"
+    },
+    {
+      "name": "HEED BD Guest House",
+      "lat": 24.337482,
+      "lon": 91.824223,
+      "kind": "guest house",
+      "ref": "node/13056702301"
+    },
+    {
+      "name": "Grand Sultan Tea Resort & Golf",
+      "lat": 24.3017641,
+      "lon": 91.7649495,
+      "kind": "hotel",
+      "ref": "way/1316090512"
+    },
+    {
+      "name": "gr",
+      "lat": 24.3017272,
+      "lon": 91.7643379,
+      "kind": "hotel",
+      "ref": "way/1315927827"
+    },
+    {
+      "name": "Bangladesh Tea Board Resort",
+      "lat": 24.3018563,
+      "lon": 91.760325,
+      "kind": "guest house",
+      "ref": "way/34582634"
+    },
+    {
+      "name": "Sreemangal Tea Resort and Museum",
+      "lat": 24.3018981,
+      "lon": 91.7600707,
+      "kind": "hotel",
+      "ref": "node/12180245723"
+    },
+    {
+      "name": "Tea Research Institute Guest House",
+      "lat": 24.2953338,
+      "lon": 91.7472246,
+      "kind": "guest house",
+      "ref": "node/392553072"
+    },
+    {
+      "name": "Tea Research Institute guest house Sreemongal",
+      "lat": 24.2953722,
+      "lon": 91.7472014,
+      "kind": "guest house",
+      "ref": "way/28954558"
+    }
+  ],
+  "mukteshwar-temple-bhubaneswar": [
+    {
+      "name": "Kedar Gouri Resort",
+      "lat": 20.2414039,
+      "lon": 85.8414111,
+      "kind": "hotel",
+      "ref": "way/1377168362"
+    },
+    {
+      "name": "Nest Guest House",
+      "lat": 20.2410534,
+      "lon": 85.8371936,
+      "kind": "guest house",
+      "ref": "node/11700012569"
+    },
+    {
+      "name": "Home like Guesthouse",
+      "lat": 20.246333,
+      "lon": 85.8417853,
+      "kind": "guest house",
+      "ref": "node/5827021285"
+    },
+    {
+      "name": "Hotel Kalinga Ashoke",
+      "lat": 20.2572971,
+      "lon": 85.8399886,
+      "kind": "hotel",
+      "ref": "node/1051669472"
+    },
+    {
+      "name": "Airport Park Villa",
+      "lat": 20.2464521,
+      "lon": 85.8247923,
+      "kind": "hotel",
+      "ref": "node/5827977985"
+    },
+    {
+      "name": "Rajmahal",
+      "lat": 20.2610521,
+      "lon": 85.8366324,
+      "kind": "hotel",
+      "ref": "node/2473093418"
+    },
+    {
+      "name": "Maa Bhagabati Lodge",
+      "lat": 20.2619036,
+      "lon": 85.8372921,
+      "kind": "hotel",
+      "ref": "node/11311562522"
+    },
+    {
+      "name": "Sree Chakra Residency Hotel",
+      "lat": 20.2626668,
+      "lon": 85.8377907,
+      "kind": "hotel",
+      "ref": "node/11311562528"
+    }
+  ],
+  "bhojeshwar-temple": [
+    {
+      "name": "Hotel Shiv Vilas ",
+      "lat": 23.1040994,
+      "lon": 77.5117783,
+      "kind": "hotel",
+      "ref": "node/4922627875"
+    },
+    {
+      "name": "Hotel New Arcadia",
+      "lat": 23.1362619,
+      "lon": 77.4902178,
+      "kind": "hotel",
+      "ref": "node/11373301389"
+    },
+    {
+      "name": "Amer Greens ",
+      "lat": 23.1380859,
+      "lon": 77.4880018,
+      "kind": "hotel",
+      "ref": "node/4922637614"
+    }
+  ],
+  "datia-palace": [
+    {
+      "name": "Ratan Mahal",
+      "lat": 25.6631133,
+      "lon": 78.4608002,
+      "kind": "hotel",
+      "ref": "node/13267412587"
+    },
+    {
+      "name": "Hotel Forbew",
+      "lat": 25.64386,
+      "lon": 78.4533888,
+      "kind": "hotel",
+      "ref": "node/4701545291"
+    }
+  ],
+  "dashavatara-temple-deogarh": [
+    {
+      "name": "Government Guest House",
+      "lat": 24.7111209,
+      "lon": 78.1409079,
+      "kind": "guest house",
+      "ref": "way/655715742"
+    },
+    {
+      "name": "Aryan Inn",
+      "lat": 24.7245017,
+      "lon": 78.429384,
+      "kind": "hotel",
+      "ref": "node/12596310732"
+    },
+    {
+      "name": "Rajmahal Place & Restaurant",
+      "lat": 24.2038188,
+      "lon": 78.249486,
+      "kind": "motel",
+      "ref": "node/12172061683"
+    },
+    {
+      "name": "Hotel New Girraj Grand Palace",
+      "lat": 24.1883944,
+      "lon": 78.2069215,
+      "kind": "motel",
+      "ref": "node/12171258626"
+    },
+    {
+      "name": "Hotel Vandana Paiace",
+      "lat": 24.1859956,
+      "lon": 78.205623,
+      "kind": "motel",
+      "ref": "node/12161935297"
+    },
+    {
+      "name": "Hotel Avadh Shree",
+      "lat": 24.1854272,
+      "lon": 78.2057869,
+      "kind": "motel",
+      "ref": "node/12161926432"
+    },
+    {
+      "name": "Spot On  63237 Shri Siddhi Vinayak Hotel",
+      "lat": 24.184143,
+      "lon": 78.2054927,
+      "kind": "motel",
+      "ref": "node/12161789764"
+    },
+    {
+      "name": "Taaran Taran DharamShala",
+      "lat": 24.1839022,
+      "lon": 78.2047827,
+      "kind": "motel",
+      "ref": "node/12161797609"
+    }
+  ],
+  "adalaj-stepwell": [
+    {
+      "name": "Stop N Stay",
+      "lat": 23.1800454,
+      "lon": 72.5741461,
+      "kind": "motel",
+      "ref": "node/4380552812"
+    },
+    {
+      "name": "Amba Suites Hotel & Conventions",
+      "lat": 23.1872784,
+      "lon": 72.5740038,
+      "kind": "hotel",
+      "ref": "node/8152270627"
+    },
+    {
+      "name": "Girls' Hostel 3",
+      "lat": 23.2010014,
+      "lon": 72.5833657,
+      "kind": "hostel",
+      "ref": "way/997945835"
+    },
+    {
+      "name": "Girls' Hostel 2",
+      "lat": 23.2011508,
+      "lon": 72.583139,
+      "kind": "hostel",
+      "ref": "way/997945837"
+    },
+    {
+      "name": "Girls' Hostel 1",
+      "lat": 23.2012267,
+      "lon": 72.5834454,
+      "kind": "hostel",
+      "ref": "way/997945836"
+    },
+    {
+      "name": "Faculty Hostel 1",
+      "lat": 23.2016846,
+      "lon": 72.5833123,
+      "kind": "hostel",
+      "ref": "way/997945838"
+    },
+    {
+      "name": "Faculty Hostel 3",
+      "lat": 23.2016962,
+      "lon": 72.5835284,
+      "kind": "hostel",
+      "ref": "way/997945840"
+    },
+    {
+      "name": "Faculty Hostel 2",
+      "lat": 23.2019893,
+      "lon": 72.5834405,
+      "kind": "hostel",
+      "ref": "way/997945839"
+    }
+  ],
+  "lothal": [
+    {
+      "name": "Hotel Sahyog",
+      "lat": 22.6438487,
+      "lon": 72.2062332,
+      "kind": "hotel",
+      "ref": "node/4456590194"
+    }
+  ],
+  "raigad-fort": [
+    {
+      "name": "Sagar Hotel",
+      "lat": 18.0846903,
+      "lon": 73.4641627,
+      "kind": "hotel",
+      "ref": "node/342121311"
+    },
+    {
+      "name": "Visava Hotel & Lodge",
+      "lat": 18.153811,
+      "lon": 73.2925701,
+      "kind": "hotel",
+      "ref": "node/7430809216"
+    },
+    {
+      "name": "Ekaant- The Retreat Hotel",
+      "lat": 18.3963434,
+      "lon": 73.5081601,
+      "kind": "hotel",
+      "ref": "node/3429624980"
+    },
+    {
+      "name": "The Dasvino Town and Country Club",
+      "lat": 18.4040837,
+      "lon": 73.5025173,
+      "kind": "hotel",
+      "ref": "way/336020600"
+    },
+    {
+      "name": "Fortune Select Dasve",
+      "lat": 18.4088876,
+      "lon": 73.5068576,
+      "kind": "hotel",
+      "ref": "way/335877504"
+    },
+    {
+      "name": "Mecure Hotel",
+      "lat": 18.4101698,
+      "lon": 73.5090535,
+      "kind": "hotel",
+      "ref": "way/335876657"
+    },
+    {
+      "name": "Atmantan Wellness Centre",
+      "lat": 18.4769705,
+      "lon": 73.4902937,
+      "kind": "hotel",
+      "ref": "node/4876109546"
+    }
+  ],
+  "daulatabad-fort": [
+    {
+      "name": "Nisarg",
+      "lat": 19.9910249,
+      "lon": 75.1972811,
+      "kind": "guest house",
+      "ref": "node/14089349477"
+    },
+    {
+      "name": "Annapurna",
+      "lat": 19.9958577,
+      "lon": 75.1935661,
+      "kind": "guest house",
+      "ref": "node/4849889628"
+    },
+    {
+      "name": "Meadows Resort",
+      "lat": 19.897918,
+      "lon": 75.2650431,
+      "kind": "hotel",
+      "ref": "way/307412614"
+    },
+    {
+      "name": "Hotel Kailas",
+      "lat": 20.0236681,
+      "lon": 75.1746434,
+      "kind": "hotel",
+      "ref": "node/926897885"
+    },
+    {
+      "name": "Abhishek Lodge",
+      "lat": 20.0248165,
+      "lon": 75.1634013,
+      "kind": "guest house",
+      "ref": "node/2525018222"
+    },
+    {
+      "name": "Shree Darshan Lodge",
+      "lat": 20.025318,
+      "lon": 75.1637071,
+      "kind": "guest house",
+      "ref": "node/2525017228"
+    },
+    {
+      "name": "SHRI  CHHATRAPATI SHIVAJI MAHARAJ HOSTEL NO 1 BOYS HOSTEL PhD STUDENTS",
+      "lat": 19.9009378,
+      "lon": 75.3105332,
+      "kind": "hostel",
+      "ref": "way/1247201205"
+    },
+    {
+      "name": "Shaheed bhagat singh hostel",
+      "lat": 19.8965543,
+      "lon": 75.3091315,
+      "kind": "hostel",
+      "ref": "node/3125460160"
+    }
+  ],
+  "sindhudurg-fort": [
+    {
+      "name": "Hotel Rajshreya",
+      "lat": 16.05377,
+      "lon": 73.4669499,
+      "kind": "hotel",
+      "ref": "node/342119830"
+    },
+    {
+      "name": "Anjali Lodge",
+      "lat": 16.0596613,
+      "lon": 73.4598135,
+      "kind": "hotel",
+      "ref": "node/13566130901"
+    },
+    {
+      "name": "Hotel Swastik Palace",
+      "lat": 16.05789,
+      "lon": 73.4697,
+      "kind": "hotel",
+      "ref": "node/342119821"
+    },
+    {
+      "name": "Hotel Silver Sand",
+      "lat": 16.0630258,
+      "lon": 73.4617926,
+      "kind": "hotel",
+      "ref": "node/342119812"
+    },
+    {
+      "name": "Dr. Birmole Farm Stay",
+      "lat": 16.0698393,
+      "lon": 73.4917537,
+      "kind": "guest house",
+      "ref": "node/13107166701"
+    },
+    {
+      "name": "Sagar Darshan Resort",
+      "lat": 15.9754901,
+      "lon": 73.4985399,
+      "kind": "hotel",
+      "ref": "node/342119795"
+    },
+    {
+      "name": "Bhau Samant Resort",
+      "lat": 15.9590101,
+      "lon": 73.5054769,
+      "kind": "hotel",
+      "ref": "node/342119787"
+    }
+  ],
+  "gingee-fort": [
+    {
+      "name": "A.N.A Lodge",
+      "lat": 12.2534899,
+      "lon": 79.4127874,
+      "kind": "hotel",
+      "ref": "node/2154074900"
+    },
+    {
+      "name": "VR Residency",
+      "lat": 12.2559022,
+      "lon": 79.4176925,
+      "kind": "hotel",
+      "ref": "way/1467957268"
+    },
+    {
+      "name": "Devi Lodge",
+      "lat": 12.2522434,
+      "lon": 79.4230072,
+      "kind": "hotel",
+      "ref": "node/2660632728"
+    }
+  ],
+  "bekal-fort": [
+    {
+      "name": "Bekal Fort Inn",
+      "lat": 12.391918,
+      "lon": 75.0409665,
+      "kind": "hotel",
+      "ref": "node/9589899593"
+    },
+    {
+      "name": "Taj Gateway",
+      "lat": 12.4073747,
+      "lon": 75.0316658,
+      "kind": "hotel",
+      "ref": "way/1435652233"
+    },
+    {
+      "name": "thwayyiba",
+      "lat": 12.3961929,
+      "lon": 75.0488092,
+      "kind": "hotel",
+      "ref": "node/9785864084"
+    },
+    {
+      "name": "kerala bhavan",
+      "lat": 12.4066863,
+      "lon": 75.0440713,
+      "kind": "hotel",
+      "ref": "way/1065107050"
+    },
+    {
+      "name": "relax cafe",
+      "lat": 12.3822445,
+      "lon": 75.0496945,
+      "kind": "hotel",
+      "ref": "node/9785884763"
+    },
+    {
+      "name": "cardiff cafe",
+      "lat": 12.4075327,
+      "lon": 75.0455404,
+      "kind": "hotel",
+      "ref": "way/1065102526"
+    },
+    {
+      "name": "anitha",
+      "lat": 12.3807806,
+      "lon": 75.0501844,
+      "kind": "hotel",
+      "ref": "node/9785871138"
+    },
+    {
+      "name": "casbah",
+      "lat": 12.3806141,
+      "lon": 75.0506558,
+      "kind": "hotel",
+      "ref": "node/9785871141"
+    }
+  ],
+  "undavalli-caves": [
+    {
+      "name": "Hotel Riverview",
+      "lat": 16.5218973,
+      "lon": 80.5973719,
+      "kind": "hotel",
+      "ref": "node/11652965036"
+    },
+    {
+      "name": "Sri Rama Deluxe Dormitory(lodge)",
+      "lat": 16.508906,
+      "lon": 80.6152703,
+      "kind": "motel",
+      "ref": "node/12596390238"
+    },
+    {
+      "name": "Social Welfare Girls Government Hostel",
+      "lat": 16.5279865,
+      "lon": 80.5978758,
+      "kind": "hostel",
+      "ref": "node/11900221132"
+    },
+    {
+      "name": "Baba chicken center",
+      "lat": 16.4803292,
+      "lon": 80.6157393,
+      "kind": "hotel",
+      "ref": "node/6183031085"
+    },
+    {
+      "name": "Amma hotel",
+      "lat": 16.5167426,
+      "lon": 80.613972,
+      "kind": "hotel",
+      "ref": "node/12690515037"
+    },
+    {
+      "name": "hotel manorama",
+      "lat": 16.5111796,
+      "lon": 80.618234,
+      "kind": "hotel",
+      "ref": "node/12597615065"
+    }
+  ],
+  "thousand-pillar-temple": [
+    {
+      "name": "OYO radhika",
+      "lat": 18.0063651,
+      "lon": 79.5714592,
+      "kind": "hotel",
+      "ref": "node/9909300284"
+    },
+    {
+      "name": "New Amaravathi Hotel",
+      "lat": 18.007019,
+      "lon": 79.5709674,
+      "kind": "hotel",
+      "ref": "node/7246438321"
+    },
+    {
+      "name": "OYO Ramya Inn",
+      "lat": 18.0082492,
+      "lon": 79.5685743,
+      "kind": "hotel",
+      "ref": "node/11082927645"
+    },
+    {
+      "name": "shreya hotel",
+      "lat": 18.0050966,
+      "lon": 79.5670603,
+      "kind": "hotel",
+      "ref": "way/409541696"
+    },
+    {
+      "name": "Himalaya Hotel",
+      "lat": 18.0022,
+      "lon": 79.566734,
+      "kind": "hotel",
+      "ref": "node/7244143543"
+    },
+    {
+      "name": "Sri Vaarahi Hotel",
+      "lat": 18.0103289,
+      "lon": 79.5696931,
+      "kind": "hotel",
+      "ref": "node/13094596360"
+    },
+    {
+      "name": "Ashoka Hotel",
+      "lat": 18.0079682,
+      "lon": 79.5672202,
+      "kind": "hotel",
+      "ref": "node/1339844087"
+    },
+    {
+      "name": "Hotel Sailani Baba",
+      "lat": 18.0023732,
+      "lon": 79.5661076,
+      "kind": "hotel",
+      "ref": "node/7244143541"
+    }
+  ],
+  "se-cathedral-goa": [
+    {
+      "name": "Navdurga",
+      "lat": 15.5009782,
+      "lon": 73.913528,
+      "kind": "hotel",
+      "ref": "node/4508704591"
+    },
+    {
+      "name": "Hotel Shubham",
+      "lat": 15.501234,
+      "lon": 73.9143187,
+      "kind": "hotel",
+      "ref": "node/13833373887"
+    },
+    {
+      "name": "Old Goa Residency",
+      "lat": 15.5000931,
+      "lon": 73.9143507,
+      "kind": "guest house",
+      "ref": "node/11055333864"
+    },
+    {
+      "name": "The Postcard Velha",
+      "lat": 15.501886,
+      "lon": 73.9200653,
+      "kind": "hotel",
+      "ref": "node/13091671818"
+    },
+    {
+      "name": "Miros Hotels",
+      "lat": 15.4921294,
+      "lon": 73.9098465,
+      "kind": "hotel",
+      "ref": "way/1448264052"
+    },
+    {
+      "name": "Gomes Pousada Guest House",
+      "lat": 15.491692,
+      "lon": 73.909363,
+      "kind": "guest house",
+      "ref": "node/4296331296"
+    },
+    {
+      "name": "D'souza Lakeview Villa",
+      "lat": 15.4959742,
+      "lon": 73.9263532,
+      "kind": "guest house",
+      "ref": "node/5789673763"
+    },
+    {
+      "name": "Wilsha",
+      "lat": 15.4855267,
+      "lon": 73.9232199,
+      "kind": "hotel",
+      "ref": "node/4284131589"
+    }
+  ],
+  "junagarh-fort": [
+    {
+      "name": "Partap Mahal",
+      "lat": 28.0217154,
+      "lon": 73.3156735,
+      "kind": "hotel",
+      "ref": "way/1317043292"
+    },
+    {
+      "name": "Ford View Guesthouse",
+      "lat": 28.02601,
+      "lon": 73.3207153,
+      "kind": "guest house",
+      "ref": "node/5205519473"
+    },
+    {
+      "name": "The Crown Hostel (real address)",
+      "lat": 28.026264,
+      "lon": 73.3210314,
+      "kind": "guest house",
+      "ref": "node/6796537985"
+    },
+    {
+      "name": "Vinayak Guest House",
+      "lat": 28.02787,
+      "lon": 73.3177486,
+      "kind": "guest house",
+      "ref": "node/4396336392"
+    },
+    {
+      "name": "Raj Vilas Palace",
+      "lat": 28.01931,
+      "lon": 73.3259277,
+      "kind": "hotel",
+      "ref": "node/5076519944"
+    },
+    {
+      "name": "Jaswant Bhawan",
+      "lat": 28.0158418,
+      "lon": 73.3166893,
+      "kind": "hotel",
+      "ref": "node/13403904201"
+    },
+    {
+      "name": "Lalji",
+      "lat": 28.0156515,
+      "lon": 73.3128242,
+      "kind": "hotel",
+      "ref": "node/12382618504"
+    },
+    {
+      "name": "Swagatam",
+      "lat": 28.0155019,
+      "lon": 73.3130005,
+      "kind": "hotel",
+      "ref": "node/12382618405"
+    }
+  ],
+  "gagron-fort": [
+    {
+      "name": "Dak Banglow",
+      "lat": 24.5771641,
+      "lon": 76.1548527,
+      "kind": "guest house",
+      "ref": "way/442137930"
+    }
+  ],
+  "diu-fort": [
+    {
+      "name": "The Fort House, Diu",
+      "lat": 20.715437,
+      "lon": 70.9937679,
+      "kind": "hotel",
+      "ref": "way/1396202774"
+    },
+    {
+      "name": "New Manek Guesthouse",
+      "lat": 20.7173972,
+      "lon": 70.9909633,
+      "kind": "guest house",
+      "ref": "node/2558169872"
+    },
+    {
+      "name": "Sao Tome Retiro",
+      "lat": 20.7154916,
+      "lon": 70.9891083,
+      "kind": "guest house",
+      "ref": "node/3296362242"
+    },
+    {
+      "name": "Heranca Goesa",
+      "lat": 20.7149466,
+      "lon": 70.9885432,
+      "kind": "guest house",
+      "ref": "node/3296349206"
+    },
+    {
+      "name": "Pensao Beira Mar",
+      "lat": 20.7186219,
+      "lon": 70.988841,
+      "kind": "hotel",
+      "ref": "node/745638273"
+    },
+    {
+      "name": "Vinayak Guesthouse",
+      "lat": 20.7151767,
+      "lon": 70.9876944,
+      "kind": "guest house",
+      "ref": "node/3296362246"
+    },
+    {
+      "name": "Hotel Uma Shakti",
+      "lat": 20.7179442,
+      "lon": 70.9865472,
+      "kind": "hotel",
+      "ref": "node/2558169875"
+    },
+    {
+      "name": "Jay Shankar",
+      "lat": 20.7113918,
+      "lon": 70.9870497,
+      "kind": "hotel",
+      "ref": "node/3296349209"
+    }
+  ],
+  "sacred-heart-basilica-puducherry": [
+    {
+      "name": "Treebo Trend South Avenue",
+      "lat": 11.9254125,
+      "lon": 79.8282375,
+      "kind": "hotel",
+      "ref": "node/10703092712"
+    },
+    {
+      "name": "Le Suresh Residency",
+      "lat": 11.9277415,
+      "lon": 79.8273902,
+      "kind": "hotel",
+      "ref": "node/11594511769"
+    },
+    {
+      "name": "Maison Radha",
+      "lat": 11.9281833,
+      "lon": 79.82723,
+      "kind": "hotel",
+      "ref": "node/10295248333"
+    },
+    {
+      "name": "La Maison Radha",
+      "lat": 11.9282074,
+      "lon": 79.8272771,
+      "kind": "hotel",
+      "ref": "node/11594513672"
+    },
+    {
+      "name": "Villa Olivia",
+      "lat": 11.9258332,
+      "lon": 79.8290931,
+      "kind": "guest house",
+      "ref": "node/6235246185"
+    },
+    {
+      "name": "Pondicherry tourism Guest House",
+      "lat": 11.9235481,
+      "lon": 79.828929,
+      "kind": "guest house",
+      "ref": "way/550551828"
+    },
+    {
+      "name": "The Clock Tower",
+      "lat": 11.9294453,
+      "lon": 79.828026,
+      "kind": "guest house",
+      "ref": "node/3407196211"
+    }
+  ]
+}
