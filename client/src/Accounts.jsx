@@ -154,6 +154,7 @@ export function Login(){
     <Link className="account-link-text" to="/admin">{session.admin?'Collection management':'Administrator sign-in'} <OpenArrow/></Link>
    </div>:<LoginForm key={mode} mode={mode} building={building}/>}
   </div>
+  <a className="account-guest" href="/privacy.html">Account privacy</a>
   {!session.admin&&session.ready&&<Link className="account-guest" to="/admin">Administrator sign-in →</Link>}
  </section>;
 }

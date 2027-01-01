@@ -853,6 +853,14 @@ test('archive requires a current visitor session',async()=>{
   await request(app).get('/api/'+path).expect(401);
  await request(app).post('/api/lab/query').send({}).expect(401);
  await reader.get('/api/statistics').expect(200);
+ await reader.get('/api/admin/visitors').expect(401);
+ const staff=request.agent(app);
+ const {body:{csrf}}=await staff.get('/api/auth/session');
+ await staff.post('/api/auth/login').set('X-CSRF-Token',csrf).send({email:'tester@vastukala.local',password:'test-password-1234'}).expect(200);
+ const {body:rows}=await staff.get('/api/admin/visitors').expect(200);
+ assert.ok(rows.some(r=>r.has_password&&r.login_count>0&&r.last_login_at));
+ assert.ok(rows.some(r=>r.provider==='Google'&&!r.has_password&&r.login_count>=1));
+ assert.ok(rows.every(r=>!('password_hash' in r)&&!('google_subject' in r)&&!('email' in r)));
  await pool.query("UPDATE visitor_accounts SET session_version=session_version+1 WHERE email='archive-reader@example.org'");
  await reader.get('/api/statistics').expect(401);
 });

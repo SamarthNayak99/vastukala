@@ -78,6 +78,13 @@ export async function createApp({googleKeys}={}) {
  app.post('/api/auth/login',rateLimit({windowMs:15*60*1000,limit:10,standardHeaders:'draft-8',legacyHeaders:false}),csrf,async(req,res)=>{const input=z.object({email:z.email().max(254),password:z.string().min(1).max(200)}).parse(req.body);const account=(await pool.query('SELECT * FROM admins WHERE email=$1',[input.email.toLowerCase()])).rows[0];if(!account||!await bcrypt.compare(input.password,account.password_hash))return res.status(401).json({error:'Email or password is incorrect.'});await new Promise((resolve,reject)=>req.session.regenerate(error=>error?reject(error):resolve()));req.session.adminId=account.id;req.session.csrf=randomBytes(24).toString('hex');res.json({authenticated:true,csrf:req.session.csrf});});
  app.post('/api/auth/logout',admin,csrf,async(req,res)=>{await new Promise((resolve,reject)=>req.session.destroy(error=>error?reject(error):resolve()));res.clearCookie('vastukala.sid');res.json({ok:true});});
  app.use('/api/admin',admin,(req,res,next)=>{res.set('Cache-Control','no-store');next();});
+ app.get('/api/admin/visitors',async(req,res)=>{
+  const {rows}=await pool.query(`SELECT id, left(email,1)||'***@'||split_part(email,'@',2) AS masked_email,
+   CASE WHEN google_subject IS NULL THEN 'Email' ELSE 'Google' END AS provider,
+   password_hash IS NOT NULL AS has_password,created_at,last_login_at,login_count
+   FROM visitor_accounts ORDER BY last_login_at DESC NULLS LAST,id DESC`);
+  res.json(rows);
+ });
  app.post('/api/admin/accounts/initialize',csrf,initializeAccounts);
  app.use('/api/admin/condition-photos',conditionRoutes(csrf,true));
  app.use('/api/admin/memories',memoryRoutes(csrf,{admin:true}));

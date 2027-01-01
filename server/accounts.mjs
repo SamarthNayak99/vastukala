@@ -29,9 +29,12 @@ async function accountsReady(){
 
 export async function initializeAccounts(req,res){
   const sql=await readFile(new URL('../database/migrations/011_visitor_accounts.sql',import.meta.url),'utf8');
+  const activity=await readFile(new URL('../database/migrations/012_login_activity.sql',import.meta.url),'utf8');
   await transaction(async client=>{
     await client.query('LOCK TABLE schema_migrations IN SHARE ROW EXCLUSIVE MODE');
     await client.query(sql);
+    await client.query(activity);
+    await client.query("INSERT INTO schema_migrations(name) VALUES ('012_login_activity.sql') ON CONFLICT DO NOTHING");
     await client.query("INSERT INTO schema_migrations(name) VALUES ('011_visitor_accounts.sql') ON CONFLICT DO NOTHING");
   });
   res.json({ok:true});
@@ -51,6 +54,10 @@ async function sendAccount(req,res,account){
 }
 
 async function signIn(req,res,account){
+  if(['/register','/login','/recover','/google'].includes(req.path.toLowerCase().replace(/\/$/,''))){
+    const result=await pool.query('UPDATE visitor_accounts SET login_count=login_count+1,last_login_at=now() WHERE id=$1 AND session_version=$2',[account.id,account.session_version]);
+    if(!result.rowCount)return res.status(401).json({error:'Please sign in again.'});
+  }
   await new Promise((resolve,reject)=>req.session.regenerate(err=>err?reject(err):resolve()));
   req.session.visitorId=account.id;
   req.session.visitorVersion=account.session_version;

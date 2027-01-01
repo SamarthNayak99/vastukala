@@ -15,7 +15,7 @@ try{
    const special={
     admins:"id, password_hash IS NOT NULL AS bcrypt_present",
     sessions:"row_number() over(order by expire) AS entry,expire",
-    visitor_accounts:"id, CASE WHEN google_subject IS NULL THEN 'Email' ELSE 'Google' END AS provider, password_hash IS NOT NULL AS bcrypt_present,recovery_hash IS NOT NULL AS recovery_set,session_version,created_at",
+    visitor_accounts:"id, CASE WHEN google_subject IS NULL THEN 'Email' ELSE 'Google' END AS provider, password_hash IS NOT NULL AS bcrypt_present,recovery_hash IS NOT NULL AS recovery_set,session_version,created_at,last_login_at,login_count",
     oral_histories:'id,site_id,octet_length(voice) as recording_bytes',
     condition_photos:'id,building_id,octet_length(photo) as photo_bytes'
    };
