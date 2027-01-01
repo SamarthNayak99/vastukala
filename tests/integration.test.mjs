@@ -7,6 +7,7 @@ import bcrypt from 'bcryptjs';
 import hotspotSeeds from '../research/hotspots.mjs';
 import {resolveHeritageName,filterByPlace} from '../client/src/name-resolver.mjs';
 import {historicalQuery} from '../client/src/heritage-filters.mjs';
+import {mapLocations} from '../client/src/map-locations.mjs';
 import {interviews} from '../client/src/memory-sources.mjs';
 import {maxVoiceBytes} from '../shared/memory.mjs';
 
@@ -410,6 +411,25 @@ test('SQL calendar dates survive JSON backup round trips without timezone shifts
  const restored=(await pool.query('SELECT $1::date AS accessed_on',[json.accessed_on])).rows[0];
  assert.equal(restored.accessed_on,source.accessed_on);
 });
+test('every published monument has a Google Maps destination and belongs to its recorded pin',async()=>{
+ const {items}=(await request(app).get('/api/buildings?limit=200').expect(200)).body;
+ const {groups}=mapLocations(items);
+ assert.equal(items.length,150);
+ assert.deepEqual(new Set(groups.flatMap(group=>group.items.map(b=>b.id))), new Set(items.map(b=>b.id)));
+ for(const group of groups){
+  const url=new URL(group.mapsUrl);
+  assert.equal(url.origin+url.pathname,'https://www.google.com/maps/search/');
+  assert.equal(url.searchParams.get('api'),'1');
+  for(const b of group.items){
+   const hasPoint=b.latitude!=null && b.longitude!=null;
+   const expected=hasPoint?[+b.latitude,+b.longitude]:[+b.map_latitude,+b.map_longitude];
+   assert.deepEqual(group.point,expected,b.slug);
+   assert.equal(url.searchParams.get('query'),expected.join(','),b.slug);
+   assert.equal(new URL(b.mapsUrl).searchParams.get('query'),hasPoint?expected.join(','):[b.name,b.site,b.state,'India'].join(', '),b.slug);
+  }
+ }
+});
+
 test('map coverage and sourced life events preserve the catalogue',async()=>{const res=await request(app).get('/api/buildings?limit=200').expect(200);assert.equal(res.body.total,150);assert.ok(res.body.items.every(b=>b.map_latitude!==null&&b.map_longitude!==null&&b.map_source_url));const b=res.body.items.find(b=>b.slug==='chennakeshava-temple-belur');const events=await request(app).get(`/api/buildings/${b.slug}/events`).expect(200);assert.ok(events.body.some(e=>e.kind==='restoration'&&e.year_from===2023&&e.url));assert.ok(events.body.every(e=>e.year_from<=e.year_to&&e.source_title));await request(app).get('/api/buildings/no-such-building/events').expect(404);});
 test('life events require authentication, CSRF, valid sources and ordered dates',async()=>{const b=records[0];const event={kind:'addition',title:'Temporary test event',year_from:1200,year_to:1210,precision:'range',source_id:tax.sources[0].id,description:'Test only',locator:'test'};await request(app).post(`/api/admin/buildings/${b.id}/events`).send(event).expect(401);const agent=request.agent(app);let s=(await agent.get('/api/auth/session')).body;s=(await agent.post('/api/auth/login').set('X-CSRF-Token',s.csrf).send({email:'tester@vastukala.local',password:'test-password-1234'}).expect(200)).body;const path=`/api/admin/buildings/${b.id}/events`;await agent.post(path).send(event).expect(403);await agent.post(path).set('X-CSRF-Token',s.csrf).send({...event,year_to:1100}).expect(400);await agent.post(path).set('X-CSRF-Token',s.csrf).send({...event,source_id:2147483647}).expect(400);const r=await agent.post(path).set('X-CSRF-Token',s.csrf).send(event).expect(201);await agent.put(`${path}/${r.body.id}`).set('X-CSRF-Token',s.csrf).send({...event,title:'Edited event'}).expect(200);await agent.delete(`/api/admin/buildings/${records[1].id}/events/${r.body.id}`).set('X-CSRF-Token',s.csrf).expect(404);await agent.delete(`${path}/${r.body.id}`).set('X-CSRF-Token',s.csrf).expect(200);});
 
