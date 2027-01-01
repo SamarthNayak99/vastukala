@@ -5,7 +5,7 @@
   "outputDirectory": "client/dist",
   "regions": ["sin1"],
   "functions": {
-    "api/index.mjs": { "includeFiles": "database/migrations/009_oral_histories.sql" }
+    "api/index.mjs": { "includeFiles": "database/migrations/{009_oral_histories,010_condition_photos}.sql" }
   },
   "routes": [
     { "src": "/api/(.*)", "dest": "/api/index?__vastukala_route=$1" },

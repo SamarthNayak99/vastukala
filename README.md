@@ -16,6 +16,7 @@ Explore [the 50-monument expansion and Empires implementation](docs/india-150.md
 | Comparison | Select two monuments and inspect their shared and distinct features with supporting evidence. |
 | Photograph study | Zoom and pan, open images in full screen, compare photographs, and inspect annotated architectural features. |
 | Maps and timelines | Search clustered site markers by map area. Explore approximate construction ranges, BCE dates, and separately sourced historical events. |
+| Heritage Change Detection | Align two dated photos, inspect a shared detail, review visual differences and print a field record. |
 | Vanished India | Compare Delhi’s clock tower, Chennai’s Moore Market and Kolkata’s old pontoon bridge with 1914 city plans. Toggle inferred details in the illustrated reconstructions. |
 | India’s Living Memory | Explore five linked interviews by location, contribute an oral history with permission, and read reviewed translations. |
 | Traditional Construction Lab | Try four interactive models of ventilation, earthquake response, water harvesting and arch thrust. Compare settings and inspect each model’s assumptions. |
@@ -59,6 +60,20 @@ On an existing installation apply `npm run db:migrate` or sign in as an administ
 At `/living-memory`, add the original transcript, up to three translations and an optional voice clip of up to 40 seconds. Recording requires HTTPS or localhost. Some browsers support on-device translation drafts for specific language pairs. Contributors and reviewers can always enter translations manually. Review consent, personal information and translations in **Administrator → Living Memory** before publishing.
 
 Keep the private withdrawal code returned after submission. Withdrawal deletes the transcript, translations and recording from the active database. Copies made by visitors and existing backups may remain. Restrict access to backups, which include pending stories and recordings, and honour withdrawals when restoring an older snapshot.
+
+### Heritage Change Detection
+
+Open **Heritage Change Detection** (`/change-detection`) or **Compare dated photographs** on a monument record. Four monuments have prepared studies. The Taj Mahal has separate relief and minaret timelines. Other published monuments support a personal field study.
+
+1. Choose **Taj Mahal → Marble relief**. Drag the seam, click a petal and try the 4× lens. Select **Change map** and inspect the numbered areas. Use **Timeline & sources** to check the originals and the photographer credits.
+2. Download both photographs. Open **My field study** and use **Add photograph** twice. Unmodified practice files restore their dates and credits locally. For a new JPEG, PNG or WebP (up to 12 MB), supply a capture date and a field note. Use a stable viewpoint, matched light and a colour reference for future visits.
+3. Select any two distinct dates. Add an observation and use **Print / save PDF** to save the current view and timeline before leaving. Private photographs persist in IndexedDB on this browser and origin. Clearing site data removes them. Review the timeline for private details before sharing a report.
+
+OpenCV.js runs on demand in a separate worker. AKAZE descriptors, robust perspective alignment and local correlation compare only a shared rectangle. A lens reports image RGB values. Different light, perspective, reflections, crowds and compression all affect results. A flag is a prompt for inspection. It cannot establish material loss, cause, a repair date or structural safety. See the linked study on Taj Mahal marble and particle deposition.
+
+For community contributions, run the normal migrations or use **Administrator → Heritage Change Detection → Activate community photographs** on an existing database. Migration 010 adds a protected photo table. Voluntary submissions are re-encoded, pending by default and visible only after review. Keep the withdrawal code. Store backups securely as they include private images. Without activation the studies, local uploads and printing remain available.
+
+For a local demonstration after preparing the media, run `npm run build` and `npm run demo` (local PostgreSQL and port 3000). This mode refuses an external DATABASE_URL. The normal Vercel build uses the existing API deployment.
 
 ## Try the database features
 

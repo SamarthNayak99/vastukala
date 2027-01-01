@@ -3,6 +3,7 @@ import {Link,NavLink} from 'react-router-dom';
 import './archive-features.css';
 
 export const features=[
+ {path:'/change-detection',label:'Heritage Change Detection',intro:'Align dated photographs, magnify the same detail and check what changed.',Page:lazy(()=>import('./change/ChangeDetection'))},
  {path:'/vanished-india',label:'Vanished India',intro:'Revisit lost landmarks through photographs, maps and drawings.',Page:lazy(()=>import('./VanishedIndia'))},
  {path:'/living-memory',label:'Living Memory',intro:'Find interviews on the map and preserve a story in its original language.',Page:lazy(()=>import('./LivingMemory'))},
  {path:'/construction-lab',label:'Construction lab',intro:'Experiment with flowing air, water storage, earthquakes and arches.',Page:lazy(()=>import('./ConstructionLab'))},
