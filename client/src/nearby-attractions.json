@@ -1,0 +1,4825 @@
+[
+  {
+    "name": "Mahanavami Dibba",
+    "lat": 15.3159637,
+    "lon": 76.470843,
+    "kind": "attraction",
+    "ref": "way/462664169"
+  },
+  {
+    "name": "Open Air Sculpture Museum",
+    "lat": 15.3196025,
+    "lon": 76.4697289,
+    "kind": "museum",
+    "ref": "node/1148814958"
+  },
+  {
+    "name": "Sculpture museum",
+    "lat": 15.321674,
+    "lon": 76.4722527,
+    "kind": "museum",
+    "ref": "node/4191584495"
+  },
+  {
+    "name": "Archaelogical Museum",
+    "lat": 15.3073753,
+    "lon": 76.4772089,
+    "kind": "museum",
+    "ref": "node/707020711"
+  },
+  {
+    "name": "Group of Monuments at Hampi",
+    "lat": 15.3289278,
+    "lon": 76.4705191,
+    "kind": "attraction",
+    "ref": "way/823174016"
+  },
+  {
+    "name": "Hanumana Pada",
+    "lat": 15.3307186,
+    "lon": 76.4806669,
+    "kind": "attraction",
+    "ref": "node/6271193385"
+  },
+  {
+    "name": "Sule Bazaar",
+    "lat": 15.3340087,
+    "lon": 76.4700574,
+    "kind": "attraction",
+    "ref": "node/6261539285"
+  },
+  {
+    "name": "Photo Museum",
+    "lat": 15.3340708,
+    "lon": 76.4663566,
+    "kind": "museum",
+    "ref": "node/977478684"
+  },
+  {
+    "name": "Museum of Halebidu Ruins",
+    "lat": 13.2134611,
+    "lon": 75.9947183,
+    "kind": "museum",
+    "ref": "way/216973989"
+  },
+  {
+    "name": "Nandi",
+    "lat": 13.2125495,
+    "lon": 75.9952327,
+    "kind": "attraction",
+    "ref": "node/2262896906"
+  },
+  {
+    "name": "Statue of Gommateshwara",
+    "lat": 13.2132333,
+    "lon": 75.9951992,
+    "kind": "attraction",
+    "ref": "node/2262896866"
+  },
+  {
+    "name": "Lakshmi Devi Temple",
+    "lat": 13.0958336,
+    "lon": 76.0040646,
+    "kind": "attraction",
+    "ref": "way/216861303"
+  },
+  {
+    "name": "Coffee Museum",
+    "lat": 13.3414502,
+    "lon": 75.8102484,
+    "kind": "museum",
+    "ref": "node/3219006253"
+  },
+  {
+    "name": "Ramalinga Temple Complex",
+    "lat": 16.0073611,
+    "lon": 75.878981,
+    "kind": "attraction",
+    "ref": "node/7415807786"
+  },
+  {
+    "name": "Boyargudi Temple",
+    "lat": 16.0152385,
+    "lon": 75.8825892,
+    "kind": "attraction",
+    "ref": "node/7415807787"
+  },
+  {
+    "name": "Aihole museum",
+    "lat": 16.0204269,
+    "lon": 75.8827044,
+    "kind": "museum",
+    "ref": "node/5142589714"
+  },
+  {
+    "name": "Siddlaphadi Cave",
+    "lat": 15.9437683,
+    "lon": 75.7013757,
+    "kind": "attraction",
+    "ref": "node/4956708877"
+  },
+  {
+    "name": "Archeological Museum",
+    "lat": 15.9214265,
+    "lon": 75.6848945,
+    "kind": "museum",
+    "ref": "way/389065984"
+  },
+  {
+    "name": "Badami Cave Temples",
+    "lat": 15.9183722,
+    "lon": 75.6843849,
+    "kind": "attraction",
+    "ref": "node/4950994667"
+  },
+  {
+    "name": "Malgatti Shivalaya Temple",
+    "lat": 15.9237,
+    "lon": 75.68169,
+    "kind": "attraction",
+    "ref": "node/7415807785"
+  },
+  {
+    "name": "Lakshminarasimha Temple",
+    "lat": 13.3009329,
+    "lon": 76.0599553,
+    "kind": "attraction",
+    "ref": "way/259231589"
+  },
+  {
+    "name": "Kappe Chennigaraya Temple",
+    "lat": 13.1624681,
+    "lon": 75.8603653,
+    "kind": "attraction",
+    "ref": "way/450538629"
+  },
+  {
+    "name": "Funway",
+    "lat": 12.2952847,
+    "lon": 76.6830995,
+    "kind": "attraction",
+    "ref": "node/4585237547"
+  },
+  {
+    "name": "Sand museum",
+    "lat": 12.2950285,
+    "lon": 76.6820189,
+    "kind": "museum",
+    "ref": "node/3276157874"
+  },
+  {
+    "name": "Melody World Wax Museum",
+    "lat": 12.3023964,
+    "lon": 76.6777198,
+    "kind": "museum",
+    "ref": "node/3276157977"
+  },
+  {
+    "name": "Planet X",
+    "lat": 12.288119,
+    "lon": 76.6736214,
+    "kind": "attraction",
+    "ref": "way/143938503"
+  },
+  {
+    "name": "Triveni Samgama",
+    "lat": 12.4078042,
+    "lon": 76.7214697,
+    "kind": "attraction",
+    "ref": "node/2831394810"
+  },
+  {
+    "name": "Regional Museum of Natural History Mysore",
+    "lat": 12.3057045,
+    "lon": 76.6744243,
+    "kind": "museum",
+    "ref": "way/1192131943"
+  },
+  {
+    "name": "Chamundi Hill",
+    "lat": 12.2724017,
+    "lon": 76.6703937,
+    "kind": "viewpoint",
+    "ref": "node/1575083830"
+  },
+  {
+    "name": "Sri Chamarajendra Zoological Garden",
+    "lat": 12.3007753,
+    "lon": 76.6675761,
+    "kind": "zoo",
+    "ref": "way/28950421"
+  },
+  {
+    "name": "Srikantadatta Narasimharaja Wodeyar Snow City",
+    "lat": 12.3056508,
+    "lon": 76.6658163,
+    "kind": "attraction",
+    "ref": "way/1076054320"
+  },
+  {
+    "name": "Lokaranjan Mahal",
+    "lat": 12.3038926,
+    "lon": 76.6649567,
+    "kind": "attraction",
+    "ref": "way/1076054313"
+  },
+  {
+    "name": "Lokaranjan Aquarium",
+    "lat": 12.3048069,
+    "lon": 76.6639471,
+    "kind": "aquarium",
+    "ref": "way/1198033079"
+  },
+  {
+    "name": "North Gate Palace View",
+    "lat": 12.3073526,
+    "lon": 76.6557224,
+    "kind": "viewpoint",
+    "ref": "node/12756638545"
+  },
+  {
+    "name": "Taj Mahal Museum",
+    "lat": 27.1731379,
+    "lon": 78.0406323,
+    "kind": "museum",
+    "ref": "node/4430094389"
+  },
+  {
+    "name": "Taj Mahal Mughal Garden",
+    "lat": 27.1724403,
+    "lon": 78.042135,
+    "kind": "attraction",
+    "ref": "way/27044943"
+  },
+  {
+    "name": "Taj View Point",
+    "lat": 27.171654,
+    "lon": 78.0460659,
+    "kind": "viewpoint",
+    "ref": "node/14181618210"
+  },
+  {
+    "name": "Taj Nature Walk",
+    "lat": 27.1702958,
+    "lon": 78.0485763,
+    "kind": "nature walk",
+    "ref": "node/4306071195"
+  },
+  {
+    "name": "Khas Mahal",
+    "lat": 27.1784677,
+    "lon": 78.0235623,
+    "kind": "attraction",
+    "ref": "node/6243483685"
+  },
+  {
+    "name": "Musammun Burj",
+    "lat": 27.1788379,
+    "lon": 78.0236082,
+    "kind": "attraction",
+    "ref": "node/6655840089"
+  },
+  {
+    "name": "Akhbari Mahal",
+    "lat": 27.1769871,
+    "lon": 78.023238,
+    "kind": "attraction",
+    "ref": "node/10676068580"
+  },
+  {
+    "name": "Jahangir's Palace",
+    "lat": 27.177765,
+    "lon": 78.0231386,
+    "kind": "attraction",
+    "ref": "node/3893485491"
+  },
+  {
+    "name": "Diwan-i-Khas",
+    "lat": 27.178897,
+    "lon": 78.0233646,
+    "kind": "attraction",
+    "ref": "node/6243460887"
+  },
+  {
+    "name": "Angori Bagh",
+    "lat": 27.1784181,
+    "lon": 78.0230568,
+    "kind": "attraction",
+    "ref": "node/5931059706"
+  },
+  {
+    "name": "Sheesh Mahal",
+    "lat": 27.1787596,
+    "lon": 78.023134,
+    "kind": "attraction",
+    "ref": "way/490321400"
+  },
+  {
+    "name": "Jahangir's Hauz",
+    "lat": 27.1776634,
+    "lon": 78.0225186,
+    "kind": "attraction",
+    "ref": "node/10676100462"
+  },
+  {
+    "name": "Diwan-i-Aam",
+    "lat": 27.1789741,
+    "lon": 78.0225413,
+    "kind": "attraction",
+    "ref": "way/490103297"
+  },
+  {
+    "name": "Hathi Pol",
+    "lat": 27.1803739,
+    "lon": 78.0186461,
+    "kind": "attraction",
+    "ref": "node/7515256508"
+  },
+  {
+    "name": "Diwan Khana-i Am",
+    "lat": 27.0975376,
+    "lon": 77.6668945,
+    "kind": "attraction",
+    "ref": "node/7344156917"
+  },
+  {
+    "name": "Miriam's House",
+    "lat": 27.096871,
+    "lon": 77.6654148,
+    "kind": "attraction",
+    "ref": "way/236181937"
+  },
+  {
+    "name": "Jodha Bai palace",
+    "lat": 27.0964957,
+    "lon": 77.6648641,
+    "kind": "attraction",
+    "ref": "relation/6761059"
+  },
+  {
+    "name": "Diwan-i Khas",
+    "lat": 27.0978309,
+    "lon": 77.6661199,
+    "kind": "attraction",
+    "ref": "way/236182314"
+  },
+  {
+    "name": "Daulat Khana",
+    "lat": 27.0978207,
+    "lon": 77.6658439,
+    "kind": "attraction",
+    "ref": "way/236181449"
+  },
+  {
+    "name": "Bharatpur Museum",
+    "lat": 27.2219058,
+    "lon": 77.4940162,
+    "kind": "museum",
+    "ref": "way/273652356"
+  },
+  {
+    "name": "Jawahar",
+    "lat": 27.2232576,
+    "lon": 77.4944671,
+    "kind": "attraction",
+    "ref": "node/4699812089"
+  },
+  {
+    "name": "Spiral building",
+    "lat": 28.5244706,
+    "lon": 77.1877559,
+    "kind": "attraction",
+    "ref": "node/10873301706"
+  },
+  {
+    "name": "Rotunda",
+    "lat": 28.5223909,
+    "lon": 77.1863754,
+    "kind": "attraction",
+    "ref": "node/10873301707"
+  },
+  {
+    "name": "Lodi era tombs",
+    "lat": 28.5189199,
+    "lon": 77.1843775,
+    "kind": "attraction",
+    "ref": "node/10873417005"
+  },
+  {
+    "name": "Ancient horse stable",
+    "lat": 28.5187402,
+    "lon": 77.1863,
+    "kind": "attraction",
+    "ref": "node/10873417105"
+  },
+  {
+    "name": "Lodi gate, wall",
+    "lat": 28.5183221,
+    "lon": 77.186387,
+    "kind": "attraction",
+    "ref": "node/10873416506"
+  },
+  {
+    "name": "Peacock Hill",
+    "lat": 28.5335951,
+    "lon": 77.1805164,
+    "kind": "viewpoint",
+    "ref": "node/5083177569"
+  },
+  {
+    "name": "Sri Aurobindo Bust",
+    "lat": 28.5396291,
+    "lon": 77.2000301,
+    "kind": "attraction",
+    "ref": "node/2102480284"
+  },
+  {
+    "name": "Suderahan Properties",
+    "lat": 28.5464098,
+    "lon": 77.1968551,
+    "kind": "attraction",
+    "ref": "node/4483488389"
+  },
+  {
+    "name": "ASI Children's Museum",
+    "lat": 28.5524693,
+    "lon": 77.2150756,
+    "kind": "museum",
+    "ref": "way/350543361"
+  },
+  {
+    "name": "Moth Ki Masjid",
+    "lat": 28.5625769,
+    "lon": 77.2179594,
+    "kind": "attraction",
+    "ref": "way/231621851"
+  },
+  {
+    "name": "Arab Sarai",
+    "lat": 28.5913568,
+    "lon": 77.2482524,
+    "kind": "attraction",
+    "ref": "way/220385655"
+  },
+  {
+    "name": "Sundarwala Mahal",
+    "lat": 28.5960926,
+    "lon": 77.2465687,
+    "kind": "attraction",
+    "ref": "way/348302998"
+  },
+  {
+    "name": "Mughal pavillion",
+    "lat": 28.5973616,
+    "lon": 77.2477179,
+    "kind": "attraction",
+    "ref": "node/10872788113"
+  },
+  {
+    "name": "Humayun Museum",
+    "lat": 28.5937861,
+    "lon": 77.2450922,
+    "kind": "museum",
+    "ref": "way/1377396798"
+  },
+  {
+    "name": "Decorative colorful wood carving",
+    "lat": 28.5973357,
+    "lon": 77.2473602,
+    "kind": "attraction",
+    "ref": "node/10872790305"
+  },
+  {
+    "name": "Waste to Wonders Dinosaur Park",
+    "lat": 28.5916597,
+    "lon": 77.2564105,
+    "kind": "theme park",
+    "ref": "way/1036372983"
+  },
+  {
+    "name": "Khair-U’l-Manazil Masjid",
+    "lat": 28.6074934,
+    "lon": 77.2395554,
+    "kind": "attraction",
+    "ref": "node/7043400785"
+  },
+  {
+    "name": "National Gallery of Modern Art",
+    "lat": 28.6096405,
+    "lon": 77.2342364,
+    "kind": "gallery",
+    "ref": "way/292194565"
+  },
+  {
+    "name": "National Handicrafts Museum",
+    "lat": 28.6138563,
+    "lon": 77.2422297,
+    "kind": "museum",
+    "ref": "way/895122216"
+  },
+  {
+    "name": "Bose museum",
+    "lat": 28.6582072,
+    "lon": 77.2420126,
+    "kind": "museum",
+    "ref": "node/10867382905"
+  },
+  {
+    "name": "Museum on Netaji Subhas Chandra Bose and Indian National Army",
+    "lat": 28.6581876,
+    "lon": 77.2420738,
+    "kind": "museum",
+    "ref": "node/10262566439"
+  },
+  {
+    "name": "Baoli (step well)",
+    "lat": 28.6590173,
+    "lon": 77.2408673,
+    "kind": "attraction",
+    "ref": "node/10867382906"
+  },
+  {
+    "name": "Portrait gallery",
+    "lat": 28.659013,
+    "lon": 77.2420568,
+    "kind": "museum",
+    "ref": "node/10867382606"
+  },
+  {
+    "name": "Salimgarh Fort",
+    "lat": 28.6608389,
+    "lon": 77.2425302,
+    "kind": "attraction",
+    "ref": "way/80431096"
+  },
+  {
+    "name": "Bahi Mati Dass museum",
+    "lat": 28.6565109,
+    "lon": 77.2324068,
+    "kind": "museum",
+    "ref": "node/3991743216"
+  },
+  {
+    "name": "Chandni Chowk",
+    "lat": 28.6559834,
+    "lon": 77.2321937,
+    "kind": "attraction",
+    "ref": "node/3268564739"
+  },
+  {
+    "name": "Cannon",
+    "lat": 28.6576364,
+    "lon": 77.2294836,
+    "kind": "attraction",
+    "ref": "node/6799103996"
+  },
+  {
+    "name": "Turkman Gate",
+    "lat": 28.6422792,
+    "lon": 77.2326819,
+    "kind": "attraction",
+    "ref": "way/973086053"
+  },
+  {
+    "name": "Stupa 2",
+    "lat": 23.4806422,
+    "lon": 77.7362683,
+    "kind": "attraction",
+    "ref": "way/97082992"
+  },
+  {
+    "name": "Sanchi Museum",
+    "lat": 23.4841735,
+    "lon": 77.7393996,
+    "kind": "museum",
+    "ref": "way/643034674"
+  },
+  {
+    "name": "Udaigiri caves",
+    "lat": 23.5368313,
+    "lon": 77.7719879,
+    "kind": "viewpoint",
+    "ref": "node/1124758720"
+  },
+  {
+    "name": "Udaigiri caves - Southern Group",
+    "lat": 23.5366403,
+    "lon": 77.7724127,
+    "kind": "attraction",
+    "ref": "node/1124758654"
+  },
+  {
+    "name": "Udaigiri caves - Northern Group",
+    "lat": 23.5399835,
+    "lon": 77.7719839,
+    "kind": "attraction",
+    "ref": "node/1124758621"
+  },
+  {
+    "name": "Khamb Baba - Heliodorus coloum",
+    "lat": 23.5495138,
+    "lon": 77.800139,
+    "kind": "attraction",
+    "ref": "node/1124758469"
+  },
+  {
+    "name": "Lakshman Temple",
+    "lat": 24.8522277,
+    "lon": 79.9216986,
+    "kind": "attraction",
+    "ref": "way/199055925"
+  },
+  {
+    "name": "Matangeshwar Temple",
+    "lat": 24.8520155,
+    "lon": 79.9216142,
+    "kind": "attraction",
+    "ref": "node/1124756065"
+  },
+  {
+    "name": "Parvati Temple",
+    "lat": 24.8532373,
+    "lon": 79.9219679,
+    "kind": "attraction",
+    "ref": "way/199055920"
+  },
+  {
+    "name": "Jordine Museum",
+    "lat": 24.8516107,
+    "lon": 79.9215352,
+    "kind": "museum",
+    "ref": "way/199236287"
+  },
+  {
+    "name": "Pratapeshwara Temple",
+    "lat": 24.8528992,
+    "lon": 79.9223138,
+    "kind": "attraction",
+    "ref": "way/199055926"
+  },
+  {
+    "name": "Lakshmi shrine",
+    "lat": 24.8521821,
+    "lon": 79.9222371,
+    "kind": "attraction",
+    "ref": "way/199055917"
+  },
+  {
+    "name": "Varaha shrine",
+    "lat": 24.8520917,
+    "lon": 79.9222203,
+    "kind": "attraction",
+    "ref": "way/199055919"
+  },
+  {
+    "name": "Vishwanatha Temple",
+    "lat": 24.8534022,
+    "lon": 79.9223667,
+    "kind": "attraction",
+    "ref": "way/199055922"
+  },
+  {
+    "name": "Ajanta Caves",
+    "lat": 20.5525249,
+    "lon": 75.7007851,
+    "kind": "attraction",
+    "ref": "way/115567314"
+  },
+  {
+    "name": "Cave 13",
+    "lat": 20.0221402,
+    "lon": 75.1793018,
+    "kind": "attraction",
+    "ref": "node/2525047464"
+  },
+  {
+    "name": "Tin Tal",
+    "lat": 20.0218614,
+    "lon": 75.1795155,
+    "kind": "attraction",
+    "ref": "way/115566914"
+  },
+  {
+    "name": "Cave 12",
+    "lat": 20.0218227,
+    "lon": 75.1795887,
+    "kind": "attraction",
+    "ref": "node/2525049417"
+  },
+  {
+    "name": "Do Tal",
+    "lat": 20.0213371,
+    "lon": 75.1795103,
+    "kind": "attraction",
+    "ref": "way/115566909"
+  },
+  {
+    "name": "Cave 11",
+    "lat": 20.0213338,
+    "lon": 75.179637,
+    "kind": "attraction",
+    "ref": "node/2525049421"
+  },
+  {
+    "name": "Vishvakarma",
+    "lat": 20.0210059,
+    "lon": 75.1796585,
+    "kind": "attraction",
+    "ref": "node/2525048889"
+  },
+  {
+    "name": "Cave 9",
+    "lat": 20.0208194,
+    "lon": 75.1797658,
+    "kind": "attraction",
+    "ref": "node/2525048882"
+  },
+  {
+    "name": "Cave 7",
+    "lat": 20.0206874,
+    "lon": 75.1798637,
+    "kind": "attraction",
+    "ref": "node/2525048884"
+  },
+  {
+    "name": "Cave 6",
+    "lat": 20.0206118,
+    "lon": 75.1798892,
+    "kind": "attraction",
+    "ref": "node/2525048890"
+  },
+  {
+    "name": "Cave 5",
+    "lat": 20.020356,
+    "lon": 75.1799047,
+    "kind": "attraction",
+    "ref": "node/2525048885"
+  },
+  {
+    "name": "Cave 4",
+    "lat": 20.0202312,
+    "lon": 75.1797939,
+    "kind": "attraction",
+    "ref": "node/2525048888"
+  },
+  {
+    "name": "Cave 3",
+    "lat": 20.0201453,
+    "lon": 75.1796866,
+    "kind": "attraction",
+    "ref": "node/2525048887"
+  },
+  {
+    "name": "Cave 2",
+    "lat": 20.0200891,
+    "lon": 75.1795614,
+    "kind": "attraction",
+    "ref": "node/2525048883"
+  },
+  {
+    "name": "Cave 1",
+    "lat": 20.0200283,
+    "lon": 75.179438,
+    "kind": "attraction",
+    "ref": "node/2525048886"
+  },
+  {
+    "name": "Open Air Canon Gallery",
+    "lat": 19.9438064,
+    "lon": 75.2173108,
+    "kind": "museum",
+    "ref": "node/13249787001"
+  },
+  {
+    "name": "Cannon 1",
+    "lat": 18.9620892,
+    "lon": 72.9285928,
+    "kind": "attraction",
+    "ref": "node/2841826659"
+  },
+  {
+    "name": "Bombay Skyline viewpoint",
+    "lat": 18.9607979,
+    "lon": 72.9288871,
+    "kind": "viewpoint",
+    "ref": "node/2841826661"
+  },
+  {
+    "name": "Cannon 2",
+    "lat": 18.9602159,
+    "lon": 72.9288297,
+    "kind": "attraction",
+    "ref": "node/2841826660"
+  },
+  {
+    "name": "Flamingo Point",
+    "lat": 18.9956242,
+    "lon": 72.8615436,
+    "kind": "attraction",
+    "ref": "way/55794887"
+  },
+  {
+    "name": "Sewri Fort",
+    "lat": 19.0005078,
+    "lon": 72.8601265,
+    "kind": "attraction",
+    "ref": "way/626249301"
+  },
+  {
+    "name": "Gender & Science Exhibit",
+    "lat": 19.0421717,
+    "lon": 72.9280492,
+    "kind": "attraction",
+    "ref": "node/2568671333"
+  },
+  {
+    "name": "Kwan Tai Shek Temple",
+    "lat": 18.9660503,
+    "lon": 72.8467717,
+    "kind": "attraction",
+    "ref": "node/4230836350"
+  },
+  {
+    "name": "Shivaji Maharaj And Ramdas Statue",
+    "lat": 18.9264301,
+    "lon": 73.0158602,
+    "kind": "attraction",
+    "ref": "way/988399692"
+  },
+  {
+    "name": "Crawford Market",
+    "lat": 18.9473287,
+    "lon": 72.8345502,
+    "kind": "attraction",
+    "ref": "way/49001325"
+  },
+  {
+    "name": "RBI Monetary Museum",
+    "lat": 18.934005,
+    "lon": 72.8361829,
+    "kind": "museum",
+    "ref": "node/6052636216"
+  },
+  {
+    "name": "Mangaldas Market",
+    "lat": 18.9481961,
+    "lon": 72.8323852,
+    "kind": "attraction",
+    "ref": "way/79304233"
+  },
+  {
+    "name": "Chemould Prescott Road",
+    "lat": 18.9353781,
+    "lon": 72.8321868,
+    "kind": "gallery",
+    "ref": "node/9447540847"
+  },
+  {
+    "name": "Paradox Museum",
+    "lat": 18.9362861,
+    "lon": 72.8317871,
+    "kind": "museum",
+    "ref": "node/13464039888"
+  },
+  {
+    "name": "Artisans' Center for Art, Craft & Design",
+    "lat": 18.92824,
+    "lon": 72.8325781,
+    "kind": "gallery",
+    "ref": "node/4978736822"
+  },
+  {
+    "name": "Moksh",
+    "lat": 18.9286397,
+    "lon": 72.832281,
+    "kind": "gallery",
+    "ref": "node/14100502703"
+  },
+  {
+    "name": "Delhi Art Gallery",
+    "lat": 18.9282503,
+    "lon": 72.8322605,
+    "kind": "gallery",
+    "ref": "node/8084252882"
+  },
+  {
+    "name": "CSMVS Children’s Museum",
+    "lat": 18.9260723,
+    "lon": 72.8330638,
+    "kind": "museum",
+    "ref": "way/1329343138"
+  },
+  {
+    "name": "Arka Kshetra",
+    "lat": 19.8872313,
+    "lon": 86.0980671,
+    "kind": "museum",
+    "ref": "node/11162569210"
+  },
+  {
+    "name": "Archeological Museum, Konark",
+    "lat": 19.8911414,
+    "lon": 86.0944779,
+    "kind": "museum",
+    "ref": "node/4552828924"
+  },
+  {
+    "name": "Urban Hata",
+    "lat": 19.8862485,
+    "lon": 86.0988348,
+    "kind": "attraction",
+    "ref": "way/168251719"
+  },
+  {
+    "name": "Sivagangai Park Zoo",
+    "lat": 10.7846663,
+    "lon": 79.1309563,
+    "kind": "zoo",
+    "ref": "node/5232371384"
+  },
+  {
+    "name": "Ranees Tower",
+    "lat": 10.7861116,
+    "lon": 79.1383638,
+    "kind": "attraction",
+    "ref": "node/665784967"
+  },
+  {
+    "name": "Thanjavur Maratha Palace",
+    "lat": 10.7914063,
+    "lon": 79.1361188,
+    "kind": "attraction",
+    "ref": "relation/8341173"
+  },
+  {
+    "name": "Rajarajan Mani Mandapam",
+    "lat": 10.7707732,
+    "lon": 79.1312311,
+    "kind": "attraction",
+    "ref": "way/133133004"
+  },
+  {
+    "name": "Kannan Arts and Crafts",
+    "lat": 10.7410799,
+    "lon": 79.1127611,
+    "kind": "gallery",
+    "ref": "node/11383658701"
+  },
+  {
+    "name": "Swamimalai",
+    "lat": 10.9648829,
+    "lon": 79.3410792,
+    "kind": "gallery",
+    "ref": "node/11091213856"
+  },
+  {
+    "name": "Museum Of Rajendra Chola",
+    "lat": 10.9648896,
+    "lon": 79.3409684,
+    "kind": "museum",
+    "ref": "node/11091213857"
+  },
+  {
+    "name": "Retro Surf Club",
+    "lat": 12.6193203,
+    "lon": 80.1973814,
+    "kind": "attraction",
+    "ref": "node/13078006569"
+  },
+  {
+    "name": "Arjuna's Penance",
+    "lat": 12.6179087,
+    "lon": 80.1926969,
+    "kind": "attraction",
+    "ref": "node/353978523"
+  },
+  {
+    "name": "Krishna Mandapam",
+    "lat": 12.6173641,
+    "lon": 80.1925982,
+    "kind": "attraction",
+    "ref": "way/596118069"
+  },
+  {
+    "name": "Panchapandava Mandapam",
+    "lat": 12.6176455,
+    "lon": 80.1926301,
+    "kind": "attraction",
+    "ref": "node/5679713257"
+  },
+  {
+    "name": "Lighthouse Heritage Museum",
+    "lat": 12.6165109,
+    "lon": 80.1922643,
+    "kind": "museum",
+    "ref": "node/5518300719"
+  },
+  {
+    "name": "Maritime Museum",
+    "lat": 12.6162423,
+    "lon": 80.1922604,
+    "kind": "museum",
+    "ref": "node/5517879855"
+  },
+  {
+    "name": "Rayala Gopuram",
+    "lat": 12.6176038,
+    "lon": 80.1922847,
+    "kind": "attraction",
+    "ref": "way/597062769"
+  },
+  {
+    "name": "Arunjas Penance Model",
+    "lat": 12.6151119,
+    "lon": 80.1922604,
+    "kind": "attraction",
+    "ref": "node/5511537906"
+  },
+  {
+    "name": "Krishna's Butterball",
+    "lat": 12.6190856,
+    "lon": 80.1924003,
+    "kind": "attraction",
+    "ref": "way/753671961"
+  },
+  {
+    "name": "Tirmurthy Cave",
+    "lat": 12.6197938,
+    "lon": 80.1926528,
+    "kind": "attraction",
+    "ref": "node/5517872608"
+  },
+  {
+    "name": "Kodikal Mandapam",
+    "lat": 12.619747,
+    "lon": 80.1922279,
+    "kind": "attraction",
+    "ref": "node/5517872748"
+  },
+  {
+    "name": "Keneri Mandapam",
+    "lat": 12.6186059,
+    "lon": 80.1913696,
+    "kind": "attraction",
+    "ref": "node/5517874190"
+  },
+  {
+    "name": "Five Celled Rock Cave",
+    "lat": 12.6185549,
+    "lon": 80.1913387,
+    "kind": "attraction",
+    "ref": "node/5517872769"
+  },
+  {
+    "name": "Pidari ratha and Valayankuttai ratha",
+    "lat": 12.6202455,
+    "lon": 80.1875969,
+    "kind": "attraction",
+    "ref": "way/596622866"
+  },
+  {
+    "name": "India Seashell Museum",
+    "lat": 12.6094296,
+    "lon": 80.1876686,
+    "kind": "museum",
+    "ref": "node/4121381964"
+  },
+  {
+    "name": "Temple Holy Car Shelter",
+    "lat": 9.9197522,
+    "lon": 78.1232992,
+    "kind": "attraction",
+    "ref": "node/2152139500"
+  },
+  {
+    "name": "Tirumalai Nayak Palace",
+    "lat": 9.9148737,
+    "lon": 78.1238724,
+    "kind": "attraction",
+    "ref": "way/49175978"
+  },
+  {
+    "name": "Gallery Kutir Asthi Peedam",
+    "lat": 9.9295445,
+    "lon": 78.1381111,
+    "kind": "museum",
+    "ref": "way/1027027522"
+  },
+  {
+    "name": "Gandhi Memorial Museum",
+    "lat": 9.9298787,
+    "lon": 78.1386083,
+    "kind": "museum",
+    "ref": "node/518961467"
+  },
+  {
+    "name": "Government Museum - Madurai",
+    "lat": 9.9303356,
+    "lon": 78.138719,
+    "kind": "museum",
+    "ref": "node/7100854585"
+  },
+  {
+    "name": "Eagle Park",
+    "lat": 9.9190357,
+    "lon": 78.0934407,
+    "kind": "theme park",
+    "ref": "node/13266861683"
+  },
+  {
+    "name": "Samanar Hills",
+    "lat": 9.9242181,
+    "lon": 78.0444744,
+    "kind": "attraction",
+    "ref": "way/884208593"
+  },
+  {
+    "name": "Keezhadi Archeological Museum",
+    "lat": 9.8636102,
+    "lon": 78.1849162,
+    "kind": "museum",
+    "ref": "way/1363049396"
+  },
+  {
+    "name": "Patan Patola Heritage",
+    "lat": 23.8558289,
+    "lon": 72.1074078,
+    "kind": "museum",
+    "ref": "way/916865516"
+  },
+  {
+    "name": "Sun Temple Museum",
+    "lat": 23.582391,
+    "lon": 72.1341284,
+    "kind": "museum",
+    "ref": "way/911907267"
+  },
+  {
+    "name": "palavasna circle",
+    "lat": 23.5675147,
+    "lon": 72.3711538,
+    "kind": "attraction",
+    "ref": "node/4292072292"
+  },
+  {
+    "name": "Shree Harinagar society",
+    "lat": 23.591672,
+    "lon": 72.3794088,
+    "kind": "attraction",
+    "ref": "node/4296060589"
+  },
+  {
+    "name": "Juna fuvara",
+    "lat": 23.5952733,
+    "lon": 72.3857331,
+    "kind": "attraction",
+    "ref": "node/4300857889"
+  },
+  {
+    "name": "Moon Gate",
+    "lat": 26.987223,
+    "lon": 75.8508634,
+    "kind": "attraction",
+    "ref": "node/5079243358"
+  },
+  {
+    "name": "Amer Palace",
+    "lat": 26.9859367,
+    "lon": 75.8537139,
+    "kind": "attraction",
+    "ref": "node/9628392199"
+  },
+  {
+    "name": "Jaighar Fort",
+    "lat": 26.9846903,
+    "lon": 75.8453997,
+    "kind": "attraction",
+    "ref": "node/542960968"
+  },
+  {
+    "name": "Elephant Riding",
+    "lat": 26.9867146,
+    "lon": 75.8661354,
+    "kind": "attraction",
+    "ref": "node/5828540786"
+  },
+  {
+    "name": "Rampart City View",
+    "lat": 26.9953693,
+    "lon": 75.838089,
+    "kind": "viewpoint",
+    "ref": "node/14515773515"
+  },
+  {
+    "name": "Nahargarh Sunrise Viewpoint",
+    "lat": 26.9681662,
+    "lon": 75.8351237,
+    "kind": "viewpoint",
+    "ref": "node/11099430396"
+  },
+  {
+    "name": "Elefantastic",
+    "lat": 26.9956318,
+    "lon": 75.8764569,
+    "kind": "attraction",
+    "ref": "node/4706056289"
+  },
+  {
+    "name": "EleJungle- Jaipur Elephant Ride",
+    "lat": 26.9942241,
+    "lon": 75.8779448,
+    "kind": "attraction",
+    "ref": "node/12909037307"
+  },
+  {
+    "name": "Turban museum",
+    "lat": 26.9321605,
+    "lon": 75.8313232,
+    "kind": "museum",
+    "ref": "node/10936818279"
+  },
+  {
+    "name": "Sawai Mansingh Townhall",
+    "lat": 26.9255317,
+    "lon": 75.8272703,
+    "kind": "attraction",
+    "ref": "node/4784715022"
+  },
+  {
+    "name": "City Palace",
+    "lat": 26.9262372,
+    "lon": 75.8238122,
+    "kind": "attraction",
+    "ref": "way/455720627"
+  },
+  {
+    "name": "Mubarak Mahal",
+    "lat": 26.9257301,
+    "lon": 75.8236319,
+    "kind": "museum",
+    "ref": "way/170191935"
+  },
+  {
+    "name": "Jantar Mantar",
+    "lat": 26.924728,
+    "lon": 75.8245099,
+    "kind": "attraction",
+    "ref": "way/102879535"
+  },
+  {
+    "name": "Pink City",
+    "lat": 26.9232015,
+    "lon": 75.8243929,
+    "kind": "attraction",
+    "ref": "node/956223020"
+  },
+  {
+    "name": "Iswari Minar Swarga Sali (Isarlat)",
+    "lat": 26.9244425,
+    "lon": 75.8208167,
+    "kind": "viewpoint",
+    "ref": "node/2777043242"
+  },
+  {
+    "name": "Chhoti roundabout view",
+    "lat": 26.9242036,
+    "lon": 75.8186173,
+    "kind": "viewpoint",
+    "ref": "node/10748448111"
+  },
+  {
+    "name": "Albert Hall",
+    "lat": 26.9117053,
+    "lon": 75.8194973,
+    "kind": "museum",
+    "ref": "node/1496872519"
+  },
+  {
+    "name": "Nathmal-ki-Haveli",
+    "lat": 26.9157755,
+    "lon": 70.9125957,
+    "kind": "attraction",
+    "ref": "node/353703047"
+  },
+  {
+    "name": "Salim Singh-ki-Haveli",
+    "lat": 26.9136793,
+    "lon": 70.9160166,
+    "kind": "attraction",
+    "ref": "node/353703044"
+  },
+  {
+    "name": "jaisalmer",
+    "lat": 26.9158571,
+    "lon": 70.9099551,
+    "kind": "museum",
+    "ref": "node/6339591285"
+  },
+  {
+    "name": "Kothari's Patwa Haveli museum",
+    "lat": 26.9163458,
+    "lon": 70.9143709,
+    "kind": "museum",
+    "ref": "relation/10885738"
+  },
+  {
+    "name": "Patwa Haveli (government museum)",
+    "lat": 26.9162587,
+    "lon": 70.9147607,
+    "kind": "attraction",
+    "ref": "relation/10885735"
+  },
+  {
+    "name": "Vista forte",
+    "lat": 26.9169918,
+    "lon": 70.9148128,
+    "kind": "viewpoint",
+    "ref": "node/10600573105"
+  },
+  {
+    "name": "Sunset point",
+    "lat": 26.9197908,
+    "lon": 70.9109928,
+    "kind": "viewpoint",
+    "ref": "node/2803462735"
+  },
+  {
+    "name": "Folklore museum",
+    "lat": 26.909509,
+    "lon": 70.9206431,
+    "kind": "museum",
+    "ref": "node/353702975"
+  },
+  {
+    "name": "Prachin Bharat Multimedia Museum",
+    "lat": 24.6971356,
+    "lon": 84.9913411,
+    "kind": "museum",
+    "ref": "node/2789509306"
+  },
+  {
+    "name": "Shaiv Math",
+    "lat": 24.6974246,
+    "lon": 84.9941017,
+    "kind": "attraction",
+    "ref": "way/384871160"
+  },
+  {
+    "name": "Archaeological Museum",
+    "lat": 24.6948348,
+    "lon": 84.9874637,
+    "kind": "museum",
+    "ref": "way/312572546"
+  },
+  {
+    "name": "Totoro tree",
+    "lat": 24.7161961,
+    "lon": 85.0127849,
+    "kind": "attraction",
+    "ref": "node/3923326874"
+  },
+  {
+    "name": "Maa Mangla Gauri Temple",
+    "lat": 24.7749497,
+    "lon": 85.0024913,
+    "kind": "attraction",
+    "ref": "node/7045718085"
+  },
+  {
+    "name": "Jamune",
+    "lat": 24.8414307,
+    "lon": 84.9430119,
+    "kind": "viewpoint",
+    "ref": "node/4975353750"
+  },
+  {
+    "name": "Nalanda museum",
+    "lat": 25.135701,
+    "lon": 85.4483223,
+    "kind": "museum",
+    "ref": "node/2081745321"
+  },
+  {
+    "name": "Ajatashatru stupa",
+    "lat": 25.0181672,
+    "lon": 85.4207702,
+    "kind": "attraction",
+    "ref": "node/4891523823"
+  },
+  {
+    "name": "Buddhist museum",
+    "lat": 25.0050271,
+    "lon": 85.445251,
+    "kind": "museum",
+    "ref": "way/461519265"
+  },
+  {
+    "name": "Battle Ground of Jarasandh",
+    "lat": 24.9994939,
+    "lon": 85.4120287,
+    "kind": "attraction",
+    "ref": "node/5317553921"
+  },
+  {
+    "name": "Chowmahalla Palace",
+    "lat": 17.357542,
+    "lon": 78.4715662,
+    "kind": "attraction",
+    "ref": "way/116031164"
+  },
+  {
+    "name": "Muslim Graveyard",
+    "lat": 17.3700458,
+    "lon": 78.4747728,
+    "kind": "attraction",
+    "ref": "node/4684735889"
+  },
+  {
+    "name": "The Nizam's Museum",
+    "lat": 17.365044,
+    "lon": 78.4832699,
+    "kind": "museum",
+    "ref": "node/626897250"
+  },
+  {
+    "name": "Salar Jung Museum",
+    "lat": 17.3713514,
+    "lon": 78.4805563,
+    "kind": "museum",
+    "ref": "way/238284090"
+  },
+  {
+    "name": "alawa bibi",
+    "lat": 17.365647,
+    "lon": 78.4858885,
+    "kind": "attraction",
+    "ref": "node/626897221"
+  },
+  {
+    "name": "Maze",
+    "lat": 17.3763173,
+    "lon": 78.4836619,
+    "kind": "attraction",
+    "ref": "way/213636353"
+  },
+  {
+    "name": "Exhibition Grounds",
+    "lat": 17.38675,
+    "lon": 78.4704712,
+    "kind": "attraction",
+    "ref": "node/626940817"
+  },
+  {
+    "name": "Nehru Zoological Park",
+    "lat": 17.3514202,
+    "lon": 78.4454676,
+    "kind": "zoo",
+    "ref": "way/27937605"
+  },
+  {
+    "name": "Tribal Museum",
+    "lat": 17.4031557,
+    "lon": 78.4503771,
+    "kind": "museum",
+    "ref": "way/357586185"
+  },
+  {
+    "name": "Wax De goa",
+    "lat": 15.5002535,
+    "lon": 73.9138255,
+    "kind": "museum",
+    "ref": "way/430170196"
+  },
+  {
+    "name": "Archeological Museum",
+    "lat": 15.5030859,
+    "lon": 73.9108979,
+    "kind": "museum",
+    "ref": "node/4532503789"
+  },
+  {
+    "name": "Archiepiscopal Palace",
+    "lat": 15.5038839,
+    "lon": 73.9116483,
+    "kind": "museum",
+    "ref": "way/201244223"
+  },
+  {
+    "name": "Agro-Ecotourism Center",
+    "lat": 15.5000464,
+    "lon": 73.9160264,
+    "kind": "attraction",
+    "ref": "way/1349252611"
+  },
+  {
+    "name": "Museum of Christian Art",
+    "lat": 15.5012472,
+    "lon": 73.9069533,
+    "kind": "museum",
+    "ref": "node/11623115969"
+  },
+  {
+    "name": "Arch of Viceroys",
+    "lat": 15.5057726,
+    "lon": 73.9136199,
+    "kind": "attraction",
+    "ref": "way/1349279010"
+  },
+  {
+    "name": "Gate of St. Paul's College",
+    "lat": 15.4993004,
+    "lon": 73.9182525,
+    "kind": "attraction",
+    "ref": "way/1349157733"
+  },
+  {
+    "name": "Mandovi River Viewpoint",
+    "lat": 15.5018725,
+    "lon": 73.9045076,
+    "kind": "viewpoint",
+    "ref": "node/12481087740"
+  },
+  {
+    "name": "Solar Souto Maior",
+    "lat": 15.4997162,
+    "lon": 73.8940879,
+    "kind": "museum",
+    "ref": "way/1349153514"
+  },
+  {
+    "name": "Jallianwala Bagh",
+    "lat": 31.6205334,
+    "lon": 74.8803107,
+    "kind": "attraction",
+    "ref": "way/39800812"
+  },
+  {
+    "name": "The Martyr's Gallery",
+    "lat": 31.6211649,
+    "lon": 74.8804706,
+    "kind": "attraction",
+    "ref": "node/2592595804"
+  },
+  {
+    "name": "Maharaja Ranjit Singh",
+    "lat": 31.6238514,
+    "lon": 74.8795652,
+    "kind": "attraction",
+    "ref": "node/5093950623"
+  },
+  {
+    "name": "Partition Museum",
+    "lat": 31.6257024,
+    "lon": 74.87905,
+    "kind": "museum",
+    "ref": "node/5419504322"
+  },
+  {
+    "name": "Company Bagh",
+    "lat": 31.6385317,
+    "lon": 74.8794136,
+    "kind": "attraction",
+    "ref": "way/30055082"
+  },
+  {
+    "name": "Maharaja Ranjit Singh Panorama",
+    "lat": 31.6405679,
+    "lon": 74.8764233,
+    "kind": "museum",
+    "ref": "way/253313914"
+  },
+  {
+    "name": "Golden Gate",
+    "lat": 31.6057546,
+    "lon": 74.9331699,
+    "kind": "attraction",
+    "ref": "way/643460689"
+  },
+  {
+    "name": "Sadda Pind",
+    "lat": 31.6437328,
+    "lon": 74.8128239,
+    "kind": "attraction",
+    "ref": "node/4599752652"
+  },
+  {
+    "name": "Academy of Fine Arts",
+    "lat": 22.5429344,
+    "lon": 88.3454963,
+    "kind": "gallery",
+    "ref": "way/362945043"
+  },
+  {
+    "name": "Nehru Children's Museum",
+    "lat": 22.5425282,
+    "lon": 88.3471238,
+    "kind": "museum",
+    "ref": "way/362945041"
+  },
+  {
+    "name": "Ahuja Museum for Arts",
+    "lat": 22.5380906,
+    "lon": 88.3492339,
+    "kind": "museum",
+    "ref": "node/4742888721"
+  },
+  {
+    "name": "Harrington Street Arts Centre",
+    "lat": 22.5472837,
+    "lon": 88.3522495,
+    "kind": "attraction",
+    "ref": "node/4742846622"
+  },
+  {
+    "name": "Netaji Bhavan",
+    "lat": 22.5375253,
+    "lon": 88.3510122,
+    "kind": "museum",
+    "ref": "way/358782035"
+  },
+  {
+    "name": "Indian Museum",
+    "lat": 22.5576194,
+    "lon": 88.3509607,
+    "kind": "museum",
+    "ref": "relation/2900062"
+  },
+  {
+    "name": "Michael Madhusudan Das Statue",
+    "lat": 22.5594173,
+    "lon": 88.3461762,
+    "kind": "attraction",
+    "ref": "node/10285627429"
+  },
+  {
+    "name": "Pritalata Waddedar Statue",
+    "lat": 22.5595671,
+    "lon": 88.345775,
+    "kind": "attraction",
+    "ref": "node/10285613144"
+  },
+  {
+    "name": "Tai Museum",
+    "lat": 26.9918361,
+    "lon": 94.6293173,
+    "kind": "museum",
+    "ref": "node/1937741281"
+  },
+  {
+    "name": "Talatal Ghar",
+    "lat": 26.9652374,
+    "lon": 94.6246668,
+    "kind": "attraction",
+    "ref": "way/155294111"
+  },
+  {
+    "name": "Charaideo Maidams",
+    "lat": 26.9406499,
+    "lon": 94.8757447,
+    "kind": "attraction",
+    "ref": "way/1564715652"
+  },
+  {
+    "name": "Achabal Mughal Garden",
+    "lat": 33.683139,
+    "lon": 75.2220061,
+    "kind": "attraction",
+    "ref": "way/230492912"
+  },
+  {
+    "name": "Kokernag Spring Botanical Garden",
+    "lat": 33.5875715,
+    "lon": 75.2963849,
+    "kind": "attraction",
+    "ref": "way/230497009"
+  },
+  {
+    "name": "Verinag Spring",
+    "lat": 33.5348803,
+    "lon": 75.2495939,
+    "kind": "attraction",
+    "ref": "relation/3090925"
+  },
+  {
+    "name": "Maharaja Swathi Thirunal's Palace",
+    "lat": 8.4823679,
+    "lon": 76.9453767,
+    "kind": "attraction",
+    "ref": "relation/19399690"
+  },
+  {
+    "name": "Sri Swathi Thirunal Museum",
+    "lat": 8.4811421,
+    "lon": 76.9452898,
+    "kind": "museum",
+    "ref": "relation/19399689"
+  },
+  {
+    "name": "Sunil's Wax Museum",
+    "lat": 8.4806144,
+    "lon": 76.9450562,
+    "kind": "museum",
+    "ref": "node/7130179780"
+  },
+  {
+    "name": "H.H Uthradam Thirunal Marthanda Varma Chithralayam",
+    "lat": 8.4811361,
+    "lon": 76.9458389,
+    "kind": "museum",
+    "ref": "way/798605966"
+  },
+  {
+    "name": "East Fort",
+    "lat": 8.4827845,
+    "lon": 76.9472866,
+    "kind": "attraction",
+    "ref": "way/1418125299"
+  },
+  {
+    "name": "West Fort",
+    "lat": 8.4835728,
+    "lon": 76.9391924,
+    "kind": "attraction",
+    "ref": "node/309600811"
+  },
+  {
+    "name": "Palm-leaf Manuscript Museum",
+    "lat": 8.4862628,
+    "lon": 76.9402699,
+    "kind": "museum",
+    "ref": "node/13727034349"
+  },
+  {
+    "name": "Trivandrum",
+    "lat": 8.4871538,
+    "lon": 76.9476994,
+    "kind": "attraction",
+    "ref": "node/5694111528"
+  },
+  {
+    "name": "Jehangir Art Gallery",
+    "lat": 18.9272846,
+    "lon": 72.8317177,
+    "kind": "gallery",
+    "ref": "way/206808197"
+  },
+  {
+    "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+    "lat": 18.9268827,
+    "lon": 72.8326589,
+    "kind": "museum",
+    "ref": "way/206808196"
+  },
+  {
+    "name": "National Gallery of Modern Art",
+    "lat": 18.9258376,
+    "lon": 72.8313854,
+    "kind": "museum",
+    "ref": "node/1973436453"
+  },
+  {
+    "name": "Go Bonkers",
+    "lat": 18.9142991,
+    "lon": 72.8261446,
+    "kind": "theme park",
+    "ref": "node/4048579847"
+  },
+  {
+    "name": "Nehru Enclave Clothes Market",
+    "lat": 28.5483543,
+    "lon": 77.2520105,
+    "kind": "attraction",
+    "ref": "node/6794993737"
+  },
+  {
+    "name": "Tushar Chauhan Jasola",
+    "lat": 28.5464024,
+    "lon": 77.2930918,
+    "kind": "attraction",
+    "ref": "node/10803109780"
+  },
+  {
+    "name": "Barber's Tomb",
+    "lat": 28.5922672,
+    "lon": 77.2518982,
+    "kind": "attraction",
+    "ref": "way/220385656"
+  },
+  {
+    "name": "Tughlakabad Fort",
+    "lat": 28.513965,
+    "lon": 77.2599641,
+    "kind": "attraction",
+    "ref": "way/102684251"
+  },
+  {
+    "name": "East Pavilion",
+    "lat": 28.5933085,
+    "lon": 77.25254,
+    "kind": "attraction",
+    "ref": "node/7040083886"
+  },
+  {
+    "name": "North Pavilion",
+    "lat": 28.5947986,
+    "lon": 77.2506741,
+    "kind": "attraction",
+    "ref": "way/403809790"
+  },
+  {
+    "name": "Red fort center",
+    "lat": 28.6561624,
+    "lon": 77.2401402,
+    "kind": "attraction",
+    "ref": "node/10262580128"
+  },
+  {
+    "name": "Freedom-Struggle Museum",
+    "lat": 28.6562309,
+    "lon": 77.2401503,
+    "kind": "museum",
+    "ref": "node/7514577467"
+  },
+  {
+    "name": "Indian War Memorial Museum",
+    "lat": 28.6558327,
+    "lon": 77.2409945,
+    "kind": "museum",
+    "ref": "node/7511711057"
+  },
+  {
+    "name": "Archeological Survey of India",
+    "lat": 28.6570924,
+    "lon": 77.2400049,
+    "kind": "museum",
+    "ref": "node/10262578319"
+  },
+  {
+    "name": "World War I museum",
+    "lat": 28.6573874,
+    "lon": 77.241963,
+    "kind": "museum",
+    "ref": "node/10867382805"
+  },
+  {
+    "name": "Pandara Market",
+    "lat": 28.6065176,
+    "lon": 77.2293612,
+    "kind": "attraction",
+    "ref": "node/6796761498"
+  },
+  {
+    "name": "Vigyan Bhavan",
+    "lat": 28.6109435,
+    "lon": 77.2206816,
+    "kind": "museum",
+    "ref": "way/44186073"
+  },
+  {
+    "name": "National Museum",
+    "lat": 28.6116207,
+    "lon": 77.2193092,
+    "kind": "museum",
+    "ref": "relation/17080654"
+  },
+  {
+    "name": "DAG",
+    "lat": 28.6181329,
+    "lon": 77.2193737,
+    "kind": "gallery",
+    "ref": "node/13942464002"
+  },
+  {
+    "name": "Laser Cut Steel Structure",
+    "lat": 28.6166999,
+    "lon": 77.240566,
+    "kind": "attraction",
+    "ref": "node/12409604217"
+  },
+  {
+    "name": "jewels gallery",
+    "lat": 26.9226505,
+    "lon": 75.8277839,
+    "kind": "gallery",
+    "ref": "node/11693024715"
+  },
+  {
+    "name": "Fateh Prakash Palace Museum",
+    "lat": 24.8919574,
+    "lon": 74.646859,
+    "kind": "museum",
+    "ref": "relation/7853639"
+  },
+  {
+    "name": "Meera Palace",
+    "lat": 24.8911746,
+    "lon": 74.6433169,
+    "kind": "attraction",
+    "ref": "way/782236604"
+  },
+  {
+    "name": "Rana Kumbha's Palace",
+    "lat": 24.8917834,
+    "lon": 74.6436218,
+    "kind": "attraction",
+    "ref": "way/562433361"
+  },
+  {
+    "name": "Kumbhalgarh",
+    "lat": 25.1480528,
+    "lon": 73.5827479,
+    "kind": "attraction",
+    "ref": "node/3952017383"
+  },
+  {
+    "name": "Adinath Temple",
+    "lat": 25.115698,
+    "lon": 73.4728504,
+    "kind": "attraction",
+    "ref": "way/264577838"
+  },
+  {
+    "name": "Ranakpur Temple",
+    "lat": 25.116021,
+    "lon": 73.4719411,
+    "kind": "attraction",
+    "ref": "node/7344511447"
+  },
+  {
+    "name": "Piplantri",
+    "lat": 25.1126233,
+    "lon": 73.7884986,
+    "kind": "attraction",
+    "ref": "node/2264430133"
+  },
+  {
+    "name": "Batman shooting Location",
+    "lat": 26.2999911,
+    "lon": 73.0185128,
+    "kind": "viewpoint",
+    "ref": "node/8116671341"
+  },
+  {
+    "name": "City View",
+    "lat": 26.2998093,
+    "lon": 73.020549,
+    "kind": "viewpoint",
+    "ref": "node/2008637312"
+  },
+  {
+    "name": "Natural Pond (Swimming Allowed)",
+    "lat": 26.2988036,
+    "lon": 73.0151346,
+    "kind": "attraction",
+    "ref": "node/6435944085"
+  },
+  {
+    "name": "Gulab Sagar viewpoint",
+    "lat": 26.2968396,
+    "lon": 73.0240767,
+    "kind": "viewpoint",
+    "ref": "node/2688046087"
+  },
+  {
+    "name": "Sardar market",
+    "lat": 26.2948104,
+    "lon": 73.0238553,
+    "kind": "attraction",
+    "ref": "node/3802084920"
+  },
+  {
+    "name": "Vulture Room",
+    "lat": 26.3042964,
+    "lon": 73.0171906,
+    "kind": "museum",
+    "ref": "node/12059844038"
+  },
+  {
+    "name": "Jaswant Thada",
+    "lat": 26.3043507,
+    "lon": 73.0253125,
+    "kind": "attraction",
+    "ref": "way/373401671"
+  },
+  {
+    "name": "Sojati gate",
+    "lat": 26.2885999,
+    "lon": 73.0239832,
+    "kind": "attraction",
+    "ref": "node/4685660693"
+  },
+  {
+    "name": "Mount Abu",
+    "lat": 24.592433,
+    "lon": 72.7081876,
+    "kind": "attraction",
+    "ref": "node/2846237707"
+  },
+  {
+    "name": "Toad Rock",
+    "lat": 24.5926698,
+    "lon": 72.7031429,
+    "kind": "attraction",
+    "ref": "node/3429879152"
+  },
+  {
+    "name": "Sunset Point",
+    "lat": 24.585235,
+    "lon": 72.6953497,
+    "kind": "viewpoint",
+    "ref": "node/1958892537"
+  },
+  {
+    "name": "Vallabhghat",
+    "lat": 20.8866796,
+    "lon": 70.4035434,
+    "kind": "viewpoint",
+    "ref": "node/4296666765"
+  },
+  {
+    "name": "Prabhas Patan Museum",
+    "lat": 20.8905242,
+    "lon": 70.4019528,
+    "kind": "museum",
+    "ref": "node/4296609541"
+  },
+  {
+    "name": "Aadri Beach",
+    "lat": 20.9595645,
+    "lon": 70.2791195,
+    "kind": "attraction",
+    "ref": "node/5338287522"
+  },
+  {
+    "name": "ચોરવાડ",
+    "lat": 21.0303675,
+    "lon": 70.234148,
+    "kind": "attraction",
+    "ref": "node/5463961623"
+  },
+  {
+    "name": "GOVARDHAN ART GALLERY",
+    "lat": 22.2389626,
+    "lon": 68.9660152,
+    "kind": "gallery",
+    "ref": "way/1434048818"
+  },
+  {
+    "name": "Gomti River Viewpoint",
+    "lat": 22.2361501,
+    "lon": 68.9682408,
+    "kind": "viewpoint",
+    "ref": "node/12413875709"
+  },
+  {
+    "name": "Pandava Wells",
+    "lat": 22.2356804,
+    "lon": 68.9689975,
+    "kind": "attraction",
+    "ref": "node/7890166489"
+  },
+  {
+    "name": "રામજી આશ્રમ રામજી મંદિર",
+    "lat": 22.2358045,
+    "lon": 68.9656107,
+    "kind": "museum",
+    "ref": "way/1367672591"
+  },
+  {
+    "name": "Beach Point",
+    "lat": 22.2348824,
+    "lon": 68.9661626,
+    "kind": "attraction",
+    "ref": "node/12413875830"
+  },
+  {
+    "name": "Dwarka Scenic Point",
+    "lat": 22.2349859,
+    "lon": 68.9653167,
+    "kind": "viewpoint",
+    "ref": "node/12413875758"
+  },
+  {
+    "name": "Sea View point n°5",
+    "lat": 22.2357763,
+    "lon": 68.9644258,
+    "kind": "viewpoint",
+    "ref": "node/13175967765"
+  },
+  {
+    "name": "Mela",
+    "lat": 22.2381647,
+    "lon": 68.963336,
+    "kind": "theme park",
+    "ref": "node/13175976214"
+  },
+  {
+    "name": "Dholavira Museum",
+    "lat": 23.8854476,
+    "lon": 70.2167074,
+    "kind": "museum",
+    "ref": "way/686386106"
+  },
+  {
+    "name": "Fossil Trees",
+    "lat": 23.9397063,
+    "lon": 70.1882727,
+    "kind": "attraction",
+    "ref": "node/4002960020"
+  },
+  {
+    "name": "Kutch Fossil Park",
+    "lat": 23.9391646,
+    "lon": 70.1868506,
+    "kind": "attraction",
+    "ref": "way/1220438055"
+  },
+  {
+    "name": "Champaner-Pavagadh Archaeological Park",
+    "lat": 22.4647349,
+    "lon": 73.5154759,
+    "kind": "attraction",
+    "ref": "way/356363448"
+  },
+  {
+    "name": "Hathni mata water fall",
+    "lat": 22.3962729,
+    "lon": 73.6608174,
+    "kind": "attraction",
+    "ref": "node/4469766901"
+  },
+  {
+    "name": "Bhadra Fort",
+    "lat": 23.0239713,
+    "lon": 72.5812005,
+    "kind": "attraction",
+    "ref": "way/843168356"
+  },
+  {
+    "name": "Tomb of Ahmad Shah",
+    "lat": 23.0237937,
+    "lon": 72.5879246,
+    "kind": "attraction",
+    "ref": "way/460817473"
+  },
+  {
+    "name": "Mughli Bibi's Tomb",
+    "lat": 23.0237524,
+    "lon": 72.5891086,
+    "kind": "attraction",
+    "ref": "relation/6807854"
+  },
+  {
+    "name": "Sakar 2",
+    "lat": 23.0229657,
+    "lon": 72.5725025,
+    "kind": "attraction",
+    "ref": "node/440015517"
+  },
+  {
+    "name": "Harkuvar Setanin Haveli",
+    "lat": 23.0251644,
+    "lon": 72.5906633,
+    "kind": "attraction",
+    "ref": "way/49396521"
+  },
+  {
+    "name": "Sakar 4",
+    "lat": 23.0235187,
+    "lon": 72.5717901,
+    "kind": "attraction",
+    "ref": "node/440015518"
+  },
+  {
+    "name": "Bird Feeder",
+    "lat": 23.023616,
+    "lon": 72.5907685,
+    "kind": "attraction",
+    "ref": "node/632533513"
+  },
+  {
+    "name": "Deewanji Ni Haveli",
+    "lat": 23.0227013,
+    "lon": 72.5912404,
+    "kind": "attraction",
+    "ref": "way/522357001"
+  },
+  {
+    "name": "Chinna waddepalli lake",
+    "lat": 18.0065381,
+    "lon": 79.5999651,
+    "kind": "attraction",
+    "ref": "node/5154433216"
+  },
+  {
+    "name": "Warangal Fort",
+    "lat": 17.9563413,
+    "lon": 79.6154194,
+    "kind": "castle",
+    "ref": "way/280178528"
+  },
+  {
+    "name": "Kakatiya Zoological Park",
+    "lat": 17.9933397,
+    "lon": 79.5604173,
+    "kind": "zoo",
+    "ref": "way/280058224"
+  },
+  {
+    "name": "Hanuman Temple, Palampet",
+    "lat": 18.2677607,
+    "lon": 79.9409533,
+    "kind": "place of worship",
+    "ref": "node/6837577546"
+  },
+  {
+    "name": "Bla Laxmi temple - Bandaru pally",
+    "lat": 18.2149797,
+    "lon": 79.9250311,
+    "kind": "place of worship",
+    "ref": "node/6853049427"
+  },
+  {
+    "name": "Hanuman Temple, Bandaru Pally",
+    "lat": 18.2133445,
+    "lon": 79.9246879,
+    "kind": "place of worship",
+    "ref": "node/6837577563"
+  },
+  {
+    "name": "Sri Srinivasa Swamy Temple",
+    "lat": 18.1951263,
+    "lon": 79.981997,
+    "kind": "place of worship",
+    "ref": "node/12538057110"
+  },
+  {
+    "name": "Hanuman Temple",
+    "lat": 18.1957098,
+    "lon": 79.983444,
+    "kind": "place of worship",
+    "ref": "node/12538057111"
+  },
+  {
+    "name": "Anjaneya Swamy Temple, Bussapur",
+    "lat": 18.1784916,
+    "lon": 80.0809086,
+    "kind": "place of worship",
+    "ref": "node/6837577579"
+  },
+  {
+    "name": "Laknavaram Lake",
+    "lat": 18.1480225,
+    "lon": 80.0736356,
+    "kind": "lake",
+    "ref": "relation/1579478"
+  },
+  {
+    "name": "Gorlavedu Masjid",
+    "lat": 18.41025,
+    "lon": 79.7827,
+    "kind": "place of worship",
+    "ref": "node/6847914817"
+  },
+  {
+    "name": "Tomb of Abdullah Qutub Shah",
+    "lat": 17.3970586,
+    "lon": 78.3988423,
+    "kind": "attraction",
+    "ref": "way/975069736"
+  },
+  {
+    "name": "Taramati Baradari",
+    "lat": 17.375871,
+    "lon": 78.3786681,
+    "kind": "museum",
+    "ref": "way/790788316"
+  },
+  {
+    "name": "Kasu Brahmananda Reddy National Park",
+    "lat": 17.420234,
+    "lon": 78.4201043,
+    "kind": "attraction",
+    "ref": "way/28268610"
+  },
+  {
+    "name": "National Fisheries Development Board building",
+    "lat": 17.3417119,
+    "lon": 78.420614,
+    "kind": "attraction",
+    "ref": "way/358108314"
+  },
+  {
+    "name": "Rolex",
+    "lat": 17.4310473,
+    "lon": 78.4074614,
+    "kind": "attraction",
+    "ref": "node/7113998288"
+  },
+  {
+    "name": "Durgam Cheruvu",
+    "lat": 17.4310542,
+    "lon": 78.3899966,
+    "kind": "attraction",
+    "ref": "way/28131043"
+  },
+  {
+    "name": "Annapurna Studios",
+    "lat": 17.4285105,
+    "lon": 78.4236901,
+    "kind": "attraction",
+    "ref": "way/116436664"
+  },
+  {
+    "name": "Kalakriti art Gallery",
+    "lat": 17.416079,
+    "lon": 78.4434109,
+    "kind": "museum",
+    "ref": "node/7021221185"
+  },
+  {
+    "name": "State Art Gallery",
+    "lat": 17.4364708,
+    "lon": 78.3979683,
+    "kind": "gallery",
+    "ref": "way/122090771"
+  },
+  {
+    "name": "Lakshmivilas Heritage",
+    "lat": 11.3520916,
+    "lon": 79.555545,
+    "kind": "gallery",
+    "ref": "node/11088653417"
+  },
+  {
+    "name": "Srirangam Rajagopuram",
+    "lat": 10.8581798,
+    "lon": 78.6897158,
+    "kind": "attraction",
+    "ref": "way/96786098"
+  },
+  {
+    "name": "Tiruchchirappalli Rail Museum",
+    "lat": 10.7971964,
+    "lon": 78.6861225,
+    "kind": "museum",
+    "ref": "way/1096186846"
+  },
+  {
+    "name": "Karikala Chozhan Manimandapam",
+    "lat": 10.8332422,
+    "lon": 78.8198977,
+    "kind": "gallery",
+    "ref": "node/13419883429"
+  },
+  {
+    "name": "House of Kalam (APJ Abdul Kalam House/Museum)",
+    "lat": 9.284696,
+    "lon": 79.312316,
+    "kind": "museum",
+    "ref": "node/13985755002"
+  },
+  {
+    "name": "Gandhamadhana Parvatham",
+    "lat": 9.3028028,
+    "lon": 79.3053324,
+    "kind": "viewpoint",
+    "ref": "node/3931930713"
+  },
+  {
+    "name": "Kothandaramaswamy",
+    "lat": 9.2331119,
+    "lon": 79.3482776,
+    "kind": "viewpoint",
+    "ref": "node/11292003985"
+  },
+  {
+    "name": "Pamban Bridge",
+    "lat": 9.2833884,
+    "lon": 79.2052784,
+    "kind": "attraction",
+    "ref": "node/7997514344"
+  },
+  {
+    "name": "Danushkodi panorama",
+    "lat": 9.1502841,
+    "lon": 79.4491703,
+    "kind": "viewpoint",
+    "ref": "node/11292004022"
+  },
+  {
+    "name": "Kanchi Kudil",
+    "lat": 12.8398352,
+    "lon": 79.6960597,
+    "kind": "museum",
+    "ref": "node/1012073321"
+  },
+  {
+    "name": "Sri Venkateswara Museum",
+    "lat": 13.683924,
+    "lon": 79.3429891,
+    "kind": "museum",
+    "ref": "way/363079646"
+  },
+  {
+    "name": "Sila Thoranam",
+    "lat": 13.6863999,
+    "lon": 79.3412342,
+    "kind": "attraction",
+    "ref": "node/405392634"
+  },
+  {
+    "name": "Silathoranam Natural Stone Arch",
+    "lat": 13.6872841,
+    "lon": 79.3403002,
+    "kind": "attraction",
+    "ref": "node/13552282562"
+  },
+  {
+    "name": "Sree Vaari Mettu (Foot Path) Tirumala",
+    "lat": 13.6619568,
+    "lon": 79.3371873,
+    "kind": "attraction",
+    "ref": "node/6683533087"
+  },
+  {
+    "name": "Papanasivam Dam",
+    "lat": 13.719427,
+    "lon": 79.3446215,
+    "kind": "attraction",
+    "ref": "node/335876382"
+  },
+  {
+    "name": "Sri Venkateswara Zoological Park",
+    "lat": 13.6295157,
+    "lon": 79.3621981,
+    "kind": "zoo",
+    "ref": "way/1541201271"
+  },
+  {
+    "name": "Regional Science Centre, Tirupati",
+    "lat": 13.6431634,
+    "lon": 79.3985296,
+    "kind": "museum",
+    "ref": "way/1575708473"
+  },
+  {
+    "name": "waterfalls",
+    "lat": 13.7220631,
+    "lon": 79.4201135,
+    "kind": "attraction",
+    "ref": "node/335873353"
+  },
+  {
+    "name": "Jatayu Theme Park",
+    "lat": 13.8019124,
+    "lon": 77.6125757,
+    "kind": "theme park",
+    "ref": "way/790288267"
+  },
+  {
+    "name": "Lepakshi Nandi",
+    "lat": 13.8036944,
+    "lon": 77.6121996,
+    "kind": "attraction",
+    "ref": "way/368402948"
+  },
+  {
+    "name": "ProtoVillage",
+    "lat": 13.8442573,
+    "lon": 77.6739894,
+    "kind": "attraction",
+    "ref": "node/11716813742"
+  },
+  {
+    "name": "Gudibande Sunrise Viewpoint",
+    "lat": 13.6761227,
+    "lon": 77.7013582,
+    "kind": "viewpoint",
+    "ref": "node/7301528063"
+  },
+  {
+    "name": "Gauribidanuru",
+    "lat": 13.6114523,
+    "lon": 77.5167805,
+    "kind": "attraction",
+    "ref": "node/245623398"
+  },
+  {
+    "name": "Swami Parvananda Museum",
+    "lat": 19.7948645,
+    "lon": 85.8184055,
+    "kind": "museum",
+    "ref": "node/1051793849"
+  },
+  {
+    "name": "Model Beach",
+    "lat": 19.7976185,
+    "lon": 85.8343827,
+    "kind": "attraction",
+    "ref": "node/6422357485"
+  },
+  {
+    "name": "Vaital Mandir",
+    "lat": 20.2424712,
+    "lon": 85.8323277,
+    "kind": "attraction",
+    "ref": "node/7118696785"
+  },
+  {
+    "name": "Parsurameswara Temple",
+    "lat": 20.2431506,
+    "lon": 85.8390991,
+    "kind": "attraction",
+    "ref": "node/7403431290"
+  },
+  {
+    "name": "Odisha State Museum",
+    "lat": 20.2559165,
+    "lon": 85.8412618,
+    "kind": "museum",
+    "ref": "way/746487545"
+  },
+  {
+    "name": "odisha state musuem",
+    "lat": 20.2563247,
+    "lon": 85.8415091,
+    "kind": "museum",
+    "ref": "node/12551761129"
+  },
+  {
+    "name": "Kalabhoomi",
+    "lat": 20.2505155,
+    "lon": 85.8076136,
+    "kind": "museum",
+    "ref": "way/1325468077"
+  },
+  {
+    "name": "Kala Bhoomi Odisha Crafts Museum",
+    "lat": 20.25213,
+    "lon": 85.8075541,
+    "kind": "museum",
+    "ref": "node/13890852500"
+  },
+  {
+    "name": "Ekamra Haat",
+    "lat": 20.2771108,
+    "lon": 85.8402866,
+    "kind": "attraction",
+    "ref": "way/421695074"
+  },
+  {
+    "name": "Udayagiri",
+    "lat": 20.2628714,
+    "lon": 85.7859695,
+    "kind": "attraction",
+    "ref": "way/247803730"
+  },
+  {
+    "name": "Tribal Museum",
+    "lat": 20.2829994,
+    "lon": 85.8068514,
+    "kind": "museum",
+    "ref": "way/1530798985"
+  },
+  {
+    "name": "Regional Science Center",
+    "lat": 20.2939769,
+    "lon": 85.8325908,
+    "kind": "museum",
+    "ref": "way/26754691"
+  },
+  {
+    "name": "Balikanthia Kaaja",
+    "lat": 20.2725006,
+    "lon": 85.9180917,
+    "kind": "attraction",
+    "ref": "node/10288122126"
+  },
+  {
+    "name": "Ocean World Water Park",
+    "lat": 20.2946421,
+    "lon": 85.9429549,
+    "kind": "theme park",
+    "ref": "way/467083305"
+  },
+  {
+    "name": "Gujari Mahal (Archaeological Museum)",
+    "lat": 26.2341237,
+    "lon": 78.1705511,
+    "kind": "museum",
+    "ref": "node/4881093722"
+  },
+  {
+    "name": "Sasbahu",
+    "lat": 26.2236003,
+    "lon": 78.1704234,
+    "kind": "attraction",
+    "ref": "node/1109061745"
+  },
+  {
+    "name": "Thirtankars",
+    "lat": 26.2237281,
+    "lon": 78.1658908,
+    "kind": "attraction",
+    "ref": "node/1109061871"
+  },
+  {
+    "name": "Teli-ka-Mandir",
+    "lat": 26.2202948,
+    "lon": 78.1657079,
+    "kind": "attraction",
+    "ref": "node/1109061982"
+  },
+  {
+    "name": "Gwalior Zoo",
+    "lat": 26.2092613,
+    "lon": 78.1679362,
+    "kind": "zoo",
+    "ref": "way/295426489"
+  },
+  {
+    "name": "HH Maharaja Sir Jiwajirao Scindia Museum",
+    "lat": 26.2052037,
+    "lon": 78.1689471,
+    "kind": "museum",
+    "ref": "node/9917191083"
+  },
+  {
+    "name": "gandhi zoological park",
+    "lat": 26.2123933,
+    "lon": 78.2037423,
+    "kind": "zoo",
+    "ref": "node/10904527800"
+  },
+  {
+    "name": "Geoscience Museum",
+    "lat": 26.1986197,
+    "lon": 78.1484754,
+    "kind": "museum",
+    "ref": "way/1551970379"
+  },
+  {
+    "name": "Madan Kui Sarai",
+    "lat": 22.35489,
+    "lon": 75.396419,
+    "kind": "attraction",
+    "ref": "node/7369043187"
+  },
+  {
+    "name": "Foota temple",
+    "lat": 22.354524,
+    "lon": 75.396532,
+    "kind": "attraction",
+    "ref": "node/7369024090"
+  },
+  {
+    "name": "Ujala Baodi",
+    "lat": 22.3580595,
+    "lon": 75.3960308,
+    "kind": "attraction",
+    "ref": "node/7369024092"
+  },
+  {
+    "name": "Bhangi Darwaza",
+    "lat": 22.361932,
+    "lon": 75.395678,
+    "kind": "attraction",
+    "ref": "node/7369043286"
+  },
+  {
+    "name": "Nilkantheshwar Temple",
+    "lat": 22.348846,
+    "lon": 75.396485,
+    "kind": "attraction",
+    "ref": "node/7369043186"
+  },
+  {
+    "name": "Kamani Darwaza",
+    "lat": 22.3621526,
+    "lon": 75.3964536,
+    "kind": "attraction",
+    "ref": "node/7369042886"
+  },
+  {
+    "name": "Lohani Caves",
+    "lat": 22.3480839,
+    "lon": 75.3924899,
+    "kind": "attraction",
+    "ref": "node/5645875125"
+  },
+  {
+    "name": "Dharma Shala",
+    "lat": 22.348461,
+    "lon": 75.396145,
+    "kind": "attraction",
+    "ref": "node/7369043285"
+  },
+  {
+    "name": "Sawan Bhado",
+    "lat": 25.3513604,
+    "lon": 78.6400791,
+    "kind": "attraction",
+    "ref": "node/7315487848"
+  },
+  {
+    "name": "Ram-Raja",
+    "lat": 25.3508385,
+    "lon": 78.6397977,
+    "kind": "attraction",
+    "ref": "node/1109077126"
+  },
+  {
+    "name": "Shiv Temple STP",
+    "lat": 25.3545492,
+    "lon": 78.6455605,
+    "kind": "attraction",
+    "ref": "node/5222206523"
+  },
+  {
+    "name": "Ram Mandir",
+    "lat": 25.3508229,
+    "lon": 78.639273,
+    "kind": "attraction",
+    "ref": "node/5003725413"
+  },
+  {
+    "name": "Water Viewpoint",
+    "lat": 25.347423,
+    "lon": 78.6397014,
+    "kind": "viewpoint",
+    "ref": "node/5502542521"
+  },
+  {
+    "name": "Vanvasi temple STP",
+    "lat": 25.3588794,
+    "lon": 78.6474556,
+    "kind": "attraction",
+    "ref": "node/5222206223"
+  },
+  {
+    "name": "Deer Park",
+    "lat": 25.3826181,
+    "lon": 83.0236575,
+    "kind": "zoo",
+    "ref": "way/103172567"
+  },
+  {
+    "name": "Crocodiles",
+    "lat": 25.3824848,
+    "lon": 83.0261388,
+    "kind": "zoo",
+    "ref": "way/103176480"
+  },
+  {
+    "name": "Bodhi Tree",
+    "lat": 25.3808142,
+    "lon": 83.0269847,
+    "kind": "attraction",
+    "ref": "way/103173904"
+  },
+  {
+    "name": "Handicraft museum",
+    "lat": 25.3836114,
+    "lon": 82.9757451,
+    "kind": "museum",
+    "ref": "way/756285501"
+  },
+  {
+    "name": "Adi Keshava Ghat",
+    "lat": 25.3290192,
+    "lon": 83.0428908,
+    "kind": "attraction",
+    "ref": "node/1550241743"
+  },
+  {
+    "name": "Namo Ghat, var",
+    "lat": 25.3250742,
+    "lon": 83.0352029,
+    "kind": "attraction",
+    "ref": "node/11787312443"
+  },
+  {
+    "name": "New Prayers Hand Namo Ghat",
+    "lat": 25.3251322,
+    "lon": 83.0357052,
+    "kind": "attraction",
+    "ref": "node/13339830401"
+  },
+  {
+    "name": "Raj Ghat",
+    "lat": 25.3234066,
+    "lon": 83.0310405,
+    "kind": "attraction",
+    "ref": "node/1538127119"
+  },
+  {
+    "name": "Lucknow Museum of Heritage and Arts",
+    "lat": 26.8731539,
+    "lon": 80.9101045,
+    "kind": "museum",
+    "ref": "way/1366159503"
+  },
+  {
+    "name": "Husainabad Clock Tower",
+    "lat": 26.8740042,
+    "lon": 80.908006,
+    "kind": "attraction",
+    "ref": "way/214215447"
+  },
+  {
+    "name": "Hussainnabad Imambara (Hussainabad Picture Gallery)",
+    "lat": 26.8749968,
+    "lon": 80.9075408,
+    "kind": "museum",
+    "ref": "way/1269878461"
+  },
+  {
+    "name": "Chhota Imambara",
+    "lat": 26.8737325,
+    "lon": 80.904394,
+    "kind": "attraction",
+    "ref": "way/214212792"
+  },
+  {
+    "name": "1857 Memorial Museum",
+    "lat": 26.861453,
+    "lon": 80.9254275,
+    "kind": "museum",
+    "ref": "way/1461480937"
+  },
+  {
+    "name": "The Residency",
+    "lat": 26.860904,
+    "lon": 80.9258774,
+    "kind": "attraction",
+    "ref": "node/5839453488"
+  },
+  {
+    "name": "Safed Baradan",
+    "lat": 26.852334,
+    "lon": 80.9320508,
+    "kind": "attraction",
+    "ref": "node/5338661622"
+  },
+  {
+    "name": "Lucknow Bioscope",
+    "lat": 26.8519491,
+    "lon": 80.9341731,
+    "kind": "museum",
+    "ref": "way/1496440335"
+  },
+  {
+    "name": "Man Singh Astronomical Observatory",
+    "lat": 25.3088652,
+    "lon": 83.0110442,
+    "kind": "museum",
+    "ref": "node/1563505709"
+  },
+  {
+    "name": "Lalita Ghat",
+    "lat": 25.3096631,
+    "lon": 83.0128733,
+    "kind": "attraction",
+    "ref": "node/1538127096"
+  },
+  {
+    "name": "Meer Ghat",
+    "lat": 25.3086269,
+    "lon": 83.0118823,
+    "kind": "attraction",
+    "ref": "node/11787312461"
+  },
+  {
+    "name": "Jalasayi Ghat",
+    "lat": 25.3105516,
+    "lon": 83.0136803,
+    "kind": "attraction",
+    "ref": "node/1539343147"
+  },
+  {
+    "name": "Man Singh Palace",
+    "lat": 25.3077498,
+    "lon": 83.0107366,
+    "kind": "museum",
+    "ref": "relation/10884667"
+  },
+  {
+    "name": "Manikarnika Ghat(KOSTRI)",
+    "lat": 25.3107682,
+    "lon": 83.014021,
+    "kind": "attraction",
+    "ref": "node/1538127100"
+  },
+  {
+    "name": "Manmandir Ghat",
+    "lat": 25.3076571,
+    "lon": 83.0109847,
+    "kind": "attraction",
+    "ref": "node/988809590"
+  },
+  {
+    "name": "Dr. Rajendra Prasad Ghat",
+    "lat": 25.3071569,
+    "lon": 83.0106859,
+    "kind": "attraction",
+    "ref": "node/988809661"
+  },
+  {
+    "name": "Radha Laljiu Temple",
+    "lat": 23.073389,
+    "lon": 87.3269449,
+    "kind": "attraction",
+    "ref": "way/1268981232"
+  },
+  {
+    "name": "Ruined Deul Temple",
+    "lat": 23.073716,
+    "lon": 87.325279,
+    "kind": "attraction",
+    "ref": "node/7369024097"
+  },
+  {
+    "name": "Shyamray Temple",
+    "lat": 23.0710863,
+    "lon": 87.3240885,
+    "kind": "attraction",
+    "ref": "node/3947231555"
+  },
+  {
+    "name": "Large Stone Gateway",
+    "lat": 23.0743045,
+    "lon": 87.3262717,
+    "kind": "attraction",
+    "ref": "node/3947231664"
+  },
+  {
+    "name": "Bhairab Temple",
+    "lat": 23.074082,
+    "lon": 87.3247003,
+    "kind": "attraction",
+    "ref": "node/7369024096"
+  },
+  {
+    "name": "Small Stone Gateway",
+    "lat": 23.0747613,
+    "lon": 87.3258179,
+    "kind": "attraction",
+    "ref": "node/3947231665"
+  },
+  {
+    "name": "Deoanbati Shyamshundar Temple",
+    "lat": 23.075411,
+    "lon": 87.32341,
+    "kind": "attraction",
+    "ref": "node/7369042887"
+  },
+  {
+    "name": "Rasmancha",
+    "lat": 23.0682166,
+    "lon": 87.3221348,
+    "kind": "attraction",
+    "ref": "way/826029437"
+  },
+  {
+    "name": "Police Museum",
+    "lat": 9.95596,
+    "lon": 76.26,
+    "kind": "museum",
+    "ref": "node/1668506230"
+  },
+  {
+    "name": "OED gallery",
+    "lat": 9.9622072,
+    "lon": 76.2579781,
+    "kind": "gallery",
+    "ref": "node/4808923123"
+  },
+  {
+    "name": "Suresh Art Gallery",
+    "lat": 9.9623929,
+    "lon": 76.2584392,
+    "kind": "gallery",
+    "ref": "way/798978582"
+  },
+  {
+    "name": "BC Gallery",
+    "lat": 9.9622261,
+    "lon": 76.2575328,
+    "kind": "gallery",
+    "ref": "node/4639391595"
+  },
+  {
+    "name": "Papavinashanathirtham",
+    "lat": 9.9565352,
+    "lon": 76.2514644,
+    "kind": "attraction",
+    "ref": "way/589501803"
+  },
+  {
+    "name": "Dhobi Khana",
+    "lat": 9.9515138,
+    "lon": 76.2440729,
+    "kind": "attraction",
+    "ref": "node/6357739885"
+  },
+  {
+    "name": "Aspinwall House",
+    "lat": 9.9686346,
+    "lon": 76.2465405,
+    "kind": "attraction",
+    "ref": "way/722975378"
+  },
+  {
+    "name": "Kerala Kathakali Centre",
+    "lat": 9.9638915,
+    "lon": 76.242808,
+    "kind": "attraction",
+    "ref": "way/389522750"
+  },
+  {
+    "name": "Jaganmohan Palace and Art Gallery",
+    "lat": 12.3067913,
+    "lon": 76.6496845,
+    "kind": "gallery",
+    "ref": "way/316324348"
+  },
+  {
+    "name": "KPC Glass House",
+    "lat": 12.310159,
+    "lon": 76.6480638,
+    "kind": "attraction",
+    "ref": "node/3390746047"
+  },
+  {
+    "name": "The Largest Tyre of India",
+    "lat": 12.3132167,
+    "lon": 76.6518592,
+    "kind": "attraction",
+    "ref": "node/11704288319"
+  },
+  {
+    "name": "Indira Gandhi Rashtriya Manav Sangrahalaya",
+    "lat": 12.3144962,
+    "lon": 76.6575199,
+    "kind": "museum",
+    "ref": "way/426391244"
+  },
+  {
+    "name": "Asar Mahal",
+    "lat": 16.825928,
+    "lon": 75.722341,
+    "kind": "attraction",
+    "ref": "way/140321498"
+  },
+  {
+    "name": "Aquarium",
+    "lat": 16.8285453,
+    "lon": 75.721254,
+    "kind": "museum",
+    "ref": "node/4563309692"
+  },
+  {
+    "name": "Methar Mahal",
+    "lat": 16.8229008,
+    "lon": 75.7223928,
+    "kind": "attraction",
+    "ref": "node/7041526285"
+  },
+  {
+    "name": "Ancient Mosque",
+    "lat": 16.8279436,
+    "lon": 75.7204467,
+    "kind": "attraction",
+    "ref": "node/7400097786"
+  },
+  {
+    "name": "Gagan Mahal",
+    "lat": 16.8274186,
+    "lon": 75.7201047,
+    "kind": "attraction",
+    "ref": "node/7400097787"
+  },
+  {
+    "name": "Anand Mahal",
+    "lat": 16.8264006,
+    "lon": 75.7196856,
+    "kind": "attraction",
+    "ref": "node/5305559830"
+  },
+  {
+    "name": "Bara Kaman",
+    "lat": 16.830318,
+    "lon": 75.7183047,
+    "kind": "attraction",
+    "ref": "way/398884791"
+  },
+  {
+    "name": "Sringeri Sharada Peeth( Shankar math)",
+    "lat": 16.8100847,
+    "lon": 75.7340283,
+    "kind": "attraction",
+    "ref": "node/6105744788"
+  },
+  {
+    "name": "Museum cum Aquarium",
+    "lat": 11.6718783,
+    "lon": 92.7468253,
+    "kind": "aquarium",
+    "ref": "way/410790442"
+  },
+  {
+    "name": "Smrutika",
+    "lat": 11.6738777,
+    "lon": 92.7613798,
+    "kind": "museum",
+    "ref": "way/1229848218"
+  },
+  {
+    "name": "Zonal Anthropological Museum",
+    "lat": 11.66438,
+    "lon": 92.7402326,
+    "kind": "museum",
+    "ref": "node/4092073763"
+  },
+  {
+    "name": "Mathoma Church Complex",
+    "lat": 11.6651,
+    "lon": 92.73266,
+    "kind": "attraction",
+    "ref": "node/293692113"
+  },
+  {
+    "name": "Joggers park",
+    "lat": 11.6565539,
+    "lon": 92.741258,
+    "kind": "attraction",
+    "ref": "node/11671061770"
+  },
+  {
+    "name": "Science Centre",
+    "lat": 11.6548003,
+    "lon": 92.7562878,
+    "kind": "museum",
+    "ref": "way/407174963"
+  },
+  {
+    "name": "Samudrika marine museum",
+    "lat": 11.6718288,
+    "lon": 92.7261233,
+    "kind": "museum",
+    "ref": "way/410453967"
+  },
+  {
+    "name": "Mini Zoo",
+    "lat": 11.67744,
+    "lon": 92.72536,
+    "kind": "zoo",
+    "ref": "node/293675271"
+  },
+  {
+    "name": "Soma Gompa",
+    "lat": 34.1643941,
+    "lon": 77.5846958,
+    "kind": "attraction",
+    "ref": "way/168837739"
+  },
+  {
+    "name": "Cemetery",
+    "lat": 34.168821,
+    "lon": 77.5821983,
+    "kind": "attraction",
+    "ref": "node/6031232191"
+  },
+  {
+    "name": "Mani-wall and gompa",
+    "lat": 34.1596878,
+    "lon": 77.5862428,
+    "kind": "attraction",
+    "ref": "node/5013727942"
+  },
+  {
+    "name": "Samkar Gompa",
+    "lat": 34.1741713,
+    "lon": 77.5854055,
+    "kind": "attraction",
+    "ref": "way/167863573"
+  },
+  {
+    "name": "Ladakh Rocks & Minerals museum",
+    "lat": 34.1742835,
+    "lon": 77.5856883,
+    "kind": "museum",
+    "ref": "node/3699683113"
+  },
+  {
+    "name": "Ladakh House",
+    "lat": 34.17546,
+    "lon": 77.5851025,
+    "kind": "museum",
+    "ref": "node/3699683100"
+  },
+  {
+    "name": "Shanti Stupa",
+    "lat": 34.1737551,
+    "lon": 77.5749382,
+    "kind": "attraction",
+    "ref": "way/167574960"
+  },
+  {
+    "name": "Spituk Parka lookout",
+    "lat": 34.1070341,
+    "lon": 77.5420307,
+    "kind": "viewpoint",
+    "ref": "node/2932140140"
+  },
+  {
+    "name": "Arch & Buddhist writtings on stone",
+    "lat": 34.0964304,
+    "lon": 77.6015774,
+    "kind": "attraction",
+    "ref": "node/5013716329"
+  },
+  {
+    "name": "Curved Buddha",
+    "lat": 34.0876131,
+    "lon": 77.6082789,
+    "kind": "attraction",
+    "ref": "node/12082174269"
+  },
+  {
+    "name": "Stok Palace",
+    "lat": 34.0730265,
+    "lon": 77.5486514,
+    "kind": "attraction",
+    "ref": "way/344088934"
+  },
+  {
+    "name": "Peng Teng Tso Lake",
+    "lat": 27.6396099,
+    "lon": 91.8559317,
+    "kind": "attraction",
+    "ref": "way/300991793"
+  },
+  {
+    "name": "Nuranang Waterfall",
+    "lat": 27.5887504,
+    "lon": 91.9823902,
+    "kind": "attraction",
+    "ref": "node/6966350185"
+  },
+  {
+    "name": "Sangestar Tso",
+    "lat": 27.7217413,
+    "lon": 91.8269062,
+    "kind": "attraction",
+    "ref": "node/6966344188"
+  },
+  {
+    "name": "Museum of Himachal Culture & Folk Arts",
+    "lat": 32.246144,
+    "lon": 77.1807712,
+    "kind": "museum",
+    "ref": "node/4347327289"
+  },
+  {
+    "name": "Manali viewpoint",
+    "lat": 32.24767,
+    "lon": 77.1941919,
+    "kind": "viewpoint",
+    "ref": "node/10925686827"
+  },
+  {
+    "name": "Aleo Viewpoint",
+    "lat": 32.2392046,
+    "lon": 77.1993592,
+    "kind": "viewpoint",
+    "ref": "node/9613364684"
+  },
+  {
+    "name": "Simsa viewpoint",
+    "lat": 32.2425278,
+    "lon": 77.2016468,
+    "kind": "viewpoint",
+    "ref": "node/9513784398"
+  },
+  {
+    "name": "Scenic meadow",
+    "lat": 32.2510467,
+    "lon": 77.1981396,
+    "kind": "viewpoint",
+    "ref": "node/11934879307"
+  },
+  {
+    "name": "Manalsu valley viewpoint",
+    "lat": 32.2548061,
+    "lon": 77.1966819,
+    "kind": "viewpoint",
+    "ref": "node/9658615323"
+  },
+  {
+    "name": "Great Hadimba Weavers welfare",
+    "lat": 32.2571767,
+    "lon": 77.1761814,
+    "kind": "attraction",
+    "ref": "node/6746746088"
+  },
+  {
+    "name": "Manalsu Nala Viewpoint",
+    "lat": 32.2539751,
+    "lon": 77.167016,
+    "kind": "viewpoint",
+    "ref": "node/12871539665"
+  },
+  {
+    "name": "Kangra Fort",
+    "lat": 32.0873289,
+    "lon": 76.2551524,
+    "kind": "attraction",
+    "ref": "node/3212335148"
+  },
+  {
+    "name": "Dharamsala Tea Company",
+    "lat": 32.2084297,
+    "lon": 76.3089899,
+    "kind": "attraction",
+    "ref": "node/11052218305"
+  },
+  {
+    "name": "State War Memorial",
+    "lat": 32.2003015,
+    "lon": 76.3200943,
+    "kind": "museum",
+    "ref": "node/12698230501"
+  },
+  {
+    "name": "Museum of Kangra Art",
+    "lat": 32.2176714,
+    "lon": 76.3183812,
+    "kind": "museum",
+    "ref": "node/5621416621"
+  },
+  {
+    "name": "Sandeepany Himalayas",
+    "lat": 32.1762414,
+    "lon": 76.3598289,
+    "kind": "attraction",
+    "ref": "node/2371546649"
+  },
+  {
+    "name": "Men-Tsee-Khang Museum",
+    "lat": 32.2245029,
+    "lon": 76.3210569,
+    "kind": "museum",
+    "ref": "node/5621253222"
+  },
+  {
+    "name": "Naam Art Gallery",
+    "lat": 32.1886641,
+    "lon": 76.3573013,
+    "kind": "gallery",
+    "ref": "node/6501076729"
+  },
+  {
+    "name": "འགྲེམས་སྟོན། Musuem",
+    "lat": 32.2257445,
+    "lon": 76.3245291,
+    "kind": "museum",
+    "ref": "way/684906497"
+  },
+  {
+    "name": "Gue Mummy Lama Tomb",
+    "lat": 32.1328255,
+    "lon": 78.5641659,
+    "kind": "attraction",
+    "ref": "way/368135038"
+  },
+  {
+    "name": "Balaari Top (4.737m)",
+    "lat": 32.1363432,
+    "lon": 78.1739885,
+    "kind": "viewpoint",
+    "ref": "node/5860719386"
+  },
+  {
+    "name": "Indus River Viewpoint",
+    "lat": 34.2229664,
+    "lon": 77.176967,
+    "kind": "viewpoint",
+    "ref": "node/5336966421"
+  },
+  {
+    "name": "Petroglyph park",
+    "lat": 34.2409359,
+    "lon": 77.152802,
+    "kind": "attraction",
+    "ref": "node/6819042885"
+  },
+  {
+    "name": "Confluence",
+    "lat": 34.1655995,
+    "lon": 77.3324226,
+    "kind": "attraction",
+    "ref": "node/11186129195"
+  },
+  {
+    "name": "Dakmar",
+    "lat": 34.3322483,
+    "lon": 77.0573419,
+    "kind": "attraction",
+    "ref": "node/9880707184"
+  },
+  {
+    "name": "Zanskar-Indus joint viewpoint",
+    "lat": 34.1667487,
+    "lon": 77.33508,
+    "kind": "viewpoint",
+    "ref": "node/3699684027"
+  },
+  {
+    "name": "Magnetic Hill",
+    "lat": 34.1709853,
+    "lon": 77.3524824,
+    "kind": "attraction",
+    "ref": "node/1942464309"
+  },
+  {
+    "name": "Chardi Kala",
+    "lat": 34.1907302,
+    "lon": 77.3759213,
+    "kind": "viewpoint",
+    "ref": "node/5013728225"
+  },
+  {
+    "name": "Nanak Hill",
+    "lat": 34.1908504,
+    "lon": 77.3761812,
+    "kind": "attraction",
+    "ref": "node/5013726034"
+  },
+  {
+    "name": "Mani-wall",
+    "lat": 34.0512415,
+    "lon": 77.6675468,
+    "kind": "attraction",
+    "ref": "way/1209951555"
+  },
+  {
+    "name": "View on Shey Palace",
+    "lat": 33.9949344,
+    "lon": 77.6998763,
+    "kind": "viewpoint",
+    "ref": "node/5361167922"
+  },
+  {
+    "name": "Chandazik Gompa",
+    "lat": 34.1658066,
+    "lon": 77.5879015,
+    "kind": "attraction",
+    "ref": "way/168001251"
+  },
+  {
+    "name": "Central Asian Museum",
+    "lat": 34.1652367,
+    "lon": 77.5848945,
+    "kind": "museum",
+    "ref": "node/4390123390"
+  },
+  {
+    "name": "Gomukh, Ice Cave",
+    "lat": 30.9257397,
+    "lon": 79.0818205,
+    "kind": "attraction",
+    "ref": "node/1188283230"
+  },
+  {
+    "name": "Alokananda Snout",
+    "lat": 30.7831509,
+    "lon": 79.4125794,
+    "kind": "attraction",
+    "ref": "node/4991898978"
+  },
+  {
+    "name": "Satopanth Lake",
+    "lat": 30.7435922,
+    "lon": 79.3566814,
+    "kind": "attraction",
+    "ref": "way/221415627"
+  },
+  {
+    "name": "Garosu",
+    "lat": 29.6228209,
+    "lon": 79.6656623,
+    "kind": "viewpoint",
+    "ref": "node/5299647821"
+  },
+  {
+    "name": "Water hole",
+    "lat": 29.6814697,
+    "lon": 79.7237808,
+    "kind": "viewpoint",
+    "ref": "node/2802900842"
+  },
+  {
+    "name": "View Point overlooking Katdhara Village",
+    "lat": 29.6917378,
+    "lon": 79.7631138,
+    "kind": "viewpoint",
+    "ref": "node/2802881649"
+  },
+  {
+    "name": "Zero point BINSAR",
+    "lat": 29.7073508,
+    "lon": 79.7536503,
+    "kind": "viewpoint",
+    "ref": "node/2802881651"
+  },
+  {
+    "name": "Ranikhet view point",
+    "lat": 29.6433925,
+    "lon": 79.4357185,
+    "kind": "viewpoint",
+    "ref": "node/4535329591"
+  },
+  {
+    "name": "Chali Ki Jali",
+    "lat": 29.4748388,
+    "lon": 79.6432405,
+    "kind": "attraction",
+    "ref": "node/8367396771"
+  },
+  {
+    "name": "Abandand Cottage",
+    "lat": 29.4745932,
+    "lon": 79.6436275,
+    "kind": "attraction",
+    "ref": "way/900788443"
+  },
+  {
+    "name": "IVRI Round About",
+    "lat": 29.4723035,
+    "lon": 79.6480723,
+    "kind": "attraction",
+    "ref": "node/8367669741"
+  },
+  {
+    "name": "Kurukshetra Panorama and Science Centre",
+    "lat": 29.965844,
+    "lon": 76.8334216,
+    "kind": "museum",
+    "ref": "node/4198302595"
+  },
+  {
+    "name": "Science Museum",
+    "lat": 29.9660171,
+    "lon": 76.8341224,
+    "kind": "museum",
+    "ref": "way/868050172"
+  },
+  {
+    "name": "Shri Krishna Museum",
+    "lat": 29.9653383,
+    "lon": 76.8341588,
+    "kind": "museum",
+    "ref": "way/868050171"
+  },
+  {
+    "name": "Shri Krishna Arjun Rath",
+    "lat": 29.9617237,
+    "lon": 76.8273481,
+    "kind": "attraction",
+    "ref": "node/8091186918"
+  },
+  {
+    "name": "Brahma sarovar",
+    "lat": 29.961277,
+    "lon": 76.8274,
+    "kind": "attraction",
+    "ref": "way/598287597"
+  },
+  {
+    "name": "Dharohar",
+    "lat": 29.9611067,
+    "lon": 76.8192691,
+    "kind": "museum",
+    "ref": "way/868052618"
+  },
+  {
+    "name": "Ban Ganga",
+    "lat": 29.9667688,
+    "lon": 76.7995395,
+    "kind": "attraction",
+    "ref": "node/8091294236"
+  },
+  {
+    "name": "Jyotisar",
+    "lat": 29.961699,
+    "lon": 76.771363,
+    "kind": "attraction",
+    "ref": "node/8091211382"
+  },
+  {
+    "name": "Punjab & Haryana Vidhan Sabha",
+    "lat": 30.761021,
+    "lon": 76.8031982,
+    "kind": "attraction",
+    "ref": "way/129779710"
+  },
+  {
+    "name": "Open Hand Monument",
+    "lat": 30.7590932,
+    "lon": 76.807404,
+    "kind": "attraction",
+    "ref": "node/1431104888"
+  },
+  {
+    "name": "Punjab and Haryana High Court",
+    "lat": 30.7572731,
+    "lon": 76.8066089,
+    "kind": "attraction",
+    "ref": "way/129779703"
+  },
+  {
+    "name": "High Court Museum",
+    "lat": 30.7559057,
+    "lon": 76.8052643,
+    "kind": "museum",
+    "ref": "node/2338505557"
+  },
+  {
+    "name": "Rock Garden",
+    "lat": 30.7531591,
+    "lon": 76.8061529,
+    "kind": "attraction",
+    "ref": "way/225022775"
+  },
+  {
+    "name": "Puppet Museum",
+    "lat": 30.7527692,
+    "lon": 76.8083677,
+    "kind": "museum",
+    "ref": "node/11905918056"
+  },
+  {
+    "name": "Bird Park",
+    "lat": 30.7506427,
+    "lon": 76.8117325,
+    "kind": "zoo",
+    "ref": "way/1284450692"
+  },
+  {
+    "name": "Maison Jeanneret Museum",
+    "lat": 30.7448179,
+    "lon": 76.807566,
+    "kind": "museum",
+    "ref": "node/5607340321"
+  },
+  {
+    "name": "Shri Harmandir Sahib",
+    "lat": 31.6199789,
+    "lon": 74.8765273,
+    "kind": "attraction",
+    "ref": "way/705233057"
+  },
+  {
+    "name": "Central Sikh Museum",
+    "lat": 31.6206274,
+    "lon": 74.8771665,
+    "kind": "museum",
+    "ref": "node/1195357167"
+  },
+  {
+    "name": "Chesmeshahi",
+    "lat": 34.0856769,
+    "lon": 74.8868865,
+    "kind": "viewpoint",
+    "ref": "node/773642980"
+  },
+  {
+    "name": "Indira Gandhi Memorial Tulip Garden",
+    "lat": 34.0966884,
+    "lon": 74.8808794,
+    "kind": "attraction",
+    "ref": "way/168100630"
+  },
+  {
+    "name": "Chashma shahi",
+    "lat": 34.06987,
+    "lon": 74.8624062,
+    "kind": "attraction",
+    "ref": "node/7826182327"
+  },
+  {
+    "name": "Shaw Art Palace",
+    "lat": 34.098438,
+    "lon": 74.8767891,
+    "kind": "gallery",
+    "ref": "node/9145039542"
+  },
+  {
+    "name": "Nehru Park",
+    "lat": 34.087901,
+    "lon": 74.8477053,
+    "kind": "attraction",
+    "ref": "way/229332964"
+  },
+  {
+    "name": "Shankaracharya Reserved Forest",
+    "lat": 34.0795311,
+    "lon": 74.8437378,
+    "kind": "viewpoint",
+    "ref": "node/1794589160"
+  },
+  {
+    "name": "Boat Tour",
+    "lat": 34.086088,
+    "lon": 74.8390516,
+    "kind": "attraction",
+    "ref": "node/5360974822"
+  },
+  {
+    "name": "Kashmir Government Arts Emporium",
+    "lat": 34.0822949,
+    "lon": 74.8333033,
+    "kind": "gallery",
+    "ref": "node/9145057344"
+  },
+  {
+    "name": "Zero Bridge",
+    "lat": 34.0699026,
+    "lon": 74.8300531,
+    "kind": "attraction",
+    "ref": "way/561884237"
+  },
+  {
+    "name": "Chinar Park",
+    "lat": 33.9619978,
+    "lon": 75.08313,
+    "kind": "theme park",
+    "ref": "node/10255820756"
+  },
+  {
+    "name": "Sukreshwar Ghat",
+    "lat": 26.1871964,
+    "lon": 91.7402039,
+    "kind": "attraction",
+    "ref": "node/1578252895"
+  },
+  {
+    "name": "Gateway of Assam",
+    "lat": 26.1872691,
+    "lon": 91.7404605,
+    "kind": "attraction",
+    "ref": "node/1577848322"
+  },
+  {
+    "name": "Assam State Museum",
+    "lat": 26.1852883,
+    "lon": 91.752382,
+    "kind": "museum",
+    "ref": "node/1577816061"
+  },
+  {
+    "name": "State Art Gallery",
+    "lat": 26.1849461,
+    "lon": 91.7538842,
+    "kind": "museum",
+    "ref": "node/1579094744"
+  },
+  {
+    "name": "Guwahati Planetarium",
+    "lat": 26.1914795,
+    "lon": 91.7519783,
+    "kind": "museum",
+    "ref": "node/1577816075"
+  },
+  {
+    "name": "Gandhi Mandap",
+    "lat": 26.177378,
+    "lon": 91.7681022,
+    "kind": "attraction",
+    "ref": "node/5968122694"
+  },
+  {
+    "name": "Assam State Zoo cum Botanical Garden",
+    "lat": 26.1632274,
+    "lon": 91.7807139,
+    "kind": "zoo",
+    "ref": "node/11687844571"
+  },
+  {
+    "name": "Deepor Beel viewing point",
+    "lat": 26.1131717,
+    "lon": 91.6556097,
+    "kind": "viewpoint",
+    "ref": "node/5049494655"
+  },
+  {
+    "name": "King’s family house",
+    "lat": 26.7786204,
+    "lon": 95.0131276,
+    "kind": "attraction",
+    "ref": "node/14536504702"
+  },
+  {
+    "name": "View of hills",
+    "lat": 26.8407498,
+    "lon": 95.0801432,
+    "kind": "viewpoint",
+    "ref": "node/14531908604"
+  },
+  {
+    "name": "King’s house",
+    "lat": 26.7793601,
+    "lon": 95.0227045,
+    "kind": "attraction",
+    "ref": "node/14536543501"
+  },
+  {
+    "name": "Stone garden",
+    "lat": 25.5741522,
+    "lon": 92.2163781,
+    "kind": "attraction",
+    "ref": "way/366124310"
+  },
+  {
+    "name": "Nartiang Monoliths",
+    "lat": 25.5741988,
+    "lon": 92.2164609,
+    "kind": "attraction",
+    "ref": "node/5351785119"
+  },
+  {
+    "name": "Nongirong viewpoint",
+    "lat": 25.4272017,
+    "lon": 92.1159702,
+    "kind": "viewpoint",
+    "ref": "node/10570248225"
+  },
+  {
+    "name": "Kangla Palace",
+    "lat": 24.8089497,
+    "lon": 93.9425528,
+    "kind": "attraction",
+    "ref": "way/120515792"
+  },
+  {
+    "name": "Manipur State museum",
+    "lat": 24.8048608,
+    "lon": 93.9370419,
+    "kind": "museum",
+    "ref": "node/6822223885"
+  },
+  {
+    "name": "Archeological Museum",
+    "lat": 24.8115654,
+    "lon": 93.9423106,
+    "kind": "museum",
+    "ref": "node/6853138385"
+  },
+  {
+    "name": "Polo grounds",
+    "lat": 24.8064614,
+    "lon": 93.935663,
+    "kind": "attraction",
+    "ref": "node/6822230585"
+  },
+  {
+    "name": "Kangla Museum",
+    "lat": 24.8034622,
+    "lon": 93.9415187,
+    "kind": "museum",
+    "ref": "node/6853130687"
+  },
+  {
+    "name": "Rkcs Art Gallery And Museum",
+    "lat": 24.7960475,
+    "lon": 93.9358263,
+    "kind": "museum",
+    "ref": "node/10586334132"
+  },
+  {
+    "name": "Three Mothers Art Gallery",
+    "lat": 24.7939139,
+    "lon": 93.9504114,
+    "kind": "museum",
+    "ref": "node/7579982902"
+  },
+  {
+    "name": "Manipur Science Museum",
+    "lat": 24.8033909,
+    "lon": 93.9071467,
+    "kind": "museum",
+    "ref": "node/10586250821"
+  },
+  {
+    "name": "Haveli Museum",
+    "lat": 23.8427491,
+    "lon": 91.3449801,
+    "kind": "museum",
+    "ref": "node/6759130492"
+  },
+  {
+    "name": "Sepahijala Zoological Park",
+    "lat": 23.6728689,
+    "lon": 91.3200669,
+    "kind": "zoo",
+    "ref": "node/10264341178"
+  },
+  {
+    "name": "Kal Bhairab Temple",
+    "lat": 23.985928,
+    "lon": 91.1129215,
+    "kind": "attraction",
+    "ref": "node/4752755886"
+  },
+  {
+    "name": "Koatbarii Bishwaroad Main point",
+    "lat": 23.44699,
+    "lon": 91.1479727,
+    "kind": "attraction",
+    "ref": "node/10305036984"
+  },
+  {
+    "name": "Mainamati Museum",
+    "lat": 23.423594,
+    "lon": 91.1371979,
+    "kind": "museum",
+    "ref": "node/3955339124"
+  },
+  {
+    "name": "Magic Paradise Park",
+    "lat": 23.4126427,
+    "lon": 91.1313446,
+    "kind": "theme park",
+    "ref": "way/1356367522"
+  },
+  {
+    "name": "Chumpo museum (lotha tribe)",
+    "lat": 25.8422586,
+    "lon": 93.7642611,
+    "kind": "museum",
+    "ref": "way/1424935190"
+  },
+  {
+    "name": "Bird park",
+    "lat": 27.3018949,
+    "lon": 88.2514273,
+    "kind": "attraction",
+    "ref": "node/10836659605"
+  },
+  {
+    "name": "Sculpture Shed",
+    "lat": 27.3019401,
+    "lon": 88.2560041,
+    "kind": "museum",
+    "ref": "node/2110910174"
+  },
+  {
+    "name": "Tikjuk Viewpoint (SlynteR)",
+    "lat": 27.2989575,
+    "lon": 88.2533479,
+    "kind": "viewpoint",
+    "ref": "node/8597573417"
+  },
+  {
+    "name": "Kanchenjunga view from the gas station",
+    "lat": 27.3019189,
+    "lon": 88.2374585,
+    "kind": "viewpoint",
+    "ref": "node/10836720806"
+  },
+  {
+    "name": "Kanchenjunga view",
+    "lat": 27.3001754,
+    "lon": 88.2333521,
+    "kind": "viewpoint",
+    "ref": "node/10836720805"
+  },
+  {
+    "name": "Pelling Ropeway",
+    "lat": 27.3010574,
+    "lon": 88.2308067,
+    "kind": "viewpoint",
+    "ref": "node/11937239069"
+  },
+  {
+    "name": "Sky Walk",
+    "lat": 27.2968977,
+    "lon": 88.2195877,
+    "kind": "attraction",
+    "ref": "way/1229833636"
+  },
+  {
+    "name": "Kanchendzonga view from the skywalk",
+    "lat": 27.296911,
+    "lon": 88.2195775,
+    "kind": "viewpoint",
+    "ref": "node/10836658709"
+  },
+  {
+    "name": "Museum on third floor",
+    "lat": 27.3053317,
+    "lon": 88.2516561,
+    "kind": "museum",
+    "ref": "node/10836658708"
+  },
+  {
+    "name": "Malinithan Archaeological Museum",
+    "lat": 27.6588193,
+    "lon": 94.7134975,
+    "kind": "museum",
+    "ref": "way/1042225105"
+  },
+  {
+    "name": "Mizoram State Museum",
+    "lat": 23.7380398,
+    "lon": 92.7157935,
+    "kind": "museum",
+    "ref": "node/7992283488"
+  },
+  {
+    "name": "Mandaghat waterfall",
+    "lat": 21.9803203,
+    "lon": 81.0701958,
+    "kind": "viewpoint",
+    "ref": "node/10777506218"
+  },
+  {
+    "name": "Bhand Dewal",
+    "lat": 21.1951425,
+    "lon": 81.9695295,
+    "kind": "archaeological site",
+    "ref": "way/458780492"
+  },
+  {
+    "name": "khallari mata mandir",
+    "lat": 21.2055801,
+    "lon": 82.189525,
+    "kind": "place of worship",
+    "ref": "node/5316470930"
+  },
+  {
+    "name": "shiv mandir",
+    "lat": 21.2418174,
+    "lon": 82.3140323,
+    "kind": "place of worship",
+    "ref": "node/5320259677"
+  },
+  {
+    "name": "Kodar Reservoir",
+    "lat": 21.1877677,
+    "lon": 82.2195494,
+    "kind": "reservoir",
+    "ref": "way/58943275"
+  },
+  {
+    "name": "Mauliksha Temple",
+    "lat": 24.1552494,
+    "lon": 87.6752528,
+    "kind": "place of worship",
+    "ref": "node/12716686113"
+  },
+  {
+    "name": "Tarapith Temple",
+    "lat": 24.1131259,
+    "lon": 87.7965432,
+    "kind": "place of worship",
+    "ref": "node/12716686117"
+  },
+  {
+    "name": "Ekacakra",
+    "lat": 24.0659362,
+    "lon": 87.8444897,
+    "kind": "place of worship",
+    "ref": "node/5418189922"
+  },
+  {
+    "name": "RL Queen",
+    "lat": 23.3498591,
+    "lon": 85.3355594,
+    "kind": "attraction",
+    "ref": "node/9234130157"
+  },
+  {
+    "name": "Audrey house",
+    "lat": 23.3829088,
+    "lon": 85.3173817,
+    "kind": "gallery",
+    "ref": "way/1006814012"
+  },
+  {
+    "name": "Morabadi Museum",
+    "lat": 23.3940188,
+    "lon": 85.3334658,
+    "kind": "museum",
+    "ref": "node/2906737148"
+  },
+  {
+    "name": "Tagore hill",
+    "lat": 23.4014335,
+    "lon": 85.3380287,
+    "kind": "attraction",
+    "ref": "node/4613994091"
+  },
+  {
+    "name": "Fun Castle",
+    "lat": 23.4150792,
+    "lon": 85.2189696,
+    "kind": "theme park",
+    "ref": "way/517015530"
+  },
+  {
+    "name": "State Museum",
+    "lat": 23.3835735,
+    "lon": 85.3857433,
+    "kind": "museum",
+    "ref": "way/425646574"
+  },
+  {
+    "name": "Horhap Viewpoint",
+    "lat": 23.3230186,
+    "lon": 85.479622,
+    "kind": "attraction",
+    "ref": "node/13115855438"
+  },
+  {
+    "name": "Butterfly Park Ranchi",
+    "lat": 23.46603,
+    "lon": 85.4556982,
+    "kind": "zoo",
+    "ref": "way/1414314293"
+  },
+  {
+    "name": "Pilot Baba Ashram",
+    "lat": 24.9534456,
+    "lon": 84.0439287,
+    "kind": "attraction",
+    "ref": "way/916306133"
+  },
+  {
+    "name": "Nizamat Imambara",
+    "lat": 24.1884492,
+    "lon": 88.2685659,
+    "kind": "museum",
+    "ref": "relation/23134279"
+  },
+  {
+    "name": "Jain Family Merchant House 1850’s",
+    "lat": 24.2069943,
+    "lon": 88.2671661,
+    "kind": "attraction",
+    "ref": "node/6248373785"
+  },
+  {
+    "name": "Jampui Hills",
+    "lat": 24.0534967,
+    "lon": 92.277453,
+    "kind": "attraction",
+    "ref": "node/5243827925"
+  },
+  {
+    "name": "Iskcon Temple",
+    "lat": 24.3743323,
+    "lon": 92.1643329,
+    "kind": "place of worship",
+    "ref": "node/9217693017"
+  },
+  {
+    "name": "Kali bari",
+    "lat": 24.3798726,
+    "lon": 92.1626926,
+    "kind": "place of worship",
+    "ref": "node/9215488818"
+  },
+  {
+    "name": "Buddha Mandir",
+    "lat": 24.3841341,
+    "lon": 92.181694,
+    "kind": "place of worship",
+    "ref": "node/10587129405"
+  },
+  {
+    "name": "Bhabatarini Mondir",
+    "lat": 24.1618136,
+    "lon": 92.0428181,
+    "kind": "place of worship",
+    "ref": "node/9256452217"
+  },
+  {
+    "name": "Lalcherra Shiv Mandir",
+    "lat": 24.4263881,
+    "lon": 92.1922761,
+    "kind": "place of worship",
+    "ref": "node/9262779917"
+  },
+  {
+    "name": "Pemtala Kalibari",
+    "lat": 24.4469443,
+    "lon": 92.2266147,
+    "kind": "place of worship",
+    "ref": "node/9263000917"
+  },
+  {
+    "name": "kanha fun city",
+    "lat": 23.1368671,
+    "lon": 77.4928382,
+    "kind": "theme park",
+    "ref": "relation/14247565"
+  },
+  {
+    "name": "Rock Shelters of Bhimbetka",
+    "lat": 22.9384007,
+    "lon": 77.6133286,
+    "kind": "attraction",
+    "ref": "node/1109069325"
+  },
+  {
+    "name": "Bhimbetka Rock Shelters",
+    "lat": 22.937388,
+    "lon": 77.6112806,
+    "kind": "attraction",
+    "ref": "way/1356483557"
+  },
+  {
+    "name": "Premali wallance p ltd",
+    "lat": 23.2415481,
+    "lon": 77.4323233,
+    "kind": "attraction",
+    "ref": "node/5050012322"
+  },
+  {
+    "name": "kerwa dam",
+    "lat": 23.1674306,
+    "lon": 77.3727302,
+    "kind": "attraction",
+    "ref": "node/4374051897"
+  },
+  {
+    "name": "Regional Science Center",
+    "lat": 23.2362021,
+    "lon": 77.3898239,
+    "kind": "museum",
+    "ref": "way/377971793"
+  },
+  {
+    "name": "Jan Jati Sangralay - Tribal musuem",
+    "lat": 23.2342772,
+    "lon": 77.3848698,
+    "kind": "museum",
+    "ref": "node/5180316402"
+  },
+  {
+    "name": "Tribal museum",
+    "lat": 23.2346838,
+    "lon": 77.3850531,
+    "kind": "museum",
+    "ref": "node/4116282429"
+  },
+  {
+    "name": "Jhansi Fort Grounds",
+    "lat": 25.4583918,
+    "lon": 78.5755597,
+    "kind": "castle",
+    "ref": "way/1364324291"
+  },
+  {
+    "name": "Teen Dasi Mahal",
+    "lat": 25.3541352,
+    "lon": 78.6482035,
+    "kind": "castle",
+    "ref": "way/1177935393"
+  },
+  {
+    "name": "Raiman Daua Ki Kothi",
+    "lat": 25.3490941,
+    "lon": 78.6441684,
+    "kind": "ruins",
+    "ref": "node/5796109732"
+  },
+  {
+    "name": "Pitambara Peetha",
+    "lat": 25.6636262,
+    "lon": 78.4619658,
+    "kind": "place of worship",
+    "ref": "node/4701420848"
+  },
+  {
+    "name": "Bijasan Matta temple SAF Colony",
+    "lat": 25.6802232,
+    "lon": 78.4408777,
+    "kind": "place of worship",
+    "ref": "node/4706156031"
+  },
+  {
+    "name": "Karan Sagar",
+    "lat": 25.6684073,
+    "lon": 78.4718442,
+    "kind": "lake",
+    "ref": "way/476650727"
+  },
+  {
+    "name": "Ashnai Lake",
+    "lat": 25.6894266,
+    "lon": 78.4362594,
+    "kind": "lake",
+    "ref": "way/476647392"
+  },
+  {
+    "name": "Choti mata ka mandir",
+    "lat": 25.644259,
+    "lon": 78.4546915,
+    "kind": "place of worship",
+    "ref": "node/4701519596"
+  },
+  {
+    "name": "Balancing Reservoir",
+    "lat": 25.5907354,
+    "lon": 78.4698645,
+    "kind": "reservoir",
+    "ref": "way/504666760"
+  },
+  {
+    "name": "Sun Temple Balaji Unnao",
+    "lat": 25.5762872,
+    "lon": 78.6003814,
+    "kind": "place of worship",
+    "ref": "node/4701288060"
+  },
+  {
+    "name": "Archaeological Museum",
+    "lat": 24.6968784,
+    "lon": 78.3908379,
+    "kind": "museum",
+    "ref": "node/12596310729"
+  },
+  {
+    "name": "kasturi nagar Iffco",
+    "lat": 23.1885217,
+    "lon": 72.5563382,
+    "kind": "attraction",
+    "ref": "node/4292039992"
+  },
+  {
+    "name": "Ambapur Stepwell",
+    "lat": 23.1520417,
+    "lon": 72.6109998,
+    "kind": "attraction",
+    "ref": "way/1026135342"
+  },
+  {
+    "name": "Uvarsad Stepwell",
+    "lat": 23.2102009,
+    "lon": 72.5827095,
+    "kind": "attraction",
+    "ref": "way/997945860"
+  },
+  {
+    "name": "Divine child circle",
+    "lat": 23.1221233,
+    "lon": 72.5825561,
+    "kind": "attraction",
+    "ref": "node/4457351094"
+  },
+  {
+    "name": "Indroda Nature Park",
+    "lat": 23.1928037,
+    "lon": 72.6505269,
+    "kind": "zoo",
+    "ref": "way/244342863"
+  },
+  {
+    "name": "ONGC kalol",
+    "lat": 23.2159445,
+    "lon": 72.5199133,
+    "kind": "attraction",
+    "ref": "node/4292019196"
+  },
+  {
+    "name": "Narendra Modi Stadium",
+    "lat": 23.0917935,
+    "lon": 72.597333,
+    "kind": "attraction",
+    "ref": "way/776718456"
+  },
+  {
+    "name": "Indroda Broken Fort - K2",
+    "lat": 23.198784,
+    "lon": 72.6597295,
+    "kind": "attraction",
+    "ref": "way/997954236"
+  },
+  {
+    "name": "Tower  kalol",
+    "lat": 23.2452932,
+    "lon": 72.4978074,
+    "kind": "attraction",
+    "ref": "node/4301994190"
+  },
+  {
+    "name": "National Maritime Heritage Complex",
+    "lat": 22.4929471,
+    "lon": 72.2441946,
+    "kind": "museum",
+    "ref": "way/1218036863"
+  },
+  {
+    "name": "Holicha Mal",
+    "lat": 18.2348918,
+    "lon": 73.4418695,
+    "kind": "attraction",
+    "ref": "node/13678601872"
+  },
+  {
+    "name": "Hatti Khana",
+    "lat": 18.2355154,
+    "lon": 73.4419467,
+    "kind": "attraction",
+    "ref": "way/1492684868"
+  },
+  {
+    "name": "Takmak Tok",
+    "lat": 18.2407143,
+    "lon": 73.4421399,
+    "kind": "attraction",
+    "ref": "node/13678601862"
+  },
+  {
+    "name": "Mumbai Point",
+    "lat": 18.3855471,
+    "lon": 73.4255192,
+    "kind": "viewpoint",
+    "ref": "node/13649051826"
+  },
+  {
+    "name": "Goregaon Dam",
+    "lat": 18.1635162,
+    "lon": 73.2862258,
+    "kind": "viewpoint",
+    "ref": "node/14490441601"
+  },
+  {
+    "name": "Kal River Viewpoint",
+    "lat": 18.151277,
+    "lon": 73.2830148,
+    "kind": "viewpoint",
+    "ref": "node/14522774302"
+  },
+  {
+    "name": "Gold Valley Konkan Clock Tower",
+    "lat": 18.3976399,
+    "lon": 73.3752072,
+    "kind": "attraction",
+    "ref": "node/14498222501"
+  },
+  {
+    "name": "Zunzar Machi",
+    "lat": 18.2768734,
+    "lon": 73.6269607,
+    "kind": "attraction",
+    "ref": "node/13299504368"
+  },
+  {
+    "name": "Ravan Ki Khai",
+    "lat": 20.0223668,
+    "lon": 75.1792561,
+    "kind": "attraction",
+    "ref": "node/2525046176"
+  },
+  {
+    "name": "Vasundhara Science Centre",
+    "lat": 16.0133858,
+    "lon": 73.6349455,
+    "kind": "museum",
+    "ref": "way/1221480460"
+  },
+  {
+    "name": "Krishnagiri Fort",
+    "lat": 12.2584673,
+    "lon": 79.4056505,
+    "kind": "attraction",
+    "ref": "way/555716222"
+  },
+  {
+    "name": "Rock Paintings, Sethavarai, Sathiyamangalam",
+    "lat": 12.1663711,
+    "lon": 79.2504731,
+    "kind": "museum",
+    "ref": "way/1308774669"
+  },
+  {
+    "name": "Kappil Kodi",
+    "lat": 12.4179038,
+    "lon": 75.0154727,
+    "kind": "attraction",
+    "ref": "node/10814462523"
+  },
+  {
+    "name": "Thejaswini Hills",
+    "lat": 12.3942048,
+    "lon": 75.0949768,
+    "kind": "viewpoint",
+    "ref": "node/13022625301"
+  },
+  {
+    "name": "Chembirika rocks and beach",
+    "lat": 12.4499523,
+    "lon": 74.9984185,
+    "kind": "attraction",
+    "ref": "node/7476918262"
+  },
+  {
+    "name": "Coral Aquarium & Fishes",
+    "lat": 12.3808364,
+    "lon": 75.1012121,
+    "kind": "aquarium",
+    "ref": "node/9395266565"
+  },
+  {
+    "name": "Art Gallery",
+    "lat": 12.3130866,
+    "lon": 75.0901686,
+    "kind": "gallery",
+    "ref": "way/800646455"
+  },
+  {
+    "name": "Munambam hanging bridge",
+    "lat": 12.4806088,
+    "lon": 75.0794647,
+    "kind": "attraction",
+    "ref": "way/799291003"
+  },
+  {
+    "name": "Bekal Club",
+    "lat": 12.2736181,
+    "lon": 75.1138538,
+    "kind": "attraction",
+    "ref": "way/800934848"
+  },
+  {
+    "name": "Izzath Nagar",
+    "lat": 12.5373752,
+    "lon": 75.0076245,
+    "kind": "viewpoint",
+    "ref": "node/10584764805"
+  },
+  {
+    "name": "Bapu Museum",
+    "lat": 16.5080008,
+    "lon": 80.627559,
+    "kind": "museum",
+    "ref": "node/6249490985"
+  },
+  {
+    "name": "Statue of Social Justice",
+    "lat": 16.5072818,
+    "lon": 80.6314484,
+    "kind": "attraction",
+    "ref": "way/1343467575"
+  },
+  {
+    "name": "Pavan Aquarium & Pets",
+    "lat": 16.5353942,
+    "lon": 80.6356272,
+    "kind": "aquarium",
+    "ref": "node/11697416900"
+  },
+  {
+    "name": "Janasena Party office",
+    "lat": 16.5233672,
+    "lon": 80.6870468,
+    "kind": "museum",
+    "ref": "node/11696721005"
+  },
+  {
+    "name": "Prasadampadu Panchayath Office",
+    "lat": 16.5227101,
+    "lon": 80.6879406,
+    "kind": "museum",
+    "ref": "node/11696725150"
+  },
+  {
+    "name": "AADHAR SEVA KENDRAM",
+    "lat": 16.5226893,
+    "lon": 80.6880226,
+    "kind": "museum",
+    "ref": "node/11696743909"
+  },
+  {
+    "name": "AP State Seeds Development",
+    "lat": 16.5224694,
+    "lon": 80.6896771,
+    "kind": "museum",
+    "ref": "node/11696606751"
+  },
+  {
+    "name": "Kallam's House",
+    "lat": 16.3978712,
+    "lon": 80.6449113,
+    "kind": "attraction",
+    "ref": "node/5555374521"
+  },
+  {
+    "name": "NITW Logo",
+    "lat": 17.9874166,
+    "lon": 79.5307096,
+    "kind": "attraction",
+    "ref": "node/9363627865"
+  },
+  {
+    "name": "Bikana Chowpatty",
+    "lat": 28.0194914,
+    "lon": 73.32484,
+    "kind": "theme park",
+    "ref": "node/12384665006"
+  },
+  {
+    "name": "Kote Gate",
+    "lat": 28.0166223,
+    "lon": 73.3110373,
+    "kind": "attraction",
+    "ref": "way/1317043302"
+  },
+  {
+    "name": "Ganga Government Museum",
+    "lat": 28.016944,
+    "lon": 73.3285508,
+    "kind": "museum",
+    "ref": "way/624172236"
+  },
+  {
+    "name": "Central Art Gallery 2",
+    "lat": 28.0133944,
+    "lon": 73.3322518,
+    "kind": "gallery",
+    "ref": "node/9330577458"
+  },
+  {
+    "name": "Central Art Gallery",
+    "lat": 28.0137459,
+    "lon": 73.3327838,
+    "kind": "gallery",
+    "ref": "node/9330579704"
+  },
+  {
+    "name": "Rampuria Havelis",
+    "lat": 28.012188,
+    "lon": 73.3047159,
+    "kind": "attraction",
+    "ref": "node/7258020585"
+  },
+  {
+    "name": "Shree Sadul museum",
+    "lat": 28.0414231,
+    "lon": 73.3300552,
+    "kind": "museum",
+    "ref": "node/5472477341"
+  },
+  {
+    "name": "National Camel Research Centre",
+    "lat": 27.9788649,
+    "lon": 73.3609352,
+    "kind": "museum",
+    "ref": "node/7522681933"
+  },
+  {
+    "name": "Shergarh Fort",
+    "lat": 24.7093382,
+    "lon": 76.5423287,
+    "kind": "fort",
+    "ref": "node/8417739291"
+  },
+  {
+    "name": "Hinglajgarh Fort",
+    "lat": 24.6683438,
+    "lon": 75.7874648,
+    "kind": "fort",
+    "ref": "way/799726393"
+  },
+  {
+    "name": "Diu Museum (St. Thomas Church)",
+    "lat": 20.715566,
+    "lon": 70.989079,
+    "kind": "museum",
+    "ref": "way/187913700"
+  },
+  {
+    "name": "INS Khukri Museum",
+    "lat": 20.7191507,
+    "lon": 70.9896685,
+    "kind": "museum",
+    "ref": "way/1396202777"
+  },
+  {
+    "name": "Sunset Point",
+    "lat": 20.7026566,
+    "lon": 70.9769247,
+    "kind": "viewpoint",
+    "ref": "node/918557408"
+  },
+  {
+    "name": "Sea Shell Museum",
+    "lat": 20.7137502,
+    "lon": 70.9280944,
+    "kind": "museum",
+    "ref": "node/3181892590"
+  },
+  {
+    "name": "Botanical Garden Aquarium",
+    "lat": 11.9297545,
+    "lon": 79.8236771,
+    "kind": "aquarium",
+    "ref": "node/5304512014"
+  },
+  {
+    "name": "Aquarium",
+    "lat": 11.9298529,
+    "lon": 79.8230355,
+    "kind": "attraction",
+    "ref": "way/133028184"
+  },
+  {
+    "name": "Aqua Guru",
+    "lat": 11.9325246,
+    "lon": 79.8282872,
+    "kind": "aquarium",
+    "ref": "node/5303090774"
+  },
+  {
+    "name": "Notre-Dame de Pondicherry",
+    "lat": 11.9330549,
+    "lon": 79.8302697,
+    "kind": "attraction",
+    "ref": "node/5694111735"
+  },
+  {
+    "name": "Bhimrao Ramji Ambedkar Library",
+    "lat": 11.9291534,
+    "lon": 79.8346838,
+    "kind": "museum",
+    "ref": "node/2153338933"
+  },
+  {
+    "name": "Pondicherry Harbour",
+    "lat": 11.9226308,
+    "lon": 79.8357202,
+    "kind": "attraction",
+    "ref": "node/3161143730"
+  },
+  {
+    "name": "Bharathi Park",
+    "lat": 11.9330447,
+    "lon": 79.8341973,
+    "kind": "attraction",
+    "ref": "node/7016742586"
+  },
+  {
+    "name": "Pondicherry Lighthouse",
+    "lat": 11.9166023,
+    "lon": 79.8308495,
+    "kind": "attraction",
+    "ref": "way/140339749"
+  },
+  {
+    "name": "Varma Aqua point",
+    "lat": 11.9419272,
+    "lon": 79.8085815,
+    "kind": "aquarium",
+    "ref": "node/5235062092"
+  },
+  {
+    "name": "Matrimandir Viewpoint",
+    "lat": 12.004461,
+    "lon": 79.8099105,
+    "kind": "attraction",
+    "ref": "node/11687545468"
+  },
+  {
+    "name": "Banyan Tree",
+    "lat": 12.0043176,
+    "lon": 79.8081225,
+    "kind": "attraction",
+    "ref": "node/3933719276"
+  },
+  {
+    "name": "Auroville Visitors Centre",
+    "lat": 12.0038062,
+    "lon": 79.8008286,
+    "kind": "attraction",
+    "ref": "way/45781289"
+  },
+  {
+    "name": "Wildlife Arts Gallery",
+    "lat": 12.0070255,
+    "lon": 79.8029075,
+    "kind": "gallery",
+    "ref": "way/1257122630"
+  },
+  {
+    "name": "Bharat Nivas",
+    "lat": 12.0070368,
+    "lon": 79.8016645,
+    "kind": "museum",
+    "ref": "way/141317287"
+  }
+]

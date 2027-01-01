@@ -45,3 +45,7 @@ OpenCV.js is distributed by @techstark/opencv-js under the
 The January 2027 snapshot in `client/src/nearby-stays.json` is a derived database © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), distributed under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The JSON file is the machine-readable database. Each ref identifies the original OpenStreetMap node, way or relation. For example, append the ref to https://www.openstreetmap.org/ to inspect a listing.
 
 The snapshot uses named tourism features tagged hotel, guest_house, hostel or motel near archive points, queried via Overpass. The list uses feature centres and straight-line distance, deduplicates names per destination and excludes identifiable non-lodging entries. No availability, endorsement or price information is implied.
+
+## Nearby attractions
+
+The January 2027 extract in `client/src/nearby-attractions.json` is a derived database © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), distributed under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The JSON file contains the machine-readable dataset. Each ref is the node, way or relation path at https://www.openstreetmap.org/. Names, categories and centre coordinates come from Overpass results with filtering and selected category corrections. Coverage is selective. Confirm public access and travel routes independently.

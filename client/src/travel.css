@@ -43,6 +43,12 @@
 .trip-stays .trip-note a{text-decoration:underline}
 .trip-extra{margin:34px 0}
 .trip-extra>a{display:block;margin-top:20px}
+.trip-sights{border-top:3px solid var(--rust);padding:22px 0 28px}
+.trip-sights select{width:100%;margin-bottom:6px}
+.trip-sights>a,.trip-sights>button{display:block;color:var(--rust);font-size:14px;margin:16px 0 10px}
+.trip-sights small a{text-decoration:underline}
+.trip-sight-links{margin-bottom:20px}
+@media print{.trip-sights{display:none}}
 @media(max-width:900px){.trip-layout{grid-template-columns:1fr;gap:26px}.trip-fields{width:100%}.trip-title{gap:24px}.trip{padding-top:28px}}
 @media(max-width:580px){.trip-fields,.trip-story{grid-template-columns:1fr}.trip-stays{padding:20px}.trip-tools{gap:7px}.trip-story img{aspect-ratio:16/9}}
 @media print{body:has(.trip) :is(.header,footer,.lab-corner,.trip-tools,.trip-fields,.trip-search,.trip-extra,.trip-links,.trip-stays select,.trip-stays .button){display:none}.trip{padding:0}.trip-layout{display:block}.trip-stays{break-inside:avoid}.trip-story img{max-height:150px}}

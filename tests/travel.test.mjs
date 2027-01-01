@@ -1,9 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {distanceKm,itinerary,searchLink,directions} from '../shared/travel.mjs';
+import {distanceKm,itinerary,searchLink,directions,nearbyAttractions} from '../shared/travel.mjs';
 
 const a={slug:'a',site_id:1,position:[15,76]},b={...a,slug:'b'};
 const c={slug:'c',site_id:2,position:[15.1,76]},d={slug:'d',site_id:3,position:[17,76]};
+test('nearby sights use stable IDs, sort by distance and skip duplicates or distant pins',()=>{
+ const places=['Museum','Gallery','museum','Other','Anchor'].map((name,i)=>({
+  name,kind:'museum',ref:'node/'+i,lat:[15.3,15.1,15.2,17,15.05][i],lon:76
+ }));
+ const sights=nearbyAttractions({...a,name:'Anchor'},places);
+ assert.deepEqual(sights.map(x=>x.slug),['osm-node-1','osm-node-2']);
+ assert.deepEqual(nearbyAttractions({},places),[]);
+ assert.deepEqual(itinerary([a],a,'osm-node-3',sights).stops,[a]);
+});
 test('plans keep the chosen order, deduplicate stops and discard unavailable or distant selections',()=>{
  const places=[a,b,c,d];
  assert.deepEqual(itinerary(places,b,null).stops.map(r=>r.slug),['b','a']);

@@ -375,7 +375,8 @@ test('SQL calendar dates survive JSON backup round trips without timezone shifts
  assert.equal(restored.accessed_on,source.accessed_on);
 });
 test('a visitor can plan from every published place and monument',async()=>{
- const {itinerary,distanceKm}=await import('../shared/travel.mjs');
+ const {itinerary,distanceKm,nearbyAttractions}=await import('../shared/travel.mjs');
+ const sights=JSON.parse(await readFile('client/src/nearby-attractions.json','utf8'));
  const hotels=JSON.parse(await readFile('client/src/nearby-stays.json','utf8'));
  await request(app).get('/api/travel').expect(401);
  const {body}=await reader.get('/api/travel').expect(200).expect('Cache-Control',/no-store/);
@@ -384,6 +385,11 @@ test('a visitor can plan from every published place and monument',async()=>{
  assert.equal(new Set(places.map(b=>b.site_id)).size,123);
  for(const b of places){
   assert.ok(b.position&&b.details.length&&b.image&&b.summary,b.slug);
+  const extras=nearbyAttractions(b,sights);
+  assert.ok(extras.length,b.slug);
+  assert.ok(extras.every(p=>p.km<=60&&p.name&&p.kind&&/^(node|way|relation)\/\d+$/.test(p.ref)),b.slug);
+  const shared=itinerary(places,b,[extras[0].slug,b.slug].join(','),extras);
+  assert.deepEqual(shared.stops.map(p=>p.id),[extras[0].id,b.id]);
   const plan=itinerary(places,b,null);
   assert.equal(plan.stops[0].id,b.id);
   assert.equal(plan.stops.length,places.filter(p=>p.site_id===b.site_id).length);

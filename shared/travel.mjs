@@ -5,12 +5,27 @@ export function distanceKm([a,b],[c,d]){
  return 12742*Math.asin(Math.sqrt(Math.min(1,h)));
 }
 
-export function itinerary(records,anchor,selection){
+export function nearbyAttractions(anchor,places){
+ if(!anchor.position)return [];
+ const seen=new Set();
+ return places.map(({name,kind,ref,lat,lon})=>{
+  const position=[lat,lon],slug='osm-'+ref.replace('/','-');
+  return {name,kind,ref,position,id:slug,slug,km:distanceKm(anchor.position,position)};
+ }).filter(p=>p.km<=60&&p.km>.15).sort((a,b)=>a.km-b.km)
+ .filter(p=>{
+  const key=p.name.toLowerCase().trim();
+  if(seen.has(key)||key===anchor.name.toLowerCase())return false;
+  seen.add(key);
+  return true;
+ }).slice(0,8);
+}
+
+export function itinerary(records,anchor,selection,attractions=[]){
  const local=records.filter(b=>b.site_id===anchor.site_id);
  const nearby=anchor.position?records.filter(b=>b.position&&b.site_id!==anchor.site_id)
   .map(b=>({...b,km:distanceKm(anchor.position,b.position)}))
   .filter(b=>b.km<=60).sort((a,b)=>a.km-b.km):[];
- const options=[...local,...nearby];
+ const options=[...local,...nearby,...attractions];
  const ids=selection===null?[anchor.slug,...local.map(b=>b.slug)]:selection.split(',');
  const bySlug=new Map(options.map(b=>[b.slug,b]));
  const stops=[...new Set(ids)].map(id=>bySlug.get(id)).filter(Boolean);

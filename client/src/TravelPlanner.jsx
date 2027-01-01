@@ -3,7 +3,8 @@ import {Link,useSearchParams} from 'react-router-dom';
 import {api} from './api';
 import {Credit,Photo} from './ArchivePhoto';
 import {mapLocations} from './map-locations.mjs';
-import {itinerary,directions,distanceKm,searchLink} from '../../shared/travel.mjs';
+import {itinerary,directions,distanceKm,searchLink,nearbyAttractions} from '../../shared/travel.mjs';
+import sights from './nearby-attractions.json';
 import stays from './nearby-stays.json';
 import './travel.css';
 
@@ -32,7 +33,8 @@ function Planner({records}){
  const [params,setParams]=useSearchParams();
  const [search,setSearch]=useState(''),[copy,setCopy]=useState('');
  const anchor=records.find(b=>b.slug===params.get('from'))||records.find(b=>b.site==='Hampi')||records[0];
- const {local,nearby,stops}=itinerary(records,anchor,params.get('stops'));
+ const attractions=useMemo(()=>nearbyAttractions(anchor,sights),[anchor]);
+ const {local,nearby,stops}=itinerary(records,anchor,params.get('stops'),attractions);
  const sites=useMemo(()=>new Set(records.map(b=>b.site_id)).size,[records]);
  const matches=records.filter(b=>[b.name,b.site,b.state,b.district].join(' ').toLowerCase().includes(search.trim().toLowerCase()));
  const minutes=[30,60,90,120].find(n=>String(n)===params.get('minutes'))??60;
@@ -86,16 +88,21 @@ function Planner({records}){
      <button onClick={()=>update({stops:null,minutes:null})}>Reset</button><span role="status">{copy}</span></div>
     {stops.map((b,i)=><article key={b.id} className="trip-stop">
      <div className="trip-step"><span>{String(i+1).padStart(2,'0')}</span>
-      <div><h3><Link to={'/buildings/'+b.slug}>{b.name}</Link></h3><small>{b.site} · {b.state}</small></div>
+      {b.ref?<div><h3>{b.name}</h3><small>{b.kind} · {km(b.km)} from {anchor.name}</small></div>:
+       <div><h3><Link to={'/buildings/'+b.slug}>{b.name}</Link></h3><small>{b.site} · {b.state}</small></div>}
      </div>
-     <div className="trip-story">
+     {b.ref?<div className="trip-links trip-sight-links">
+      <a {...outside} href={directions(b)}>Directions ↗</a>
+      <a {...outside} href={'https://www.openstreetmap.org/'+b.ref}>View on OpenStreetMap ↗</a>
+      <a {...outside} href={searchLink(b,'Hotels')}>Hotels ↗</a>
+     </div>:<div className="trip-story">
       {b.image&&<figure><Photo image={b.image} sizes="(max-width:600px) 90vw, 240px" eager={i===0}/><figcaption><Credit image={b.image}/></figcaption></figure>}
       <div><p>{b.layout_notes||b.summary}</p>
        {b.details.length>0&&<><h4>What to look for</h4><ul>{b.details.map(name=><li key={name}>{name}</li>)}</ul></>}
        <div className="trip-links"><Link to={'/buildings/'+b.slug}>Explore monument</Link><a {...outside} href={directions(b)}>Directions ↗</a>
         <a {...outside} href={searchLink(b,'Hotels')}>Hotels ↗</a></div>
       </div>
-     </div>
+     </div>}
      <div className="trip-tools">
       <button disabled={!i} aria-label={'Move up '+b.name} onClick={()=>move(i,-1)}>↑ Earlier</button>
       <button disabled={i===stops.length-1} aria-label={'Move down '+b.name} onClick={()=>move(i,1)}>↓ Later</button>
@@ -104,19 +111,42 @@ function Planner({records}){
     </article>)}
    </section>
    <aside>
+    <Attractions key={'sights-'+anchor.slug} anchor={anchor} items={attractions} selected={selected} add={b=>setStops([...stops,b])}/>
     <Lodging key={anchor.slug} anchor={anchor}/>
-    <section className="trip-extra"><h3>More to visit</h3>
+    <section className="trip-extra"><h3>More monuments</h3>
      <p className="trip-note">Other archive stops within 60 km of {anchor.name}. Distances are straight-line estimates.</p>
      {[...local,...nearby].filter(b=>!selected(b)).map(b=><div className="trip-row" key={b.id}>
       <div><Link to={'/buildings/'+b.slug}>{b.name}</Link><small>{b.site}{b.km!=null?' · '+km(b.km):' · Same place'}</small></div>
       <button aria-label={'Add '+b.name} onClick={()=>setStops([...stops,b])}>+ Add</button>
      </div>)}
-     {local.length+nearby.length===stops.length&&<p>No more archive stops within range.</p>}
-     <a {...outside} href={searchLink(anchor,'Tourist attractions')}>Find other sights on Maps ↗</a>
+     {[...local,...nearby].every(selected)&&<p>No more archive stops within range.</p>}
     </section>
    </aside>
   </div>
  </div>;
+}
+
+function Attractions({anchor,items,selected,add}){
+ const [kind,setKind]=useState('');
+ const [expanded,setExpanded]=useState(false);
+ const filtered=items.filter(b=>!kind||b.kind===kind);
+ const kinds=[...new Set(items.map(b=>b.kind))];
+ return <section className="trip-sights">
+  <p className="eyebrow">AROUND YOUR STARTING POINT</p>
+  <h3>Nearby attractions</h3>
+  <p className="trip-note">Straight-line distances from {anchor.name}. Check routes and access before visiting.</p>
+  {kinds.length>1&&<select aria-label="Attraction type" value={kind} onChange={e=>{setKind(e.target.value);setExpanded(false);}}>
+   <option value="">All attractions</option>
+   {kinds.map(k=><option key={k} value={k}>{k[0].toUpperCase()+k.slice(1)}</option>)}
+  </select>}
+  {filtered.slice(0,expanded?filtered.length:4).map(b=><div className="trip-row" key={b.id}>
+   <div><a {...outside} href={directions(b)}>{b.name} ↗</a><small>{b.kind} · {km(b.km)}</small></div>
+   <button disabled={selected(b)} aria-label={(selected(b)?'Added ':'Add ')+b.name} onClick={()=>add(b)}>{selected(b)?'✓ Added':'+ Add'}</button>
+  </div>)}
+  {filtered.length>4&&<button aria-expanded={expanded} onClick={()=>setExpanded(!expanded)}>{expanded?'Show fewer':'Show all '+filtered.length}</button>}
+  <a {...outside} href={searchLink(anchor,'Tourist attractions')}>Explore more on Maps ↗</a>
+  <small>© <a {...outside} href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · Jan 2027</small>
+ </section>;
 }
 
 function Lodging({anchor}){
