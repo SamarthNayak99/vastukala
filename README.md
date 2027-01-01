@@ -97,6 +97,6 @@ Verification covers the expanded integration and chatbot tests, a successful pro
 
 ## Sources and collection scope
 
-The catalogue documents a curated selection of monuments. Map markers represent approximate site reference points, and historical event coverage varies by monument. The [research register](research/resources.md) records source references. Photograph authors and reuse terms are listed in the [media manifest](research/media-manifest.json) and [third-party notices](THIRD_PARTY_NOTICES.md).
+The catalogue documents a curated selection of monuments. On the India map, numbered clusters zoom in and pins marked ↗ open their recorded coordinates in Google Maps. Monuments without individual coordinates use an approximate site pin and a name-based Google Maps search in the list below the map. Historical event coverage varies by monument. The [research register](research/resources.md) records source references. Photograph authors and reuse terms are listed in the [media manifest](research/media-manifest.json) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 Local credentials, database files, backups, generated media, and academic submission files belong in the local workspace.
