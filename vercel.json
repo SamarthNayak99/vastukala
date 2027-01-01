@@ -1,6 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
+  "env": {
+    "GOOGLE_CLIENT_ID": "124408674233-t9jero2t0idp4oihh8hqnqkd8l9n16st.apps.googleusercontent.com"
+  },
   "buildCommand": "npm run build:vercel",
   "outputDirectory": "client/dist",
   "regions": ["sin1"],
