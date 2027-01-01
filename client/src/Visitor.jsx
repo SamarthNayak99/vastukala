@@ -1,12 +1,13 @@
 import React,{createContext,useCallback,useContext,useEffect,useRef,useState} from 'react';
-import {Link,useLocation} from 'react-router-dom';
+import {Navigate,Link,useLocation} from 'react-router-dom';
 import {api} from './api';
 
 const Visitor=createContext(null);
 export const useVisitor=()=>useContext(Visitor);
 
-export function VisitorProvider({children}){
+export function VisitorProvider({children,login}){
  const {pathname}=useLocation();
+ const admin=/^\/admin(\/|$)/i.test(pathname);
  const start=/^\/login\/*$/i.test(pathname);
  const [session,setSession]=useState(null);
  const [fault,setFault]=useState('');
@@ -24,9 +25,11 @@ export function VisitorProvider({children}){
   refresh();
   const visible=()=>{if(!document.hidden)refresh();};
   document.addEventListener('visibilitychange',visible);
+   window.addEventListener('visitor-expired',refresh);
   const restore=e=>{if(e.persisted)refresh();};
   window.addEventListener('pageshow',restore);
   return ()=>{
+   window.removeEventListener('visitor-expired',refresh);
    document.removeEventListener('visibilitychange',visible);
    window.removeEventListener('pageshow',restore);
   };
@@ -41,7 +44,12 @@ export function VisitorProvider({children}){
    throw e;
   }
  }
- return <Visitor.Provider value={{session,user:session?.user,submit,refresh,fault}}>{children}</Visitor.Provider>;
+ if(!start&&!admin&&!session?.user){
+  if(fault)return <main className="page" role="alert">Unable to check your session. <button onClick={refresh}>Retry</button></main>;
+  if(!session)return <main className="page" role="status">Checking your session…</main>;
+  return <Navigate replace to="/login"/>;
+ }
+ return <Visitor.Provider value={{session,user:session?.user,submit,refresh,fault}}>{start?login:children}</Visitor.Provider>;
 }
 
 export function Initials({name}){

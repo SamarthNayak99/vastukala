@@ -8,7 +8,7 @@ Explore [the 50-monument expansion and Empires implementation](docs/india-150.md
 
 | Feature | What you can do |
 | --- | --- |
-| Visitor accounts | Log in, edit a private profile, and save monuments across devices. Browsing stays open to everyone. |
+| Visitor accounts | Log in, edit a private profile, and save monuments across devices. Browsing requires sign-in. |
 | Display theme | Use light or dark mode. The site follows your device preference until you choose a theme. |
 | Catalogue | Search names and aliases. Filter by state, site, type, material, and architectural element. |
 | Monument profiles | Read historical descriptions and follow citations for dates, styles, and documented features. |
@@ -62,7 +62,7 @@ To use an existing PostgreSQL server, copy `.env.example` to `.env` and set `DAT
 
 Use **Log in → Create an account** for email and password. Registration treats the email as a login name and does not verify mailbox ownership. Open **Profile → Get a recovery code** and keep it somewhere safe. **Forgot password?** requires that code. Generating another code, using the code or changing the password retires the old one. Password changes and resets sign out other sessions. The site sends no reset emails or SMS.
 
-On an existing deployment, run `npm run db:migrate` against the intended database, or sign in through **Administrator → Activate visitor accounts** to apply migration 011 only. Sign out of administration before testing visitor login. The public DBMS Lab excludes both private tables. Treat backups as sensitive because they include private profiles, saved monuments and credential hashes.
+On an existing deployment, run `npm run db:migrate` against the intended database, or sign in through **Administrator → Activate visitor accounts** to apply migration 011 only. Sign out of administration before testing visitor login. The visitor DBMS Lab excludes both private tables. Treat backups as sensitive because they include private profiles, saved monuments and credential hashes.
 
 For optional Google sign-in, create a **Web application** client in [Google Auth Platform](https://console.cloud.google.com/auth/clients). Configure the consent screen and add each exact site origin under **Authorized JavaScript origins**, such as `https://vastukala.vercel.app` or `http://127.0.0.1:5173` for development. Add test users if Google is in testing mode. Set the public client ID in the server environment as `GOOGLE_CLIENT_ID` and redeploy. No client secret is used. The Google button appears on login and registration only when configured. Google accounts are identified by their signed subject and never auto-linked to an email/password account.
 

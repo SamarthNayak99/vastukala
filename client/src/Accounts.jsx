@@ -2,7 +2,7 @@ import React,{useEffect,useRef,useState} from 'react';
 import {Link,Navigate,useSearchParams} from 'react-router-dom';
 import {Credit,Photo} from './ArchivePhoto';
 import {Initials,SaveMonument,useVisitor} from './Visitor';
-import {api} from './api';
+
 
 function Field({label,name,autoComplete,type='text',maxLength=70,children,...props}){
  const [show,toggle]=useState(false);
@@ -73,15 +73,13 @@ function OpenArrow(){
 }
 
 function ArchiveView(){
- const [building,setBuilding]=useState(null);
- useEffect(()=>{api('/buildings/badami-cave-3').then(setBuilding).catch(()=>{});},[]);
- const image=building?.images.find(im=>im.storage_key==='badami-verandah')||building?.images[0];
+ const image={"storage_key":"badami-verandah","width":2848,"alt_text":"Pillared verandah of Badami Cave 3","author":"Dey.sandip","source_page_url":"https://commons.wikimedia.org/wiki/File:Cave_Temple_3,_Badami.JPG","licence_url":"https://creativecommons.org/licenses/by/3.0","licence_code":"CC BY 3.0"};
  return <figure className="account-view">
   {image&&<>
    <Photo image={image} eager sizes="(max-width: 760px) 100vw, 45vw"/>
    <figcaption>
-    <p className="eyebrow">{building.state.toUpperCase()} · INDIA</p>
-    <Link to={'/buildings/'+building.slug}>{building.name} <OpenArrow/></Link>
+    <p className="eyebrow">KARNATAKA · INDIA</p>
+    <strong>Badami Cave 3</strong>
     <Credit image={image}/>
    </figcaption>
   </>}
@@ -118,7 +116,7 @@ function LoginForm({mode,building}){
   <h1>{title}</h1>
   <p className="account-intro">{recover?'Enter the one-time recovery code you saved from your profile.':
    create?'Save monuments to your private collection and revisit them on any device.':
-   'Log in to revisit your saved monuments and edit your profile.'}</p>
+   'Sign in to explore the Indian architecture archive and save monuments.'}</p>
   {session.clientId&&!recover&&<GoogleButton session={session} onCredential={credential=>authenticate('google',{credential})}/>}
   <form className="account-form" onSubmit={handle}>
    {create&&<Field name="displayName" label="Display name" autoComplete="name" pattern=".*\S.*"/>}
@@ -144,7 +142,7 @@ export function Login(){
  const mode=['register','recover'].includes(params.get('mode'))?params.get('mode'):'login';
  const slug=params.get('building');
  const building=/^[a-z0-9-]+$/.test(slug||'')?slug:null;
- if(user)return <Navigate replace to={building?'/buildings/'+building:'/profile'}/>;
+ if(user)return <Navigate replace to={building?'/buildings/'+building:'/'}/>;
  if(session?.ready===undefined)return <Pending/>;
  return <section className="account-page">
   <div className="account-panel">
@@ -152,11 +150,11 @@ export function Login(){
    {session.admin||!session.ready?<div className="account-form-wrap">
     <p className="eyebrow">VASTUKALA</p><h1>Visitor accounts</h1>
     <p>{session.admin?'Sign out of collection management before logging in as a visitor.':
-     'Visitor sign-in is waiting for activation by the archive administrator. You can still explore the collection.'}</p>
+     'Visitor sign-in is waiting for activation by the archive administrator.'}</p>
     <Link className="account-link-text" to="/admin">{session.admin?'Collection management':'Administrator sign-in'} <OpenArrow/></Link>
    </div>:<LoginForm key={mode} mode={mode} building={building}/>}
   </div>
-  <Link className="account-guest" to={building?'/buildings/'+building:'/catalogue'}>Continue as a guest →</Link>
+  {!session.admin&&session.ready&&<Link className="account-guest" to="/admin">Administrator sign-in →</Link>}
  </section>;
 }
 

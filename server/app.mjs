@@ -33,6 +33,14 @@ export async function createApp({googleKeys}={}) {
  const store=new Store({pool,tableName:'sessions'});app.locals.sessionStore=store;
  app.use(session({store,name:'vastukala.sid',secret,resave:false,saveUninitialized:false,cookie:{httpOnly:true,secure:production,sameSite:'lax',maxAge:8*60*60*1000}}));
  app.get('/api/health',async(req,res)=>{await pool.query('SELECT 1');res.json({status:'ok',database:'PostgreSQL'});});
+ app.use('/api',async(req,res,next)=>{
+  res.set('Cache-Control','private, no-store');
+  if(/^\/(auth|account|admin)(\/|$)/i.test(req.path)||req.session.adminId)return next();
+  const {visitorId,visitorVersion}=req.session;
+  if(visitorId&&(await pool.query('SELECT 1 FROM visitor_accounts WHERE id=$1 AND session_version=$2',
+    [visitorId,visitorVersion])).rowCount)return next();
+  res.status(401).json({error:'Please sign in again.'});
+ });
  app.use('/api/chat',(req,res,next)=>{res.set('Cache-Control','no-store');if(req.get('Sec-Fetch-Site')==='cross-site')return res.status(403).json({error:'Open the guide on the Vastukala website.'});next();});
  app.get('/api/chat/status',(req,res)=>res.json({available:Boolean(process.env.GROQ_API_KEY),provider:'Groq'}));
  app.post('/api/chat',rateLimit({windowMs:60*1000,limit:8,standardHeaders:'draft-8',legacyHeaders:false,message:{error:'Please wait a minute before asking more questions.'}}),async(req,res)=>res.json(await answerQuestion(req.body,{db:pool})));
