@@ -21,6 +21,12 @@ const rounds=12;
 const invalidLogin='Email or password is incorrect.';
 const emailConflict='This email is already registered. Use your original sign-in method.';
 
+async function accountsReady(){
+  const {rows:[{ready}]}=await pool.query(`SELECT to_regclass('public.visitor_accounts') IS NOT NULL
+       AND to_regclass('public.visitor_bookmarks') IS NOT NULL AS ready`);
+  return ready;
+}
+
 export async function initializeAccounts(req,res){
   const sql=await readFile(new URL('../database/migrations/011_visitor_accounts.sql',import.meta.url),'utf8');
   await transaction(async client=>{
@@ -74,16 +80,16 @@ export function accountRoutes(csrf,keys=googleKeys){
     if(req.visitor)return sendAccount(req,res,req.visitor);
     // Passive header checks must not allocate anonymous sessions on public pages.
     if(req.query.start!=='1')return res.json({user:null});
-    const {rows:[{ready}]}=await pool.query(`SELECT to_regclass('public.visitor_accounts') IS NOT NULL
-       AND to_regclass('public.visitor_bookmarks') IS NOT NULL AS ready`);
+    const ready=await accountsReady();
     if(!ready||req.session.adminId)return res.json({ready,admin:Boolean(req.session.adminId),user:null});
     req.session.csrf ||= randomToken();
     if(clientId)req.session.googleNonce ||= randomToken();
     res.json({ready,user:null,csrf:req.session.csrf,clientId,nonce:req.session.googleNonce});
   });
 
-  function guest(req,res,next){
+  async function guest(req,res,next){
     if(req.session.adminId||req.visitor)return res.status(409).json({error:'Sign out before using a different account.'});
+    if(!await accountsReady())return res.status(503).json({error:'Visitor accounts need administrator activation.'});
     next();
   }
   router.post('/register',guest,throttle(8),async(req,res)=>{

@@ -20,7 +20,7 @@ if(process.argv.includes('--verify')){
  await restore.query('CREATE TABLE schema_migrations(name text PRIMARY KEY,applied_at timestamptz NOT NULL DEFAULT now())');
  for(const migration of(await readdir('database/migrations')).filter(x=>x.endsWith('.sql')).sort()){await restore.query(await readFile(`database/migrations/${migration}`,'utf8'));await restore.query('INSERT INTO schema_migrations(name) VALUES($1)',[migration]);}
  await restore.query('DELETE FROM states');
- for(const table of tables){for(const row of snapshot.tables[table]){const keys=Object.keys(row);await restore.query(`INSERT INTO ${table}(${keys.join(',')}) OVERRIDING SYSTEM VALUE VALUES(${keys.map((_,i)=>`$${i+1}`).join(',')})`,keys.map(x=>row[x]));}if(!['states','seed_tasks','empire_sources'].includes(table))await restore.query(`SELECT setval(pg_get_serial_sequence('${table}','id'),GREATEST(COALESCE((SELECT max(id) FROM ${table}),1),1),(SELECT count(*)>0 FROM ${table}))`);}
+ for(const table of tables){for(const row of snapshot.tables[table]){const keys=Object.keys(row);await restore.query(`INSERT INTO ${table}(${keys.join(',')}) OVERRIDING SYSTEM VALUE VALUES(${keys.map((_,i)=>`$${i+1}`).join(',')})`,keys.map(x=>row[x]));}if(!['states','seed_tasks','empire_sources','visitor_bookmarks'].includes(table))await restore.query(`SELECT setval(pg_get_serial_sequence('${table}','id'),GREATEST(COALESCE((SELECT max(id) FROM ${table}),1),1),(SELECT count(*)>0 FROM ${table}))`);}
  await restore.query('COMMIT');
  for(const table of tables){
   const rows=(await restore.query(`SELECT * FROM ${table} ORDER BY ${order(table)}`)).rows;
