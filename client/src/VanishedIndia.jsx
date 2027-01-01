@@ -1,3 +1,4 @@
+import DemoButton from './DemoButton';
 import React,{useState} from 'react';
 import {useSearchParams} from 'react-router-dom';
 import {FeaturePage,Citation} from './ArchiveFeatures';
@@ -50,8 +51,10 @@ export default function VanishedIndia(){
  const place=lostPlaces.find(p=>p.id===params.get('place'))||lostPlaces[0];
  const mode=params.get('view');
  const view=Object.hasOwn(views,mode)?mode:'photo';
+ const [demoRun,replay]=useState(0);
  const change=(id,next)=>setParams({place:id,view:next});
  return <FeaturePage title="Vanished" accent="India" summary="Three landmarks that once shaped city life. Find each one on a period map and compare the surviving photograph with a reconstruction.">
+  <DemoButton onDemo={()=>{change('clock-tower','map');replay(n=>n+1);}}>Find Delhi’s clock tower on the 1914 map, then compare the photograph</DemoButton>
   <div className="lost-selector" role="group" aria-label="Choose a lost landmark">
    {lostPlaces.map(p=><button key={p.id} type="button" aria-pressed={p===place} onClick={()=>change(p.id,view)}>
     <img alt="" src={'/vanished/'+p.photo+'.jpg'}/><span>{p.city}<small>{p.years}</small></span>
@@ -62,7 +65,7 @@ export default function VanishedIndia(){
     <div className="feature-toggle" role="group" aria-label="View evidence">
      {Object.entries(views).map(([key,label])=><button type="button" key={key} aria-pressed={key===view} onClick={()=>change(place.id,key)}>{label}</button>)}
     </div>
-    <Plate key={place.id} place={place} view={view}/>
+    <Plate key={place.id+demoRun} place={place} view={view}/>
    </figure>
    <section className="lost-copy" aria-live="polite">
     <p className="eyebrow">{place.city} &nbsp; / &nbsp; {place.years}</p>

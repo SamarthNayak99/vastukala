@@ -1,3 +1,4 @@
+import DemoButton from '../DemoButton';
 import React,{useEffect,useMemo,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {api} from '../api';
@@ -50,7 +51,7 @@ function Timeline({photos,first,last,choose,remove,sharing}){
   </section>;
 }
 
-function Workspace({study,openCatalog}){
+function Workspace({study,openCatalog,demo}){
   const [mine,updateMine]=useState([]),[shared,setShared]=useState({items:[]}),[page,setPage]=useState(1);
   const [selection,select]=useState([]),[upload,toggleUpload]=useState(false);
   const [error,fail]=useState(''),[version,reload]=useState(0),[note,annotate]=useState('');
@@ -123,7 +124,7 @@ function Workspace({study,openCatalog}){
       </div>
       <div className="cd-print-summary">{label(first)} → {label(last)}</div>
       {result ? <>
-        <Inspection key={first.id+'-'+last.id} result={result} a={first} b={last} study={study}/>
+        <Inspection demo={demo} key={first.id+'-'+last.id} result={result} a={first} b={last} study={study}/>
         <p className="cd-print-summary">Method · AKAZE landmark matching, perspective alignment with RANSAC and a comparison of local greyscale patterns. Moving objects, light and viewing angle can trigger differences. Verify observations on site.</p>
         <details className="cd-details">
           <summary>How the comparison works</summary>
@@ -157,6 +158,8 @@ function Workspace({study,openCatalog}){
 
 export default function ChangeDetection(){
   const [params,navigate]=useSearchParams();
+  const [demoRun,replay]=useState(0);
+  const demo=params.get('demo')==='scaffolding'&&params.get('site')==='taj-mahal-agra'&&params.get('view')==='minarets';
   const [records,setRecords]=useState([]),[error,fail]=useState('');
   useEffect(()=>{
     api('/buildings?limit=200').then(data=>setRecords(data.items)).catch(()=>fail('Catalogue unavailable. The four archive studies are still available.'));
@@ -182,6 +185,10 @@ export default function ChangeDetection(){
       <div><p className="eyebrow">Vastukala / Field studies</p><h1>Heritage <em>Change Detection</em></h1></div>
       <p>Match two dates. Inspect the same detail up close. Follow the evidence before attributing a cause.</p>
     </div>
+    <DemoButton onDemo={()=>{
+      navigate({site:'taj-mahal-agra',view:'minarets',demo:'scaffolding'});
+      replay(n=>n+1);
+    }}>Taj Mahal · compare the right minaret in February and April 2016</DemoButton>
     <nav className="cd-sites" aria-label="Photographic studies">
       {locations.map(s=><button key={s.slug} aria-pressed={s.slug===study.slug} onClick={()=>go(s.slug)}>
         <img alt="" src={s.photos[0].src}/><span>{s.name}<small>{s.place}</small></span>
@@ -197,6 +204,6 @@ export default function ChangeDetection(){
       </select></label>
     </div>
     {error && <p role="status">{error}</p>}
-    <Workspace key={study.slug+study.viewpoint} study={study} openCatalog={openCatalog}/>
+    <Workspace demo={demo} key={study.slug+study.viewpoint+demoRun} study={study} openCatalog={openCatalog}/>
   </div>;
 }

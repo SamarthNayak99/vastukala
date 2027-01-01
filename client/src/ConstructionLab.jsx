@@ -1,3 +1,5 @@
+import DemoButton from './DemoButton';
+import {experimentInputs} from './demo-examples.mjs';
 import React,{useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {FeaturePage,Citation} from './ArchiveFeatures';
@@ -13,6 +15,9 @@ function Experiment({experiment}) {
  const format=value=>Number(value.toFixed(2)).toLocaleString('en-IN')+' '+experiment.unit;
  const delta=baseline && result.value-experiment.run(...baseline).value;
  return <>
+  <DemoButton onDemo={()=>{setBaseline(defaults);setInputs(experimentInputs[experiment.id]);}}>
+   {experiment.name} · compare two settings
+  </DemoButton>
   <section className="construction-grid">
    <div>
     <p className="eyebrow">{experiment.location}</p>

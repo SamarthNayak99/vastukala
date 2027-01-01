@@ -1,3 +1,4 @@
+import DemoButton from './DemoButton';
 import React,{useMemo,useRef,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {Photo,Credit} from './ArchivePhoto';
@@ -158,6 +159,7 @@ export default function NameResolver({records}) {
    <p className="eyebrow">THE COLLECTION &nbsp; / &nbsp; NAMES &amp; PLACES</p>
    <h1>Heritage Name <em>Resolver</em></h1>
    <p>Find a monument by another spelling, a historical name or a Kannada name.</p>
+   <DemoButton onDemo={()=>search(examples[0])}>Virupaksha Temple · compare two possible matches</DemoButton>
    <form role="search" onSubmit={event=>{
     event.preventDefault();
     if(query.trim()) showResults();

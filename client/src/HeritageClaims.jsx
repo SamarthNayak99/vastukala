@@ -1,3 +1,5 @@
+import DemoButton from './DemoButton';
+import {Credit} from './ArchivePhoto';
 import React,{useEffect,useRef,useState} from 'react';
 import {Link} from 'react-router-dom';
 import {api} from './api';
@@ -111,6 +113,8 @@ export default function HeritageClaims() {
  const [location,setLocation] = useState('');
  const [date,setDate] = useState('');
  const [file,setFile] = useState(null);
+ const [sample,setSample] = useState(null);
+ const [preparing,prepare] = useState(false);
  const [result,setResult] = useState(null);
  const [error,setError] = useState('');
  const [busy,setBusy] = useState(false);
@@ -139,12 +143,35 @@ export default function HeritageClaims() {
   setResult(null);
  }
 
+ async function loadExample(){
+  setCaption(example);
+  review(example);
+  setSample(null);
+  setError('');
+  prepare(true);
+  try{
+   const record=await api('/buildings/vitthala-temple-hampi');
+   const image=record.images.find(item=>item.storage_key==='hampi-exterior');
+   if(!image) throw new Error();
+   const response=await fetch(image.display_url);
+   if(!response.ok) throw new Error();
+   const blob=await response.blob();
+   if(!formats.has(blob.type)) throw new Error();
+   setSample({image,blob});
+  }catch{
+   setError('The example photograph could not be loaded. You can still check the caption.');
+  }finally{
+   prepare(false);
+  }
+ }
+
  async function submit(event) {
   event.preventDefault();
-  if(busy) return;
+  if(busy || preparing) return;
+  const photo=sample?.blob ?? file;
   setError('');
   setResult(null);
-  if(!file && !location.trim() && !date.trim()) {
+  if(!photo && !location.trim() && !date.trim()) {
    setError('Enter a claimed location or date, or choose a photograph.');
    return;
   }
@@ -154,13 +181,13 @@ export default function HeritageClaims() {
   }
   setBusy(true);
   try {
-   const photoKeys = file ? await photoCandidates(file) : [];
+   const photoKeys = photo ? await photoCandidates(photo) : [];
    const data = monument || photoKeys.length
     ? await api('/heritage-claims',{method:'POST',body:JSON.stringify({
      ...(monument ? {monument} : {}), location:location.trim(), date:date.trim(), photoKeys
     })})
     : {monument:null,checks:[],photos:[]};
-   setResult({...data,photoChecked:Boolean(file)});
+   setResult({...data,photoChecked:Boolean(photo)});
   } catch(error) {
    setError(error.message);
   } finally {
@@ -174,8 +201,11 @@ export default function HeritageClaims() {
    <h1>Is this really that monument?</h1>
    <p>Check a caption’s location and date against Vastukala’s cited records, or look for a copy of a photograph in the archive.</p>
   </header>
+  <DemoButton disabled={busy||preparing||catalogue.loading||Boolean(catalogue.error)} onDemo={loadExample}>
+   {preparing?'Loading the credited photograph…':'Check a Vitthala Temple photograph and a misleading caption'}
+  </DemoButton>
   <div className="claims-layout">
-   <form onSubmit={submit} className="claim-form" aria-label="Heritage claim">
+   <form onSubmit={submit} inert={preparing} className="claim-form" aria-label="Heritage claim">
     <fieldset disabled={busy}>
      <legend>Caption</legend>
      <label htmlFor="claim-caption">Paste a caption to extract claims</label>
@@ -202,12 +232,19 @@ export default function HeritageClaims() {
     </fieldset>
     <fieldset disabled={busy}>
      <legend>Photograph <span className="muted">(optional)</span></legend>
+     {sample&&<figure className="claim-demo-photo">
+      <img src={sample.image.display_url} alt={sample.image.alt_text}/>
+      <figcaption>{sample.image.caption} · <Credit image={sample.image}/></figcaption>
+      <button type="button" onClick={()=>{setSample(null);setResult(null);}}>Remove demo photograph</button>
+     </figure>}
+     <div hidden={Boolean(sample)}>
      <label htmlFor="claim-photo">Choose a photograph</label>
      <input id="claim-photo" ref={photoInput} type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="claim-photo-help" onChange={event => setFile(event.target.files?.[0] || null)}/>
      <p id="claim-photo-help" className="muted">JPEG, PNG or WebP up to 12 MB. The photo stays on your device. The comparison can find close copies of archive photos. A new viewpoint or a large crop may return no match.</p>
      {file && <button type="button" onClick={() => {photoInput.current.value=''; setFile(null);}}>Remove photo</button>}
+     </div>
     </fieldset>
-    <button type="submit" className="button" disabled={busy}>{busy ? 'Checking the archive…' : 'Check against the archive ↗'}</button>
+    <button type="submit" className="button" disabled={busy||preparing}>{busy ? 'Checking the archive…' : 'Check against the archive ↗'}</button>
     {error && <p role="alert" className="notice error">{error}</p>}
    </form>
    <section className="claim-results" aria-label="Claim check results" aria-busy={busy}>

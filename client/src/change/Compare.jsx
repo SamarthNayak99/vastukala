@@ -51,9 +51,9 @@ function Loupe({canvas,x,y,side,label}){
     <small><i style={{background:'rgb('+rgb.join(',')+')'}}/>RGB {rgb.join(' · ')}</small></figure>;
 }
 
-export function Inspection({result:r,a,b,study}){
+export function Inspection({result:r,a,b,study,demo}){
   const {width:w,height:h}=r;
-  const [mode,setMode]=useState('Swipe'), [split,move]=useState(41), [threshold,setThreshold]=useState(.52);
+  const [mode,setMode]=useState(demo?'Change map':'Swipe'), [split,move]=useState(41), [threshold,setThreshold]=useState(.52);
   const [focus,pick]=useState(study.target), [zoom,setZoom]=useState(4);
   const overlay=useRef(null);
   const [early,late]=useMemo(()=>[r.before,r.after].map(d=>raster(d,w,h)),[r]);

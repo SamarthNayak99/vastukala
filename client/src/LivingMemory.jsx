@@ -1,3 +1,4 @@
+import DemoButton from './DemoButton';
 import React,{lazy,Suspense,useEffect,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {FeaturePage,Citation} from './ArchiveFeatures';
@@ -79,6 +80,9 @@ export default function LivingMemory(){
  const share=()=>{setWriting(true);window.scrollTo(0,0);};
  const close=()=>{setWriting(false);window.scrollTo(0,0);};
  return <FeaturePage title="India’s" accent="Living Memory" summary="Listen to the people who know a place. Preserve a resident’s recollection, an artisan’s craft or a historian’s account in the original language.">
+  {!writing&&<DemoButton disabled={!places.some(place=>place.slug==='india-ellora')} onDemo={()=>setParams({site:'india-ellora'})}>
+   Ellora · explore Yatin Pandya’s interview
+  </DemoButton>}
   {error&&<p role="alert">{error} <button onClick={()=>{setParams({});reload(n=>n+1);}}>Reload archive</button></p>}
   {writing?<MemorySubmission places={places} site={site} close={close}/>:<>
    {result && !result.ready&&<p role="status">Contributions are waiting for administrator activation. You can explore the linked interviews now.</p>}
