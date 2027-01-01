@@ -1,3 +1,4 @@
+import DemoButton from './DemoButton';
 import React,{lazy,Suspense,useEffect,useMemo,useState,useRef} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {MapContainer,useMap} from 'react-leaflet';
@@ -27,6 +28,7 @@ export function HeritageMap(){
  const [inside,setInside]=useState(null);
  const {records,groups}=useMemo(()=>mapLocations(data?.items||[]),[data]);
  for(const b of records) selectionNames.current.set(b.id,`${b.name} · ${b.site}`);
+ const hampi=tax?.sites.find(place=>place.slug==='hampi');
  const visible=inside?records.filter(b=>b.position && inside.contains(b.position)):records;
  const update=(k,v)=>{
   const p=new URLSearchParams(params);
@@ -39,6 +41,7 @@ export function HeritageMap(){
   <p className="eyebrow">INDIA / THE CONNECTED LANDSCAPE</p>
   <h1>Find your place in history.</h1>
   <p>Some monuments share an approximate site pin. Use the list below the map to find a specific monument or compare two records.</p>
+  <DemoButton disabled={!hampi} onDemo={()=>{setInside(null);setParams({states:hampi.state,sites:hampi.id});}}>Karnataka · locate Hampi’s monuments</DemoButton>
   <div className="map-filters">
    <label>Search<input value={params.get('q')||''} onChange={e=>update('q',e.target.value)}/></label>
    {[['states','State / UT','states'],['sites','Location','sites'],['types','Type','building_types'],['materials','Material','materials'],['elements','Element','elements'],['empires','Empire / context','empires']].map(([key,label,table])=>

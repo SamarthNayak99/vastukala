@@ -1,3 +1,5 @@
+import DemoButton from './DemoButton';
+import {comparisonIds,chariotClues,domeRange} from './demo-examples.mjs';
 import {formatYear,formatRange} from './dates';
 import React,{useEffect,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
@@ -18,8 +20,10 @@ export function CompareExperience(){
  useEffect(()=>{if(!raw)return;const values=raw.split(',');setLeft(values[0]||'');setRight(values[1]||'');},[raw]);
  const result=useResource(raw?`/compare?ids=${encodeURIComponent(raw)}`:'/health');const data=raw?result.data:null;
  const choices=list.data?.items||[];
+ const demoIds=comparisonIds(choices);
  function choose(side,value){const a=side===0?value:left,b=side===1?value:right;setLeft(a);setRight(b);if(a&&b&&a!==b)setParams({ids:`${a},${b}`});else setParams({});}
  return <div className="explore-page"><Intro number="01" kicker="RESEMBLANCE" title={<>A shared language.<br/><em>A different story.</em></>}>Why do these buildings look alike? Compare documented features, then follow the references behind them.</Intro>
+ <DemoButton disabled={!demoIds} onDemo={()=>setParams({ids:demoIds})}>Taj Mahal and Humayun’s Tomb · shared materials and features</DemoButton>
  <div className="compare-picker">{[[left,0,'First monument'],[right,1,'Second monument']].map(([value,index,label])=><label key={index}>{label}<select value={value} onChange={e=>choose(index,e.target.value)}><option value="">Choose a monument…</option>{choices.map(b=><option key={b.id} value={b.id} disabled={String(b.id)===String(index===0?right:left)}>{b.name} · {b.site}</option>)}</select></label>)}</div>
  <Notice state={list}/>{raw&&<Notice state={result}/>} {!raw&&<div className="compare-start"><span>↔</span><h2>Two places. One closer look.</h2><p>Choose a pair above, or begin with the two Hoysala monuments below.</p><button className="button" disabled={!choices.length} onClick={()=>{const pair=['hoysaleswara-temple-halebidu','keshava-temple-somanathapura'].map(slug=>choices.find(b=>b.slug===slug)?.id);if(pair.every(Boolean))setParams({ids:pair.join(',')});}}>Compare Halebidu & Somanathapura ↗</button></div>}
  {data?.buildings&&<><div className="pair-portraits">{data.buildings.map((b,i)=><article key={b.id}><div><img src={b.images[0]?.display_url} alt={b.images[0]?.alt_text}/><span className="portrait-index">0{i+1} / {b.site}</span></div><ImageCredit image={b.images[0]}/><h2><Link to={`/buildings/${b.slug}`}>{b.name} ↗</Link></h2><p>{b.date_label}</p><p>{b.summary}</p></article>)}</div>
@@ -34,6 +38,7 @@ export function AnatomyExperience(){
  const[params,setParams]=useSearchParams();const slug=params.get('building')||'';
  const state=useResource(`/explore/anatomy${slug?`?building=${encodeURIComponent(slug)}`:''}`);
  const[asset,setAsset]=useState(''),[active,setActive]=useState(null);
+ const [demoRun,replay]=useState(0);
  const requestedPhoto=params.get('photo'),requestedElement=params.get('element');
  useEffect(()=>{
   const b=state.data?.building;
@@ -42,9 +47,10 @@ export function AnatomyExperience(){
   const point=im?.hotspots.find(h=>String(h.element_id)===requestedElement)||im?.hotspots[0];
   setAsset(im?.storage_key||'');
   setActive(point?.element_id??null);
- },[state.data,requestedPhoto,requestedElement]);
+ },[state.data,requestedPhoto,requestedElement,demoRun]);
  const data=state.data,b=data?.building,im=b?.images.find(x=>x.storage_key===asset),point=im?.hotspots.find(x=>x.element_id===active);
  return <div className="explore-page anatomy-page"><Intro number="02" kicker="ANATOMY" title={<>Read the stone.<br/><em>One detail at a time.</em></>}>A photograph becomes a doorway. Select a numbered marker to explore a documented architectural element.</Intro>
+ <DemoButton onDemo={()=>{setParams({building:'vitthala-temple-hampi',photo:'hampi-exterior'});replay(n=>n+1);}}>Vitthala Temple · inspect the stone chariot</DemoButton>
  <Link className="button finder-entry" to="/anatomy/detail-finder">Open the Architectural Detail Finder ↗</Link>
  <div className="anatomy-toolbar"><label>Annotated monument<select value={b?.slug||slug} onChange={e=>setParams({building:e.target.value})}>{b&&!data.catalogue.some(x=>x.slug===b.slug)&&<option value={b.slug}>{b.name} · {b.site} (not annotated)</option>}{data?.catalogue.map(x=><option key={x.id} value={x.slug}>{x.name} · {x.site}</option>)}</select></label><p>{data?.catalogue.length||0} monuments with reviewed hotspots · markers are curated, not automatically detected</p></div>
  <Notice state={state}/>{b&&im&&<><div className="anatomy-title"><div><p className="eyebrow">{b.site} / {b.type}</p><h2>{b.name}</h2></div><Link to={`/buildings/${b.slug}`}>Read the full record ↗</Link></div><div className="anatomy-layout"><section className="anatomy-stage"><div className="hotspot-photo"><img src={im.display_url} alt={im.alt_text}/>{im.hotspots.map((h,i)=><button key={h.element_id} className={`hotspot-marker ${active===h.element_id?'active':''}`} style={{left:`${h.x}%`,top:`${h.y}%`}} aria-label={`${i+1}. ${h.label}`} aria-pressed={active===h.element_id} onClick={()=>setActive(h.element_id)}>{i+1}</button>)}</div><div className="anatomy-caption"><span>{im.caption}</span><ImageCredit image={im}/></div><div className="anatomy-thumbnails">{b.images.map(image=><button key={image.id} aria-pressed={image.storage_key===asset} onClick={()=>{setAsset(image.storage_key);setActive(image.hotspots[0]?.element_id??null);}}><img src={image.thumbnail_url} alt={image.alt_text}/><span>{image.hotspots.length} marked {image.hotspots.length===1?'detail':'details'}</span></button>)}</div>{im.hotspots.length>0&&<div className="hotspot-list" aria-label="Details in this photograph">{im.hotspots.map((h,i)=><button key={h.element_id} aria-pressed={active===h.element_id} onClick={()=>setActive(h.element_id)}><span>{i+1}</span>{h.label}</button>)}</div>}</section>
@@ -109,6 +115,7 @@ const clueValue = (item, key) => key === 'site' ? item.monument.site : item[key]
 export function DetailFinder(){
  const state = useResource('/explore/detail-finder');
  const [filters, setFilters] = useState({});
+ const [demoRun,replay]=useState(0);
  const items = state.data?.items || [];
  const matches = items.filter(item => finderFilters.every(([key]) => !filters[key] || filters[key] === clueValue(item, key)));
 
@@ -120,6 +127,7 @@ export function DetailFinder(){
   </header>
   <Notice state={state}/>
   {state.data && <>
+   <DemoButton onDemo={()=>{setFilters(chariotClues);replay(n=>n+1);}}>Hampi · follow the wheels, then reveal the detail</DemoButton>
    <div className="anatomy-toolbar finder-filters" role="group" aria-label="Filter architectural details">
     {finderFilters.map(([key, label]) => <div className="finder-filter" key={key}>
      <label htmlFor={`finder-${key}`}>{label}</label>
@@ -131,7 +139,7 @@ export function DetailFinder(){
     <button type="button" onClick={() => setFilters({})} disabled={!Object.values(filters).some(Boolean)}>Clear filters</button>
    </div>
    <p className="finder-count" role="status">{matches.length} of {items.length} details</p>
-   {matches.length ? <section className="finder-grid" aria-label="Architectural details">
+   {matches.length ? <section key={demoRun} className="finder-grid" aria-label="Architectural details">
     {matches.map(item => <FinderCard key={`${item.monument.slug}/${item.image.storage_key}/${item.element.id}`} item={item}/>)}
    </section> : <p className="notice">{items.length ? 'No details match these clues. Try a different combination or clear the filters.' : 'No documented details are currently available.'}</p>}
   </>}
@@ -144,8 +152,10 @@ export function AcrossTimeExperience(){
  const state=useResource(`/explore/time?${new URLSearchParams({...(element?{element}:{}),from,to})}`);
  const[range,setRange]=useState({from,to});useEffect(()=>setRange({from,to}),[from,to]);
  const data=state.data,span=data?Math.max(1,data.filters.to-data.filters.from):1100;
+ const dome=tax.data?.elements.find(e=>e.name==='Dome');
  function changeElement(value){const next=new URLSearchParams(params);value?next.set('element',value):next.delete('element');setParams(next);}
  return <div className="explore-page time-page"><Intro number="03" kicker="ACROSS TIME" title={<>A form can endure.<br/><em>Dates tell another story.</em></>}>Follow documented features across the collection. Read approximate ranges, shared periods and the gaps in our knowledge.</Intro>
+ <DemoButton disabled={!dome} onDemo={()=>{setRange(domeRange);setParams({...domeRange,element:dome.id});}}>Domes in monuments dated 1500–1700 CE</DemoButton>
  <form className="time-controls" onSubmit={e=>{e.preventDefault();const next=new URLSearchParams(params);next.set('from',range.from);next.set('to',range.to);setParams(next);}}><label>Architectural feature<select value={element} onChange={e=>changeElement(e.target.value)}><option value="">All recorded features</option>{tax.data?.elements.map(x=><option key={x.id} value={x.id}>{x.name}</option>)}</select></label><label>From year<input type="number" min="-4000" max="2100" required value={range.from} onChange={e=>setRange({...range,from:e.target.value})}/></label><label>To year<input type="number" min="-4000" max="2100" required value={range.to} onChange={e=>setRange({...range,to:e.target.value})}/></label><button className="button">Explore range ↗</button></form>
  <p className="fine-print">Use negative years for BCE and positive years for CE. There is no year zero.</p><Notice state={state}/>{data&&<><section className="time-summary"><div><p className="eyebrow">{data.element?.name||'THE COLLECTION'} / RECORDED CHRONOLOGY</p><h2>{data.dated.length} dated {data.dated.length===1?'record':'records'}.<br/><em>{data.undated.length} without an assigned range.</em></h2></div><p>{data.note}</p></section>
  <div className="time-legend"><span><i className="legend-range"/>Recorded range</span><span><i className="legend-dot"/>Year / approximate year</span><span>Ranges are clipped to the selected window.</span></div>

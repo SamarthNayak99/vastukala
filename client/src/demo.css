@@ -1,0 +1,27 @@
+.demo-line {
+ display:flex; align-items:center; justify-content:flex-end; gap:10px 18px;
+ margin:16px 0; flex-wrap:wrap; grid-column:1/-1;
+}
+.demo-line .demo-example {font:400 13px/1.5 "DM Sans",Arial,sans-serif; color:var(--muted)}
+.demo-line button.demo-button {
+ display:inline-flex; align-items:center; justify-content:center; flex:none; gap:8px;
+ min-height:42px; padding:10px 17px; border:1px solid var(--rust); color:var(--rust);
+ background:var(--paper); border-radius:24px; white-space:nowrap;
+ font:600 13px/1.25 "DM Sans",Arial,sans-serif; letter-spacing:normal; text-transform:none;
+}
+.demo-line button.demo-button:hover:not(:disabled) {background:var(--action);color:white}
+.demo-line button.demo-button:focus-visible {outline:3px solid var(--rust);outline-offset:4px}
+.demo-line.demo-compact {margin:0}
+.hero-gallery .demo-line {position:absolute;z-index:4;right:20px;top:20px}
+.filters .demo-line {justify-content:flex-start;margin:0 0 14px}
+.demo-highlight {outline:2px solid var(--rust);outline-offset:4px;scroll-margin:80px}
+@media(max-width:640px){
+ .demo-line {justify-content:space-between;gap:12px}
+ .demo-line .demo-example {flex:1 1 135px}
+ .demo-line button.demo-button {min-height:44px}
+ .hero-gallery .demo-line {right:12px;top:12px}
+}
+@media print {.demo-line {display:none}}
+@media(max-width:700px){
+ .catalogue-grid:has(> article:only-child){grid-template-columns:minmax(0,1fr)}
+}
