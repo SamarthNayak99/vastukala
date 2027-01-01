@@ -2,8 +2,8 @@ import {mkdir,writeFile,readFile,readdir} from 'node:fs/promises';
 import pg from 'pg';
 import assert from 'node:assert/strict';
 import {pool,databaseUrl} from '../server/db.mjs';
-const tables=['states','sites','building_types','buildings','building_aliases','styles','materials','elements','building_styles','building_materials','building_elements','sources','citations','images','admins','hotspots','seed_tasks','building_events','empires','empire_sources','building_empires','oral_histories','condition_photos'];
-const order=table=>['states','seed_tasks'].includes(table)?'name':table==='empire_sources'?'empire_id,source_id':'id';
+const tables=['states','sites','building_types','buildings','building_aliases','styles','materials','elements','building_styles','building_materials','building_elements','sources','citations','images','admins','hotspots','seed_tasks','building_events','empires','empire_sources','building_empires','oral_histories','condition_photos','visitor_accounts','visitor_bookmarks'];
+const order=table=>table==='visitor_bookmarks'?'visitor_id,building_id':['states','seed_tasks'].includes(table)?'name':table==='empire_sources'?'empire_id,source_id':'id';
 const client=await pool.connect();const snapshot={format:'vastukala-logical-v2',dateEncoding:'iso-calendar-date',created_at:new Date().toISOString(),tables:{}};
 try{await client.query('BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY');for(const table of tables){
  const rows=(await client.query(`SELECT * FROM ${table} ORDER BY ${order(table)}`)).rows;
@@ -13,7 +13,7 @@ try{await client.query('BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY');for(co
  snapshot.tables[table]=rows;
 }await client.query('COMMIT');}catch(error){await client.query('ROLLBACK');throw error;}finally{client.release();}
 await mkdir('.local/backups',{recursive:true,mode:0o700});const file=`.local/backups/catalogue-${Date.now()}.json`;await writeFile(file,JSON.stringify(snapshot,null,2),{mode:0o600});
-console.log(`Logical backup saved: ${file} (includes admin password hashes and private oral histories; includes private condition photographs, excludes sessions and catalogue photo files)`);
+console.log(`Logical backup saved: ${file} (includes private visitor profiles, bookmarks, admin and visitor credential hashes and private oral histories; includes private condition photographs, excludes sessions and catalogue photo files)`);
 if(process.argv.includes('--verify')){
  const controlUrl=new URL(databaseUrl);controlUrl.pathname='/postgres';const control=new pg.Client({connectionString:controlUrl.toString()});await control.connect();const name=`vastukala_restore_${Date.now()}`;let restore;
  try{await control.query(`CREATE DATABASE ${name}`);controlUrl.pathname=`/${name}`;restore=new pg.Client({connectionString:controlUrl.toString()});await restore.connect();await restore.query('BEGIN');

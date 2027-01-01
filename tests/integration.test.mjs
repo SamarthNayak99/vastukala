@@ -714,3 +714,132 @@ test('condition photographs require consent, safe decoding, CSRF and moderation 
  await withdraw().expect(404);
  await staff.get(adminUrl+item+'/image').expect(404);
 });
+
+async function startVisitor(instance=app){
+ const agent=request.agent(instance);
+ const passive=await agent.get('/api/account/session').expect(200).expect('Cache-Control',/no-store/);
+ assert.equal(passive.headers['set-cookie'],undefined);
+ const {body:initial}=await agent.get('/api/account/session?start=1').expect(200);
+ assert.ok(initial.ready && initial.csrf);
+ let csrf=initial.csrf;
+ async function send(method,path,body,status=200){
+  const result=await agent[method]('/api/account/'+path).set('X-CSRF-Token',csrf).send(body).expect(status);
+  if(result.body.csrf)csrf=result.body.csrf;
+  return result.body;
+ }
+ return {agent,initial,send};
+}
+
+test('visitor profiles and published bookmarks are private and cannot grant staff access',async()=>{
+ const {agent,initial,send}=await startVisitor();
+ const signup={email:'Reader@example.org',displayName:'  Reader  ',password:'viewer test passphrase'};
+ await agent.post('/api/account/register').send(signup).expect(403);
+ await send('post','register',{...signup,password:'short'},400);
+ await send('post','register',{...signup,password:'界'.repeat(30)},400);
+ await send('post','register',{...signup,adminId:1},400);
+ const registered=await send('post','register',signup);
+ assert.notEqual(initial.csrf,registered.csrf);
+ assert.deepEqual(registered.user,{email:'reader@example.org',displayName:'Reader',google:false,bio:'',saved:[]});
+ const row=(await pool.query('SELECT password_hash FROM visitor_accounts WHERE email=$1',[registered.user.email])).rows[0];
+ assert.ok(await bcrypt.compare(signup.password,row.password_hash));
+ assert.equal((await agent.get('/api/auth/session')).body.authenticated,false);
+ await agent.get('/api/admin/buildings').expect(401);
+ await agent.post('/api/admin/accounts/initialize').set('X-CSRF-Token',registered.csrf).expect(401);
+ for(const table of ['visitor_accounts','visitor_bookmarks'])await agent.get('/api/lab/tables/'+table).expect(400);
+ await agent.put('/api/account/profile').set('X-CSRF-Token',initial.csrf).send({}).expect(403);
+ const profile={displayName:'Maya',bio:'I study stone carving.'};
+ await send('put','profile',{...profile,visitorId:2},400);
+ await send('put','profile',{...profile,bio:'a'.repeat(281)},400);
+ const updated=await send('put','profile',profile);
+ assert.equal(updated.user.displayName,profile.displayName);
+ await send('put','saved/not-in-the-catalogue',{},404);
+ const path='saved/badami-cave-3';
+ await send('put',path,{});
+ const saved=(await send('put',path,{})).user.saved;
+ assert.equal(saved.length,1);
+ assert.ok(saved[0].image.author && saved[0].image.licence_url);
+ const other=await startVisitor();
+ await other.send('put',path,{},401);
+ await other.send('post','register',{...signup,email:'reader@example.org'},409);
+ const another=await other.send('post','register',{...signup,email:'someone@example.org'});
+ assert.deepEqual(another.user.saved,[]);
+ await other.send('delete',path,{});
+ assert.deepEqual((await agent.get('/api/account/session')).body.user.saved,saved);
+ await send('post','logout',{});
+ assert.deepEqual((await agent.get('/api/account/session')).body,{user:null});
+ const returning=await startVisitor();
+ const auth={email:signup.email,password:signup.password};
+ await returning.send('post','login',{...auth,password:'this is wrong'},401);
+ const result=await returning.send('post','login',auth);
+ assert.deepEqual(result.user,{...updated.user,saved});
+ assert.deepEqual((await returning.send('delete',path,{})).user.saved,[]);
+});
+
+test('password changes and single-use recovery revoke older visitor sessions',async()=>{
+ const primary=await startVisitor(),second=await startVisitor(),third=await startVisitor();
+ const auth={email:'security@example.org',password:'initial long password'};
+ await primary.send('post','register',{...auth,displayName:'A'});
+ await second.send('post','login',auth);
+ await primary.send('post','password',{current:'incorrect password',password:'new secure passphrase'},401);
+ const next=await primary.send('post','password',{current:auth.password,password:'new secure passphrase'});
+ assert.ok(next.user);
+ assert.equal((await second.agent.get('/api/account/session')).body.user,null);
+ await second.send('put','profile',{displayName:'A',bio:''},401);
+ await second.send('post','login',auth,401);
+ const {code}=await primary.send('post','recovery-code',{current:'new secure passphrase'});
+ assert.equal(code.length,48);
+ const recovery={email:auth.email,code,password:'another long password'};
+ assert.notEqual((await pool.query('SELECT recovery_hash FROM visitor_accounts WHERE email=$1',[auth.email])).rows[0].recovery_hash,code);
+ assert.equal((await second.send('post','recover',recovery)).user.email,auth.email);
+ assert.equal((await primary.agent.get('/api/account/session')).body.user,null);
+ await third.send('post','recover',recovery,401);
+ await third.send('post','login',{email:auth.email,password:recovery.password});
+});
+
+test('administrator can activate visitor accounts on older deployments exactly once',async()=>{
+ const agent=request.agent(app);
+ const {csrf}=(await agent.get('/api/auth/session')).body;
+ const staff=(await agent.post('/api/auth/login').set('X-CSRF-Token',csrf)
+  .send({email:'tester@vastukala.local',password:'test-password-1234'}).expect(200)).body;
+ const path='/api/admin/accounts/initialize';
+ await agent.post(path).expect(403);
+ await agent.post('/api/account/register').set('X-CSRF-Token',staff.csrf).send({}).expect(409);
+ for(let i=0;i<2;i++)await agent.post(path).set('X-CSRF-Token',staff.csrf).expect(200);
+ assert.equal((await pool.query("SELECT * FROM schema_migrations WHERE name='011_visitor_accounts.sql'")).rowCount,1);
+});
+
+test('Google requires signature, issuer, audience, expiry, nonce and verified email, with no email-based linking',async()=>{
+ const {generateKeyPair,SignJWT}=await import('jose');
+ const {publicKey,privateKey}=await generateKeyPair('RS256');
+ const old=process.env.GOOGLE_CLIENT_ID;
+ process.env.GOOGLE_CLIENT_ID='test-web-client.apps.googleusercontent.com';
+ const instance=await (await import('../server/app.mjs')).createApp({googleKeys:publicKey});
+ try{
+  const visitor=await startVisitor(instance);
+  const {clientId,nonce}=visitor.initial;
+  assert.ok(nonce && clientId);
+  const claims={email:'google@example.org',email_verified:true,sub:'123456',name:'Asha',iss:'https://accounts.google.com',aud:clientId,nonce};
+  const token=(change={},key=privateKey)=>new SignJWT({...claims,...change}).setProtectedHeader({alg:'RS256'})
+   .setIssuedAt().setExpirationTime(change.exp??'5m').sign(key);
+  await visitor.send('post','google',{credential:await token({},(await generateKeyPair('RS256')).privateKey)},401);
+  for(const invalid of [{iss:'invalid'},{aud:'other-client'},{exp:1},{nonce:'wrong'},{email_verified:false}]){
+   await visitor.send('post','google',{credential:await token(invalid)},401);
+  }
+  const existing=await startVisitor(instance);
+  await existing.send('post','register',{email:'other@example.org',displayName:'Other',password:'test account password'});
+  await visitor.send('post','google',{credential:await token({email:'other@example.org'})},409);
+  const response=await visitor.send('post','google',{credential:await token()});
+  assert.deepEqual(response.user,{email:claims.email,displayName:'Asha',google:true,bio:'',saved:[]});
+  await visitor.send('put','profile',{displayName:'New name',bio:''});
+  await visitor.send('post','logout',{});
+  const fresh=await startVisitor(instance);
+  await fresh.send('post','google',{credential:await token()},401);
+  await fresh.send('post','google',{credential:await token({sub:'another',nonce:fresh.initial.nonce})},409);
+  const restored=await fresh.send('post','google',{credential:await token({nonce:fresh.initial.nonce})});
+  assert.equal(restored.user.displayName,'New name');
+ }finally{
+  await instance.locals.sessionStore.close();
+  if(old===undefined)delete process.env.GOOGLE_CLIENT_ID;
+  else process.env.GOOGLE_CLIENT_ID=old;
+ }
+});
